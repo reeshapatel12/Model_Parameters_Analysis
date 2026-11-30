@@ -8,6 +8,14 @@ DATABASE_COLORS = {
     "VCDB": "#D55E00",
 }
 
+# Light tints identify models without model-level annotations in stacked charts.
+DATABASE_LIGHT_COLORS = {
+    "BMDB": "#A5CEE4",
+    "CellML": "#A5DFD0",
+    "JWS": "#EBD0E2",
+    "VCDB": "#F0BFA5",
+}
+
 DATABASE_ALIASES = {
     "BMDB curated": "BMDB",
     "BMDB uncurated": "BMDB",
@@ -22,10 +30,14 @@ DATABASE_ALIASES = {
 NEUTRAL_COLOR = "#333333"
 
 
-def database_color(database: str) -> str:
-    """Return the shared color for a database name or known label."""
+def database_color(database: str, *, light: bool = False) -> str:
+    """Return a shared database color, optionally using its lighter shade."""
     canonical_name = DATABASE_ALIASES.get(database, database)
+    colors = DATABASE_LIGHT_COLORS if light else DATABASE_COLORS
     try:
-        return DATABASE_COLORS[canonical_name]
+        return colors[canonical_name]
     except KeyError as exc:
-        raise ValueError(f"No color configured for database {database!r}.") from exc
+        shade = "light " if light else ""
+        raise ValueError(
+            f"No {shade}color configured for database {database!r}."
+        ) from exc

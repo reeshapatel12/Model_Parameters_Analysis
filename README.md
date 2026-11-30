@@ -95,7 +95,7 @@ After generating the Level 1 and Level 2 summaries, run:
 python analysis/plot_model_year_trends.py
 ```
 
-This writes three PNGs to `data/figures/`: annual model counts by database (plus a total), model-level annotation percentages by year (per assessed database and combined), and combined annual annotation counts. To generate the same figures without JWS, run:
+This writes three PNGs to `data/figures/`: annual model counts by database (plus a total), model-level annotation percentages by year (per assessed database and combined), and annual annotation counts split into paired annotated/unannotated bars and stacked by database. Dark shades indicate annotated models; light shades indicate no model-level annotation. To generate the same figures without JWS, run:
 
 ```sh
 python analysis/plot_model_year_trends_without_jws.py
