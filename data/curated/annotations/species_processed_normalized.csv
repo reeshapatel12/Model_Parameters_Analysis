@@ -1,0 +1,380 @@
+Database,Biomodel_id,species_id,species_name,organism,notes,species_annotations,initial_value,units,normalized_value,normalized_units,conversion_status
+BioModels,BIOMD0000000003,C,Cyclin,,,interpro/IPR006670; uniprot/Q4KLA0,0.01,substance,0.01,mole,converted
+BioModels,BIOMD0000000003,M,CDC-2 Kinase,,,uniprot/P24033; uniprot/P35567,0.01,substance,0.01,mole,converted
+BioModels,BIOMD0000000003,X,Cyclin Protease,,,go/GO:0005680; reactome/REACT_7165.1,0.01,substance,0.01,mole,converted
+BioModels,BIOMD0000000004,C,Cyclin,,,interpro/IPR006670,0.01,substance,0.01,mole,converted
+BioModels,BIOMD0000000004,M,Active CDC-2 Kinase,,,uniprot/P24033; uniprot/P35567,0.01,substance,0.01,mole,converted
+BioModels,BIOMD0000000004,X,Active Cyclin Protease,,,,0.01,substance,0.01,mole,converted
+BioModels,BIOMD0000000004,MI,Inactive CDC-2 Kinase,,,uniprot/P24033; uniprot/P35567,0.99,substance,0.99,mole,converted
+BioModels,BIOMD0000000004,XI,Inactive Cyclin Protease,,,,0.99,substance,0.99,mole,converted
+BioModels,BIOMD0000000008,C,cyclin,,,interpro/IPR006670,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000008,X,protease,,,go/GO:0008233,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000008,M,cdc2k,,,uniprot/P24033; uniprot/P35567,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000008,Y,cyclin inhibitor,,,,1.0,substance,1.0,mole,converted
+BioModels,BIOMD0000000008,Z,complex inhibitor-cyclin,,,interpro/IPR006670,1.0,substance,1.0,mole,converted
+BioModels,BIOMD0000000090,oxy,O2,,,CHEBI:15379,7.0,substance,7.0,mole,converted
+BioModels,BIOMD0000000090,A3c,ATP,,,CHEBI:15422,1.5,substance,1.5,mole,converted
+BioModels,BIOMD0000000090,aps,APS,,,CHEBI:17709,0.5,substance,0.5,mole,converted
+BioModels,BIOMD0000000090,pap,PAPS,,,CHEBI:17980,0.4,substance,0.4,mole,converted
+BioModels,BIOMD0000000090,sul,SO4,,,CHEBI:16189,0.4,substance,0.4,mole,converted
+BioModels,BIOMD0000000090,eth,EtOH,,,CHEBI:16236,4.0,substance,4.0,mole,converted
+BioModels,BIOMD0000000090,A2c,ADP,,,CHEBI:16761,0.5,substance,0.5,mole,converted
+BioModels,BIOMD0000000090,hyd,H2S,,,CHEBI:16136,0.5,substance,0.5,mole,converted
+BioModels,BIOMD0000000090,cys,CYS,,,CHEBI:17561,0.3,substance,0.3,mole,converted
+BioModels,BIOMD0000000090,N2,NADH,,,CHEBI:16908,2.0,substance,2.0,mole,converted
+BioModels,BIOMD0000000090,N1,NAD,,,CHEBI:15846,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000090,aco,AcCoA,,,CHEBI:15351,0.3,substance,0.3,mole,converted
+BioModels,BIOMD0000000090,oah,OAH,,,CHEBI:16288,1.5,substance,1.5,mole,converted
+BioModels,BIOMD0000000090,S1,S1,,,go/GO:0030062,1.5,substance,1.5,mole,converted
+BioModels,BIOMD0000000090,S2,S2,,,go/GO:0030062,0.5,substance,0.5,mole,converted
+BioModels,BIOMD0000000090,A2m,ADP_mit,,,CHEBI:16761,0.5,substance,0.5,mole,converted
+BioModels,BIOMD0000000090,A3m,ATP_mit,,,CHEBI:15422,1.5,substance,1.5,mole,converted
+BioModels,BIOMD0000000183,species_0,camR,,,kegg.compound/C00391; uniprot/P62158,9.7e-12,mole,9.7e-12,mole,already modal unit
+BioModels,BIOMD0000000183,species_1,ca,,,CHEBI:29108; kegg.compound/C00076,1e-05,mole,1e-05,mole,already modal unit
+BioModels,BIOMD0000000183,species_2,camR_ca1_A,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_3,camR_ca1_B,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_4,camR_ca1_C,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_5,camR_ca1_D,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_6,camR_ca2_AB,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_7,camR_ca2_AC,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_8,camR_ca2_AD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_9,camR_ca2_BC,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_10,camR_ca2_BD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_11,camR_ca2_CD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_12,camR_ca3_ABC,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_13,camR_ca3_ABD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_14,camR_ca3_ACD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_15,camR_ca3_BCD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_16,camR_ca4_ABCD,,,CHEBI:29108; kegg.compound/C00391; reactome/REACT_3178,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_17,camT,,,kegg.compound/C00391; uniprot/P62158,2e-07,mole,2e-07,mole,already modal unit
+BioModels,BIOMD0000000183,species_18,camT_ca1_A,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_19,camT_ca1_B,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_20,camT_ca1_C,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_21,camT_ca1_D,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_22,camT_ca2_AB,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_23,camT_ca2_AC,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_24,camT_ca2_AD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_25,camT_ca2_BC,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_26,camT_ca2_BD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_27,camT_ca2_CD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_28,camT_ca3_ABC,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_29,camT_ca3_ABD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_30,camT_ca3_ACD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_31,camT_ca3_BCD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_32,camT_ca4_ABCD,,,CHEBI:29108; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_33,CaMKII,,,go/GO:0004683; go/GO:0005954; interpro/IPR015742; uniprot/Q9UQM7,7e-05,mole,7e-05,mole,already modal unit
+BioModels,BIOMD0000000183,species_34,camR_CaMKII,,,kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_35,camR_ca1_A_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_36,camR_ca1_B_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_37,camR_ca1_C_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_38,camR_ca1_D_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_39,camR_ca2_AB_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_40,camR_ca2_AC_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_41,camR_ca2_AD_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_42,camR_ca2_BC_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_43,camR_ca2_BD_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_44,camR_ca2_CD_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_45,camR_ca3_ABC_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_46,camR_ca3_ABD_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_47,camR_ca3_ACD_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_48,camR_ca3_BCD_CaMKII,,,CHEBI:29108; kegg.compound/C00391; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_49,camR_ca4_ABCD_CaMKII,,,CHEBI:29108; kegg.compound/C00391; reactome/REACT_3178; uniprot/Q9UQM7,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_50,PP2B,,,go/GO:0005955; go/GO:0033192; reactome/REACT_4613; uniprot/P16298; uniprot/P48454; uniprot/Q08209,1.6e-06,mole,1.6e-06,mole,already modal unit
+BioModels,BIOMD0000000183,species_51,camR_PP2B,,,go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_52,camR_ca1_A_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_53,camR_ca1_B_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_54,camR_ca1_C_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_55,camR_ca1_D_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_56,camR_ca2_AB_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_57,camR_ca2_AC_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_58,camR_ca2_AD_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_59,camR_ca2_BC_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_60,camR_ca2_BD_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_61,camR_ca2_CD_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_62,camR_ca3_ABC_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_63,camR_ca3_ABD_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_64,camR_ca3_ACD_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_65,camR_ca3_BCD_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000183,species_66,camR_ca4_ABCD_PP2B,,,CHEBI:29108; go/GO:0005955; kegg.compound/C00391; reactome/REACT_3178,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000186,Mad1_CMad2,Mad1:C-Mad2,,,go/GO:0043234; uniprot/Q13257; uniprot/Q9Y6D9,5e-08,mole,5e-08,mole,already modal unit
+BioModels,BIOMD0000000186,OMad2,O-Mad2,,Open conformation of Mad2,uniprot/Q13257,1.3e-07,mole,1.3e-07,mole,already modal unit
+BioModels,BIOMD0000000186,Mad1_CMad2_OMad2,Mad1:C-Mad2:O-Mad2*,,,go/GO:0043234; uniprot/Q13257; uniprot/Q9Y6D9,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000186,Cdc20,Cdc20,,,uniprot/Q12834,2.2e-07,mole,2.2e-07,mole,already modal unit
+BioModels,BIOMD0000000186,Cdc20_CMad2,Cdc20:C-Mad2,,,uniprot/Q12834; uniprot/Q13257,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000186,Bub3_BubR1,Bub3:BubR1,,,uniprot/O43684; uniprot/Q60566,1.27e-07,mole,1.27e-07,mole,already modal unit
+BioModels,BIOMD0000000186,MCC,MCC,,,go/GO:0033597; uniprot/O43684; uniprot/Q12834; uniprot/Q13257; uniprot/Q60566,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000186,Bub3_BubR1_Cdc20,Bub3:BubR1:Cdc20,,,uniprot/O43684; uniprot/Q12834; uniprot/Q60566,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000186,APC,APC,,,go/GO:0005680; uniprot/P30260; uniprot/Q13042; uniprot/Q8NHZ8; uniprot/Q9BS18; uniprot/Q9H1A4; uniprot/Q9NYG5; uniprot/Q9UJX2; uniprot/Q9UJX3; uniprot/Q9UJX4; uniprot/Q9UJX5; uniprot/Q9UJX6; uniprot/Q9UM13,9e-08,mole,9e-08,mole,already modal unit
+BioModels,BIOMD0000000186,MCC_APC,MCC:APC,,,go/GO:0005680; go/GO:0033597; uniprot/O43684; uniprot/P30260; uniprot/Q12834; uniprot/Q13042; uniprot/Q13257; uniprot/Q60566; uniprot/Q8NHZ8; uniprot/Q9BS18; uniprot/Q9H1A4; uniprot/Q9NYG5; uniprot/Q9UJX2; uniprot/Q9UJX3; uniprot/Q9UJX4; uniprot/Q9UJX5; uniprot/Q9UJX6; uniprot/Q9UM13,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000186,APC_Cdc20,APC:Cdc20,,,uniprot/P30260; uniprot/Q12834; uniprot/Q13042; uniprot/Q8NHZ8; uniprot/Q9BS18; uniprot/Q9H1A4; uniprot/Q9NYG5; uniprot/Q9UJX2; uniprot/Q9UJX3; uniprot/Q9UJX4; uniprot/Q9UJX5; uniprot/Q9UJX6; uniprot/Q9UM13,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000187,Mad1_CMad2,Mad1:C-Mad2,,,go/GO:0043234; uniprot/Q13257; uniprot/Q9Y6D9,5e-08,mole,5e-08,mole,already modal unit
+BioModels,BIOMD0000000187,OMad2,O-Mad2,,Open conformation of Mad2,uniprot/Q13257,1.3e-07,mole,1.3e-07,mole,already modal unit
+BioModels,BIOMD0000000187,Mad1_CMad2_OMad2,Mad1:C-Mad2:O-Mad2*,,,go/GO:0043234; uniprot/Q13257; uniprot/Q9Y6D9,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000187,Cdc20,Cdc20,,,uniprot/Q12834,2.2e-07,mole,2.2e-07,mole,already modal unit
+BioModels,BIOMD0000000187,Cdc20_CMad2,Cdc20:C-Mad2,,,uniprot/Q12834; uniprot/Q13257,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000187,Bub3_BubR1,Bub3:BubR1,,,uniprot/O43684; uniprot/Q60566,1.27e-07,mole,1.27e-07,mole,already modal unit
+BioModels,BIOMD0000000187,MCC,MCC,,,go/GO:0033597; uniprot/O43684; uniprot/Q12834; uniprot/Q13257; uniprot/Q60566,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000187,Bub3_BubR1_Cdc20,Bub3:BubR1:Cdc20,,,uniprot/O43684; uniprot/Q12834; uniprot/Q60566,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000187,APC,APC,,,go/GO:0005680; uniprot/P30260; uniprot/Q13042; uniprot/Q8NHZ8; uniprot/Q9BS18; uniprot/Q9H1A4; uniprot/Q9NYG5; uniprot/Q9UJX2; uniprot/Q9UJX3; uniprot/Q9UJX4; uniprot/Q9UJX5; uniprot/Q9UJX6; uniprot/Q9UM13,9e-08,mole,9e-08,mole,already modal unit
+BioModels,BIOMD0000000187,MCC_APC,MCC:APC,,,go/GO:0005680; go/GO:0033597; uniprot/O43684; uniprot/P30260; uniprot/Q12834; uniprot/Q13042; uniprot/Q13257; uniprot/Q60566; uniprot/Q8NHZ8; uniprot/Q9BS18; uniprot/Q9H1A4; uniprot/Q9NYG5; uniprot/Q9UJX2; uniprot/Q9UJX3; uniprot/Q9UJX4; uniprot/Q9UJX5; uniprot/Q9UJX6; uniprot/Q9UM13,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000187,APC_Cdc20,APC:Cdc20,,,uniprot/P30260; uniprot/Q12834; uniprot/Q13042; uniprot/Q8NHZ8; uniprot/Q9BS18; uniprot/Q9H1A4; uniprot/Q9NYG5; uniprot/Q9UJX2; uniprot/Q9UJX3; uniprot/Q9UJX4; uniprot/Q9UJX5; uniprot/Q9UJX6; uniprot/Q9UM13,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000193,Mad1_CMad2,Mad1:C-Mad2,,,uniprot/Q13257; uniprot/Q9Y6D9,5e-08,mole,5e-08,mole,already modal unit
+BioModels,BIOMD0000000193,OMad2,O-Mad2,,Open conformation of Mad2,uniprot/Q13257,1.3e-07,mole,1.3e-07,mole,already modal unit
+BioModels,BIOMD0000000193,Mad1_CMad2_OMad2,Mad1:C-Mad2:O-Mad2*,,,uniprot/Q13257; uniprot/Q9Y6D9,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000193,Cdc20,Cdc20,,,uniprot/Q12834,2.2e-07,mole,2.2e-07,mole,already modal unit
+BioModels,BIOMD0000000193,Cdc20_CMad2,Cdc20:C-Mad2,,,uniprot/Q12834; uniprot/Q13257,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000193,Bub3_BubR1,Bub3:BubR1,,,uniprot/O43684; uniprot/O60566,1.3e-07,mole,1.3e-07,mole,already modal unit
+BioModels,BIOMD0000000193,MCC,MCC,,,go/GO:0033597; uniprot/O43684; uniprot/O60566; uniprot/Q12834; uniprot/Q13257,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000193,Bub3_BubR1_Cdc20,Bub3:BubR1:Cdc20,,,uniprot/O43684; uniprot/O60566; uniprot/Q12834,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000194,Mad1_CMad2,Mad1:C-Mad2,,,uniprot/Q13257; uniprot/Q9Y6D9,5e-08,mole,5e-08,mole,already modal unit
+BioModels,BIOMD0000000194,OMad2,O-Mad2,,Open conformation of Mad2,uniprot/Q13257,1.5e-07,mole,1.5e-07,mole,already modal unit
+BioModels,BIOMD0000000194,Mad1_CMad2_OMad2,Mad1:C-Mad2:O-Mad2*,,,uniprot/Q13257; uniprot/Q9Y6D9,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000194,Cdc20,Cdc20,,,uniprot/Q12834,2.2e-07,mole,2.2e-07,mole,already modal unit
+BioModels,BIOMD0000000194,Cdc20_CMad2,Cdc20:C-Mad2,,,uniprot/Q12834; uniprot/Q13257,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000233,S,S,,,,1.0,substance,1.0,mole,converted
+BioModels,BIOMD0000000233,P,P,,,,1.0,substance,1.0,mole,converted
+BioModels,BIOMD0000000233,X,X,,,,1.0,substance,1.0,mole,converted
+BioModels,BIOMD0000000233,Y,Y,,,,1.0,substance,1.0,mole,converted
+BioModels,BIOMD0000000255,c1,EGF,,"EGF
+ ,  medium",go/GO:0005154; uniprot/P01133,1e-11,mole,1e-11,mole,already modal unit
+BioModels,BIOMD0000000255,c285,Inh,,"Inh
+ ,  medium",CHEBI:49603; go/GO:0030293,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000255,c514,HRG,,"HRG
+ ,  medium",,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00080_CY,H+,,,CHEBI:24636; kegg.compound/C00080; sbo/SBO:0000327,1.579698e-13,mole,1.579698e-13,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00369_CS,Starch,,,CHEBI:28017; kegg.compound/C00369; sbo/SBO:0000247,5.72393521295741e-14,mole,5.72393521295741e-14,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00369Glc_CS,Starch Glucosyl unit,,,CHEBI:28017; kegg.compound/C00369; mod/MOD:00726; sbo/SBO:0000247,3.534e-10,mole,3.534e-10,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00369db_CS,Starch exposed to Beta Amylase due to action of Isoamylase (Starch DB),,,CHEBI:28017; kegg.compound/C00369; mod/MOD:00726; sbo/SBO:0000247,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00208_CY,Maltose,,,CHEBI:17306; kegg.compound/C00208; sbo/SBO:0000247,1.579698e-11,mole,1.579698e-11,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00208_CS,Maltose,,,CHEBI:17306; kegg.compound/C00208; sbo/SBO:0000247,3.534e-12,mole,3.534e-12,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C01835_CS,Maltotriose,,,CHEBI:61993; kegg.compound/C01835; sbo/SBO:0000247,3.534e-11,mole,3.534e-11,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_G00343_CS,Maltopentaose,,,CHEBI:62006; sbo/SBO:0000247,3.534e-10,mole,3.534e-10,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00031_CS,(D)-Glucose,,,CHEBI:17634; sbo/SBO:0000247,3.534e-12,mole,3.534e-12,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00031_CY,(D)-Glucose,,,CHEBI:17634; kegg.compound/C00031; sbo/SBO:0000247,1.579698e-11,mole,1.579698e-11,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00569_CY,Arabinogalactan (AG),,,CHEBI:27569; kegg.compound/C00569; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00569Glc_CY,Glucosyl Arabinogalactan (GlcAG),,,CHEBI:27569; kegg.compound/C00569; mod/MOD:00726; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00002tot_CY,ATP pool,,,CHEBI:15422; kegg.compound/C00002; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00008tot_CY,ADP pool,,,CHEBI:16761; kegg.compound/C00008; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00009tot_CY,Orthophosphate(HPi) pool,,,CHEBI:18367; kegg.compound/C00009; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00051_CY,Glutathione (reduced),,,CHEBI:16856; kegg.compound/C00051; sbo/SBO:0000247,1.579698e-09,mole,1.579698e-09,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00660tot_CY,"(D)-Glucose-1,6-bisphosphate pool",,,CHEBI:17680; kegg.compound/C00660; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C03339tot_CY,"2,3-Bisphosphoglycerate pool",,,CHEBI:19324; kegg.compound/C03339; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00103tot_CY,G1P pool,,,CHEBI:29042; kegg.compound/C11450; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,cpd_C00092tot_CY,G6P pool,,,CHEBI:17665; kegg.compound/C00668; sbo/SBO:0000247,1.579698e-08,mole,1.579698e-08,mole,already modal unit
+BioModels,BIOMD0000000353,ec_3_2_1_2_CS,Beta amylase,,,ec-code/3.2.1.2; sbo/SBO:0000014,2.767122e-15,mole,2.767122e-15,mole,already modal unit
+BioModels,BIOMD0000000353,ec_3_2_1_68_CS,Isoamylase,,,ec-code/3.2.1.68; sbo/SBO:0000014,4.17012e-15,mole,4.17012e-15,mole,already modal unit
+BioModels,BIOMD0000000353,ec_2_4_1_25_CS,Disproportionating enzyme 1(DPE1),,,ec-code/2.4.1.25; sbo/SBO:0000014,7.068e-13,mole,7.068e-13,mole,already modal unit
+BioModels,BIOMD0000000353,ec_2_4_1_25_CY,Disproportionating enzyme 2(DPE2),,,ec-code/2.4.1.25; sbo/SBO:0000014,3.159396e-12,mole,3.159396e-12,mole,already modal unit
+BioModels,BIOMD0000000353,ec_2_4_1_1_CY,Cytosolic Glucan phosphorylase,,,ec-code/2.4.1.1; sbo/SBO:0000014,3.159396e-12,mole,3.159396e-12,mole,already modal unit
+BioModels,BIOMD0000000353,ec_2_7_1_1_CY,Hexokinase,,,ec-code/2.7.1.1; sbo/SBO:0000014,1.579698e-11,mole,1.579698e-11,mole,already modal unit
+BioModels,BIOMD0000000353,tc_2_A_84_1_2_CIMS,Maltose exporter (MEX),,,sbo/SBO:0000284; tcdb/2.A.84.1.2,1.4136e-14,mole,1.4136e-14,mole,already modal unit
+BioModels,BIOMD0000000353,tc_2_A_1_1_17_CIMS,Glucose transporter (pGlcT),,,sbo/SBO:0000284; tcdb/2.A.1.1.17,1.4136e-13,mole,1.4136e-13,mole,already modal unit
+BioModels,BIOMD0000000446,UFPT,UFPT,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BiUFP,BiUFP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BiRE1,BiRE1,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BiATF,BiATF,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BiPER,BiPER,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,IRE1A,IRE1A,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,PERKA,PERKA,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,mXbp1u,mXbp1u,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,mXbp1s,mXbp1s,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,Xbp1s,Xbp1s,,,uniprot/P17861,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,mBiPT,mBiPT,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BiPT,BiPT,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,ATF6T,ATF6T,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,ATF6GB,ATF6GB,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,ATF6p50,ATF6p50,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,mWFS1,mWFS1,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,WFS1,WFS1,,,uniprot/O76024,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,ATF4,ATF4,,,uniprot/P18848,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,mCHOP,mCHOP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,CHOP,CHOP,,,uniprot/P35638,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,mGADD34,mGADD34,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,GADD34,GADD34,,,uniprot/O75807,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BCL2T,BCL2T,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BAXmT,BAXmT,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BH3T,BH3T,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BAXmBCL2,BAXmBCL2,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000446,BH3BCL2,BH3BCL2,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_1,Bhi,,free high-affinity binding sites (sites),CHEBI:26667,150.0,mole,150.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_2,VattHi,,virions attached to high-affinity binding sites (virions),go/GO:0019012; go/GO:0019062,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_3,Vex,,virions in the extracellular medium (virions),go/GO:0005576; go/GO:0019012,10.0,mole,10.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_4,Blo,,free low-affinity binding sites (sites),,1000.0,mole,1000.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_5,VattLo,,virions attached to low-affinity binding sites (virions),go/GO:0019012; go/GO:0019062,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_6,Ven,,virions in endosomes (virions),go/GO:0005768; go/GO:0019012,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_7,Vfus,,total amount of virions fused with endosomes (virions),go/GO:0010008; go/GO:0036338; go/GO:0039654,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_8,VpCyt,,parental vRNPs in the cytoplasm (virions),go/GO:0005737; go/GO:0030529,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_9,VpNuc,,vRNPs in the nucleus (virions),go/GO:0005634; go/GO:0030529,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_10,Rc,,nascent cRNA (molecules),go/GO:0001172; go/GO:0019022,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_11,P_Rdrp,,viral polymerase complex (molecules),go/GO:0031381,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_12,RcRdrp,,complex of viral polymerase and cRNA (molecules),go/GO:0019022; go/GO:0031381,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_13,P_Np,,NP proteins (molecules),uniprot/P03466,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_14,P_M1,,M1 proteins (molecules),uniprot/P05777,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_15,VpNucM1,,M1-vRNP complexes in the nucleus (virions),go/GO:0005634; go/GO:0030529; uniprot/P05777,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_16,VpCytM1,,M1-vRNP complexes in the cytoplasm (virions),go/GO:0005737; go/GO:0030529; uniprot/P05777,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_17,Cp,,cRNPs (molecules),go/GO:0030529,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_18,Rv,,nascent vRNA (molecules),taxonomy/211044,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_19,RvRdrp,,complex of viral polymerase and vRNA (molecules),go/GO:0019022; go/GO:0031381,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_20,Rm1,,mRNA of segment 1 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_21,Rm2,,mRNA of segment 2 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_22,Rm3,,mRNA of segment 3 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_23,Rm4,,mRNA of segment 4 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_24,Rm5,,mRNA of segment 5 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_25,Rm6,,mRNA of segment 6 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_26,Rm7,,unspliced mRNA of segment 7 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_27,Rm8,,unspliced mRNA of segment 8 (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_28,P_Pb1,,PB1 proteins (molecules),uniprot/P16511,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_29,P_Pb2,,PB2 proteins (molecules),uniprot/P03427,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_30,P_Pa,,PA proteins (molecules),uniprot/P15659,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_31,P_Nep,,NEP proteins (molecules),uniprot/P03508,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_32,P_Ha,,HA proteins (molecules),uniprot/P03437,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_33,P_Na,,NA proteins (molecules),uniprot/P06820,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_34,P_M2,,M2 proteins (molecules),uniprot/P63231,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_35,Vrel,,total amount of released virions (virions),go/GO:0019012,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_36,total cRNA,,total amount of cRNA in the cell considering all segments (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_37,total cRNA of a segment,,total amount of cRNA in the cell considering an arbitrary segment (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_38,total vRNA,,total amount of vRNA in the cell considering all segments (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000463,species_39,total vRNA of a segment,,total amount of vRNA in the cell considering an arbitrary segments (molecules),,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000495,mw73259e20_240e_4f3a_b2e0_9ca248658898,SerE,,,CHEBI:17822,0.0001,mole,0.0001,mole,already modal unit
+BioModels,BIOMD0000000495,mw919f8a86_e702_4b24_9cd7_adad694fcf9b,ChoE,,,CHEBI:15354,5e-05,mole,5e-05,mole,already modal unit
+BioModels,BIOMD0000000507,species_1,U,,concentration of repressor 1,uniprot/P03023,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000507,species_2,V,,concentration of repressor 2,uniprot/P04483,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000507,species_3,IPTG,,,CHEBI:61448,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000539,A,A,,,CHEBI:36080,40.0,mole,40.0,mole,already modal unit
+BioModels,BIOMD0000000539,AgB,AgB,,,so/SO:0000704,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000539,gB,gB,,,so/SO:0000704,1.0,mole,1.0,mole,already modal unit
+BioModels,BIOMD0000000539,rB,rB,,,CHEBI:33699,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000539,B,B,,,CHEBI:36080,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000539,AB,AB,,,go/GO:0043234,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000540,s3,F6P,,,,14.0774258421,mole,14.0774258421,mole,already modal unit
+BioModels,BIOMD0000000540,s4,"F1,6BP",,,,104.07239819,mole,104.07239819,mole,already modal unit
+BioModels,BIOMD0000000540,s5,PEP,,,,108.094519859,mole,108.094519859,mole,already modal unit
+BioModels,BIOMD0000000540,s6,Isocitrate,,,,1.79487179487,mole,1.79487179487,mole,already modal unit
+BioModels,BIOMD0000000540,s7,2-oxoglutarate,,,,25.1885369533,mole,25.1885369533,mole,already modal unit
+BioModels,BIOMD0000000540,s8,Malate,,,,68.8788335846,mole,68.8788335846,mole,already modal unit
+BioModels,BIOMD0000000540,s9,"F2,6BP",,,,1.0,mole,1.0,mole,already modal unit
+BioModels,BIOMD0000000540,s10,Citrate,,,,17.7476118652,mole,17.7476118652,mole,already modal unit
+BioModels,BIOMD0000000540,s22,F6P_proxy,,,,14.0774258421,mole,14.0774258421,mole,already modal unit
+BioModels,BIOMD0000000540,s22,F6P_proxy,,,CHEBI:57579,14.0774258421,mole,14.0774258421,mole,already modal unit
+BioModels,BIOMD0000000541,s1,PFKL,,,,1.235570941,mole,1.235570941,mole,already modal unit
+BioModels,BIOMD0000000541,s3,F6P,,,,14.0774258421,mole,14.0774258421,mole,already modal unit
+BioModels,BIOMD0000000541,s4,"F1,6BP",,,,104.07239819,mole,104.07239819,mole,already modal unit
+BioModels,BIOMD0000000541,s13,pPFKL,,,,0.759332005,mole,0.759332005,mole,already modal unit
+BioModels,BIOMD0000000541,s22,F6P_proxy,,,,14.0774258421,mole,14.0774258421,mole,already modal unit
+BioModels,BIOMD0000000541,s1,PFKL,,,uniprot/P17858,1.235570941,mole,1.235570941,mole,already modal unit
+BioModels,BIOMD0000000541,s13,pPFKL,,,pato/PATO:0002220; uniprot/P17858,0.759332005,mole,0.759332005,mole,already modal unit
+BioModels,BIOMD0000000541,s22,F6P_proxy,,,CHEBI:57579,14.0774258421,mole,14.0774258421,mole,already modal unit
+BioModels,BIOMD0000000545,CS,CS,,,uniprot/P43254; uniprot/Q9SYX2,0.2,mole,0.2,mole,already modal unit
+BioModels,BIOMD0000000545,CD,CD,,,uniprot/Q8LGH4; uniprot/Q9M086,10.0,mole,10.0,mole,already modal unit
+BioModels,BIOMD0000000545,CDCS,CDCS,,,uniprot/P43254; uniprot/Q8LGH4; uniprot/Q9M086; uniprot/Q9SYX2,2.0,mole,2.0,mole,already modal unit
+BioModels,BIOMD0000000545,UVR8M,UVR8M,,,uniprot/Q9FN03,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000545,UCS,UCS,,,uniprot/P43254; uniprot/Q9FN03; uniprot/Q9SYX2,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000545,UVR8D,UVR8D,,,uniprot/Q9FN03,20.0,mole,20.0,mole,already modal unit
+BioModels,BIOMD0000000545,RUP,RUP,,,uniprot/Q9LTJ6,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000545,UR,UR,,,uniprot/Q9FFA7; uniprot/Q9LTJ6,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000545,UVR8_M,UVR8_M,,,uniprot/Q9FN03,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000546,s1,Ep,,Initial no. of uninfected and infectible epithelial cells per lung,fma/FMA:66768,580000.0,mole,580000.0,mole,already modal unit
+BioModels,BIOMD0000000546,s2,Eps,,This entity is refered as Ep* in the paper. Infected epithelial cells per lung.,fma/FMA:66768,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000546,s3,V,,Infective viral titer (EID50/ml),taxonomy/132504,1000.0,mole,1000.0,mole,already modal unit
+BioModels,BIOMD0000000546,s1,Ep,,Initial no. of uninfected and infectible epithelial cells per lung,fma/FMA:66768,580000.0,mole,580000.0,mole,already modal unit
+BioModels,BIOMD0000000546,s2,Eps,,This entity is refered as Ep* in the paper. Infected epithelial cells per lung.,fma/FMA:66768,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000546,s3,V,,Infective viral titer (EID50/ml),taxonomy/132504,1000.0,mole,1000.0,mole,already modal unit
+BioModels,BIOMD0000000585,Ifng,Ifng,,,,100.0,mole,100.0,mole,already modal unit
+BioModels,BIOMD0000000585,II,II,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,d1,d1,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,d2,d2,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,d3,d3,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,d4,d4,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,Stat1Pd,STAT1Dc,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,Stat1Pdn,STAT1Dn,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,i1,i1,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,i2,i2,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,i3,i3,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,i4,i4,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,j1,j1,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,j2,j2,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,j3,j3,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,j4,j4,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,Ir,Ir,,,,0.00131284,mole,0.00131284,mole,already modal unit
+BioModels,BIOMD0000000585,Stat1U,STAT1Uc,,,,0.907502,mole,0.907502,mole,already modal unit
+BioModels,BIOMD0000000585,Stat1Un,STAT1Un,,,,0.914104,mole,0.914104,mole,already modal unit
+BioModels,BIOMD0000000585,mRNA,SOCS1,,,,0.208345,mole,0.208345,mole,already modal unit
+BioModels,BIOMD0000000585,Stat1ex,STAT1 (observed),,,ensembl/ENSG00000115415; hgnc.symbol/STAT1,0.9091525,mole,0.9091525,mole,already modal unit
+BioModels,BIOMD0000000585,Stat1Pex,STAT1D (observed),,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000585,Socs1ex,SOCS1 (observed),,,ensembl/ENSG00000185338; hgnc.symbol/SOCS1,0.117925561795,mole,0.117925561795,mole,already modal unit
+BioModels,BIOMD0000000585,RSNCex,RSNC (observed),,,,1.00727491509661,mole,1.00727491509661,mole,already modal unit
+BioModels,BIOMD0000000585,RSPNCex,RSPNC (observed),,,,,mole,,,no numeric value
+BioModels,BIOMD0000000615,As,As,,α-syn monomer concentration in the soma,uniprot/P37840,0.006,mole,0.006,mole,already modal unit
+BioModels,BIOMD0000000615,Bs,Bs,,α-syn concentration in the misfolded state in the soma,uniprot/P37840,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000615,Asyn,Asyn,,α-syn monomer concentration in the synapse,uniprot/P37840,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000615,Bsyn,Bsyn,,α-syn concentration in the misfolded state in the synapse,uniprot/P37840,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000616,n,n,,Active neutrophils,bto/BTO:0000130,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000616,c,c,,Pro-inﬂammatory mediators,uniprot/P10145,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000616,a,a,,Apoptotic neutrophils,bto/BTO:0000130,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000616,m,m,,Macrophages,bto/BTO:0000801,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CArt,CArt,,Amount of APAP in the arteries of the gut in moles.,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CGut,CGut,,Amount of APAP in the gut (small intestine) blood in moles.,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,AGutlumen,AGutlumen,,Amount of APAP in the lumen of the gut in moles.,,0.0093,mole,0.0093,mole,already modal unit
+BioModels,BIOMD0000000619,CLung,CLung,,Amount of APAP in the lung blood in moles.,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CVen,CVen,,Amount of APAP in the venous blood in moles.,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CRest,CRest,,"Amount of APAP in the ""rest of the body"" in moles.",,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CLiver,CLiver,,Amount of APAP in the liver blood in moles.,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CMetabolized,CMetabolized,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CKidney,CKidney,,Amount of APAP in the kidney blood in moles.,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000619,CTubules,CTubules,,Amount of APAP in the Kidney Tubules in moles.,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,SPB_B,B,,,,8.33e-05,mole,8.33e-05,mole,already modal unit
+BioModels,BIOMD0000000701,SPB_T,T,,,,0.000166,mole,0.000166,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1,Bfa1,,,,2.03e-08,mole,2.03e-08,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1P4,Bfa1P4,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1P5,Bfa1P5,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Tem1GTP,Tem1GTP,,,,4.91e-08,mole,4.91e-08,mole,already modal unit
+BioModels,BIOMD0000000701,Tem1GDP,Tem1GDP,,,,7.99e-09,mole,7.99e-09,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1,B-Bfa1,,,,8.33e-05,mole,8.33e-05,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1P4,B-Bfa1P4,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1P5,B-Bfa1P5,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,T_Tem1GTP,T-Tem1GTP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,T_Tem1GDP,T-Tem1GDP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1_Tem1GTP,B-Bfa1-Tem1GTP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1P4_Tem1GTP,B-Bfa1P4-Tem1GTP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1P5_Tem1GTP,B-Bfa1P5-Tem1GTP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1_Tem1GDP,B-Bfa1-Tem1GDP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1P4_Tem1GDP,B-Bfa1P4-Tem1GDP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,B_Bfa1P5_Tem1GDP,B-Bfa1P5-Tem1GDP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1_Tem1GTP,Bfa1-Tem1GTP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1P4_Tem1GTP,Bfa1P4-Tem1GTP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1P5_Tem1GTP,Bfa1P5-Tem1GTP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1_Tem1GDP,Bfa1-Tem1GDP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1P4_Tem1GDP,Bfa1P4-Tem1GDP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000701,Bfa1P5_Tem1GDP,Bfa1P5-Tem1GDP,,,,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000000917,Monoaminergic__MA__voltage,Monoaminergic (MA) voltage,,,ncit/C2321; ncit/C43382; ncit/C62025; ncit/C70813; ncit/C73238; omit/OMIT:0026787,1.0,mole,1.0,mole,already modal unit
+BioModels,BIOMD0000000917,Ventrolateral_preopticarea__VLPO__voltage,Ventrolateral preopticarea (VLPO) voltage,,,ncit/C43382; ncit/C70813; omit/OMIT:0026787; omit/OMIT:0027571,-10.0,mole,-10.0,mole,already modal unit
+BioModels,BIOMD0000000917,Somnogen_level_H,Somnogen level H,,,ncit/C207,10.0,mole,10.0,mole,already modal unit
+BioModels,BIOMD0000000927,aux,aux,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,IAAm,IAAm,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,IAAp,IAAp,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,ARF,ARF,,,,10.0,substance,10.0,mole,converted
+BioModels,BIOMD0000000927,,,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,ARFIAA,ARFIAA,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,ARF2,ARF2,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,auxTIR1,auxTIR1,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,auxTIR1IAA,auxTIR1IAA,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000000927,TIR1,TIR1,,,,18.51,substance,18.51,mole,converted
+BioModels,BIOMD0000000927,IAAstar,IAAstar,,,,0.0,substance,0.0,mole,converted
+BioModels,BIOMD0000001010,p53,p53,,,uniprot/P04637,0.36,mole,0.36,mole,already modal unit
+BioModels,BIOMD0000001010,DNAdamage,DNAdamage,,,ncit/C16507,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001010,MDM2,MDM2,,,uniprot/Q00987,0.71,mole,0.71,mole,already modal unit
+BioModels,BIOMD0000001010,p53,p53,,,uniprot/P04637,0.36,mole,0.36,mole,already modal unit
+BioModels,BIOMD0000001010,DNAdamage,DNAdamage,,,ncit/C16507,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001010,MDM2,MDM2,,,uniprot/Q00987,0.71,mole,0.71,mole,already modal unit
+BioModels,BIOMD0000001015,H,CD4+_T_Helper_cells_(H),,,cl/CL:0000492,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001015,D,Damaged_fibres_(D),,,bto/BTO:0000888; ncit/C61555,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001015,M,Macrophages_(M),,,omit/0009339,400.0,mole,400.0,mole,already modal unit
+BioModels,BIOMD0000001015,C,CD8+_cytotoxic_T_lymphocytes_(C),,,cl/CL:0000794,4.0,mole,4.0,mole,already modal unit
+BioModels,BIOMD0000001015,N,Normal_fibres_(N),,,bto/BTO:0000888,100.0,mole,100.0,mole,already modal unit
+BioModels,BIOMD0000001015,R,Regenerative_fibres_(R),,,bto/BTO:0000888; ncit/C17083,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001019,Cm,Cm,,,bto/BTO:0003435,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001019,Ct,Ct,,,ncit/C177284,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001019,T,T,,,ncit/C9357,2000000.0,mole,2000000.0,mole,already modal unit
+BioModels,BIOMD0000001020,Cm,Cm,,,bto/BTO:0003435,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001020,Ct,Ct,,,ncit/C177284,0.0,mole,0.0,mole,already modal unit
+BioModels,BIOMD0000001020,T,T,,,ncit/C9357,3000000.0,mole,3000000.0,mole,already modal unit
