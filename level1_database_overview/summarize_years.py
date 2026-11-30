@@ -11,6 +11,7 @@ SITE_INVENTORY = LEVEL1 / "biomodels_site_inventory.csv"
 VCELL_METADATA = ROOT / "data" / "vcell" / "raw" / "models_metadata.csv"
 CELLML_METADATA = ROOT / "data" / "physiome" / "raw" / "models_metadata.csv"
 CELLML_SOURCE_METADATA = ROOT / "data" / "physiome" / "raw" / "cellml_source_metadata.csv"
+JWS_ONLINE_METADATA = ROOT / "data" / "jws" / "online_model_metadata.csv"
 OUT = ROOT / "data" / "level1" / "year_distributions.csv"
 
 
@@ -74,6 +75,17 @@ if cellml_rows:
         cellml_rows,
         "source_view_file_date",
         total_count=cellml_total,
+    )
+
+jws_rows = read(JWS_ONLINE_METADATA)
+if jws_rows:
+    add_distribution(
+        output,
+        "JWS",
+        "all",
+        "SBML model dcterms:created",
+        jws_rows,
+        "model_created_date",
     )
 
 OUT.parent.mkdir(parents=True, exist_ok=True)

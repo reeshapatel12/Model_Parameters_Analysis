@@ -112,6 +112,8 @@ def main():
         if row.get("author_status") in {"found", "no_authors"}
     ]
     jws = read(DATA / "jws/model_inventory.csv")
+    jws_online_path = DATA / "jws/online_model_metadata.csv"
+    jws_online = read(jws_online_path) if jws_online_path.exists() else []
     site_inventory_path = OUT / "biomodels_site_inventory.csv"
     site_inventory = read(site_inventory_path) if site_inventory_path.exists() else []
     created_dates_path = OUT / "bmdb_curated_created_dates.csv"
@@ -122,8 +124,12 @@ def main():
             "database": "JWS",
             "metadata": jws,
             "model_key": "Model",
-            "author_key": None,
-            "author_source": "not available in the local JWS inventory",
+            "author_rows": jws_online,
+            "author_key": "author_list" if jws_online else None,
+            "author_source": (
+                "JWS SBML model creators; otherwise linked manuscript authors"
+                if jws_online else "not available in the local JWS inventory"
+            ),
             "parameters": read(DATA / "jws/parameters.csv"),
             "parameter_model_key": "Model",
             "unit_key": "Units",
@@ -229,6 +235,13 @@ def main():
         if source["database"] == "VCDB (VCell)":
             latest_date = latest_vcell_saved_date(metadata)
             latest_date_basis = "saved_date (UTC)" if latest_date else ""
+        elif source["database"] == "JWS" and jws_online:
+            latest_date = max(
+                (row.get("model_created_date", "") for row in jws_online
+                 if row.get("model_created_date", "")),
+                default="",
+            )
+            latest_date_basis = "SBML model dcterms:created" if latest_date else ""
         elif source["database"].startswith("CellML") and cellml_source_metadata:
             latest_date = max(
                 (row.get("source_view_file_date", "") for row in cellml_source_metadata
@@ -252,10 +265,22 @@ def main():
              if row.get("dcterms_created", "")),
             default="",
         )
-        date_coverage = (
-            f"{dated_models}/{len(created_dates)}"
-            if source["database"] == "BMDB curated" and created_dates else ""
-        )
+        if source["database"] == "JWS" and jws_online:
+            jws_dated_models = sum(bool(row.get("model_created_date", "")) for row in jws_online)
+            jws_assessed = sum(row.get("sbml_fetch_status") == "ok" for row in jws_online)
+            date_coverage = f"{jws_dated_models}/{jws_assessed}" if jws_assessed else ""
+            last_created = max(
+                (row.get("model_created_date", "") for row in jws_online
+                 if row.get("model_created_date", "")),
+                default="",
+            )
+        else:
+            date_coverage = (
+                f"{dated_models}/{len(created_dates)}"
+                if source["database"] == "BMDB curated" and created_dates else ""
+            )
+            if source["database"] == "JWS":
+                last_created = ""
         source_view_date_coverage = ""
         if source["database"].startswith("CellML") and cellml_source_metadata:
             dated_source_models = sum(
@@ -280,7 +305,9 @@ def main():
             "unit_source": source["unit_source"],
             "models_with_dcterms_created": date_coverage,
             "models_with_source_view_file_date": source_view_date_coverage,
-            "last_dcterms_created": last_created if source["database"] == "BMDB curated" else "",
+            "last_dcterms_created": (
+                last_created if source["database"] in {"BMDB curated", "JWS"} else ""
+            ),
             "latest_model_date": latest_date,
             "latest_model_date_basis": latest_date_basis,
             "year_distribution": "see year_distributions.csv; date basis is shown per row",

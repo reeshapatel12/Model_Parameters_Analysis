@@ -49,3 +49,5 @@ The number checked can be smaller than `total_models` when source information is
 - `annotated_pct`: annotated models divided by `models`, multiplied by 100.
 
 CellML's year basis is the PMR source-view file/revision date, not a confirmed original upload date.
+
+For JWS, `author_list` uses model creators from SBML `dcterms:creator` when present; otherwise it uses authors from the linked manuscript, who are not confirmed model uploaders. JWS publication year is stored in `publication_year`. `model_year` uses SBML `dcterms:created` when present; the JWS API does not expose a separate model upload date. JWS model-level annotations are read from RDF attached directly to the SBML model, not from its species, reactions, or compartments.

@@ -108,6 +108,8 @@ def vcell_saved_year(value):
 
 def type_class(value):
     value = clean(value).casefold()
+    if not is_present(value):
+        return ""
     if re.search(r"\bpde\b|partial differential equation", value):
         return "PDE"
     if re.search(r"\bode\b|ordinary differential equation", value):
@@ -177,6 +179,10 @@ def build_records():
     }
     vcell = read(DATA / "vcell/raw/models_metadata.csv")
     jws = read(DATA / "jws/model_inventory.csv")
+    jws_online = read(DATA / "jws/online_model_metadata.csv", optional=True)
+    jws_online_by_id = {
+        row["model_id"]: row for row in jws_online if row.get("model_id")
+    }
     bmdb_annotations = read(DATA / "curated/annotations/curated_biomodel_annotations.csv")
     cellml_annotations = read(DATA / "detailed_cellml/cellml_annotations_values.csv")
     jws_references = read(DATA / "jws/model_references.csv")
@@ -212,7 +218,13 @@ def build_records():
     jws_annotation_by_id = {}
     for row in jws_references:
         model_id = row.get("Model", "").strip()
-        term = "; ".join(value for value in (row.get("Qualifier", ""), row.get("Database ID", "")) if value)
+        term = ":".join(
+            value for value in (
+                row.get("Qualifier", ""),
+                row.get("Database", ""),
+                row.get("Database ID", ""),
+            ) if value
+        )
         if model_id and term:
             jws_annotation_by_id.setdefault(model_id, []).append(term)
 
@@ -234,12 +246,27 @@ def build_records():
     records = []
     for row in jws:
         model_id = row.get("Model", "").strip()
+        online = jws_online_by_id.get(model_id, {})
         raw_type = row.get("Model type", "")
         references = "; ".join(jws_annotation_by_id.get(model_id, []))
+        created = online.get("model_created_date", "")
+        publication_ids = online.get("publication_ids", "")
+        publication_title = online.get("publication_title", "")
         records.append(model_row(
             "JWS", model_id,
+            year=year_from_date(created),
+            year_basis="JWS SBML dcterms:created" if year_from_date(created) else "",
+            publication_year=online.get("publication_year", ""),
+            publication_ids=publication_ids,
+            publication_title=publication_title,
+            has_publication=online.get("has_publication", "").casefold() == "true",
+            author_list=online.get("author_list", ""),
+            author_source=online.get("author_source", ""),
             annotation_terms=references,
-            annotation_source="data/jws/model_references.csv",
+            annotation_source=(
+                "Direct model-level RDF annotations in downloaded JWS SBML"
+                if jws_online else "data/jws/model_references.csv"
+            ),
             model_type=raw_type,
             type_source="data/jws/model_inventory.csv Model type",
         ))
@@ -330,18 +357,67 @@ def build_records():
             type_source="VCell model metadata",
         ))
 
+    jws_sbml_assessed = sum(
+        row.get("sbml_fetch_status") == "ok" for row in jws_online
+    ) if jws_online else len(jws)
+    jws_models_with_dates = sum(
+        is_present(row.get("model_created_date", "")) for row in jws_online
+    )
+    jws_manuscripts_assessed = sum(
+        row.get("manuscript_fetch_status") in {
+            "ok", "no_manuscript_link", "no_manuscript_link_page_confirmed"
+        }
+        for row in jws_online
+    ) if jws_online else 0
     return records, {
         "JWS": {
             "model_count": len(jws),
-            "annotation_assessed": len(jws),
-            "unavailable_fields": {
+            "annotation_assessed": jws_sbml_assessed,
+            "assessed_by_field": {
+                "model_year": jws_sbml_assessed,
+                "publication_year": jws_manuscripts_assessed,
+                "publication": jws_manuscripts_assessed,
+                "author": jws_manuscripts_assessed,
+                "model_level_annotations": jws_sbml_assessed,
+            } if jws_online else {},
+            "unavailable_fields": set() if jws_online else {
                 "model_year", "publication_year", "publication", "author"
             },
-            "author_source": "No author field in local JWS inventory",
-            "publication_source": "No publication metadata in local model inventory",
-            "year_source": "No upload/creation date in local JWS inventory",
+            "author_source": (
+                "JWS SBML model dcterms:creator; otherwise linked manuscript authors"
+                if jws_online else "No author field in local JWS inventory"
+            ),
+            "publication_source": (
+                "JWS REST API linked manuscript metadata"
+                if jws_online else "No publication metadata in local model inventory"
+            ),
+            "year_source": (
+                "JWS SBML dcterms:created when present; no separate model upload "
+                "date is exposed, and publication year is stored separately"
+                if jws_online else "No upload/creation date in local JWS inventory"
+            ),
             "type_source": "JWS inventory Model type; no ODE/PDE labels",
-            "annotation_source": "Model References table",
+            "annotation_source": (
+                "Direct model-level RDF in downloaded JWS SBML"
+                if jws_online else "Model References table"
+            ),
+            "field_notes": {
+                "author": (
+                    "SBML model creators are used when present; otherwise the names "
+                    "are authors of the associated publication, not verified uploaders."
+                ),
+                "model_year": (
+                    "JWS model date comes from SBML dcterms:created when present; "
+                    "publication year is listed separately."
+                    if jws_models_with_dates else
+                    "No JWS model creation date was found in successfully parsed "
+                    "SBML; publication year is listed separately."
+                ),
+                "model_level_annotations": (
+                    "Only RDF annotations on the SBML model itself are counted, "
+                    "not annotations on species, reactions, or compartments."
+                ),
+            },
         },
         "BMDB curated": {
             "model_count": len(curated),
@@ -414,6 +490,7 @@ def build_coverage(records, source_info):
         total = info["model_count"]
         for field, check, source, notes in field_checks:
             unavailable = field in info.get("unavailable_fields", set())
+            notes = info.get("field_notes", {}).get(field, notes)
             count = "" if unavailable else sum(check(row) for row in rows)
             assessed = (
                 0 if unavailable

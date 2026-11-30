@@ -1,9 +1,9 @@
 database,metadata_field,total_models,models_with_field,pct_of_models,models_assessed,pct_of_assessed,source,notes
-JWS,model_year,676,,,0,,No upload/creation date in local JWS inventory,Model year from the available database date; exact basis is retained per model.
-JWS,publication_year,676,,,0,,No publication metadata in local model inventory,Publication year is reported separately from model upload/creation year.
-JWS,publication,676,,,0,,No publication metadata in local model inventory,"At least one publication identifier, title, journal, or citation is present."
-JWS,model_level_annotations,676,0,0.0,676,0.0,Model References table,Only annotations attached to the model itself are counted.
-JWS,author,676,,,0,,No author field in local JWS inventory,Presence of the requested source-specific author field.
+JWS,model_year,676,0,0.0,675,0.0,"JWS SBML dcterms:created when present; no separate model upload date is exposed, and publication year is stored separately",No JWS model creation date was found in successfully parsed SBML; publication year is listed separately.
+JWS,publication_year,676,524,77.51,675,77.63,JWS REST API linked manuscript metadata,Publication year is reported separately from model upload/creation year.
+JWS,publication,676,525,77.66,675,77.78,JWS REST API linked manuscript metadata,"At least one publication identifier, title, journal, or citation is present."
+JWS,model_level_annotations,676,0,0.0,675,0.0,Direct model-level RDF in downloaded JWS SBML,"Only RDF annotations on the SBML model itself are counted, not annotations on species, reactions, or compartments."
+JWS,author,676,524,77.51,675,77.63,JWS SBML model dcterms:creator; otherwise linked manuscript authors,"SBML model creators are used when present; otherwise the names are authors of the associated publication, not verified uploaders."
 JWS,model_type_metadata,676,247,36.54,676,36.54,JWS inventory Model type; no ODE/PDE labels,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
 JWS,type_ODE_or_PDE,676,0,0.0,676,0.0,JWS inventory Model type; no ODE/PDE labels,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
 BMDB curated,model_year,1096,1096,100.0,1096,100.0,"dcterms:created, then site submission date",Model year from the available database date; exact basis is retained per model.
