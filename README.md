@@ -5,6 +5,14 @@ What statistical distributions characterize the numerical parameters used in pub
 
 Pipeline scripts are grouped by source: `curated_biomodels/`, `uncurated_biomodels/`, `cellml_models/` (Physiome), and `vcell_models/`. Curated BioModels species scripts are in `curated_biomodels/species/`; model annotation scripts are in `curated_biomodels/annotations/`. Run commands from the project root as shown below.
 
+## JWS Online annotated elements
+
+`jws_models/jws_full_extraction.py` coordinates the JWS harvest. Catalog paging is in `jws_models/jws_catalog.py`, SBML table extraction is in `jws_models/jws_sbml.py`, low-level XML and annotation helpers are in `jws_models/jws_sbml_utils.py`, workbook columns and repository constants are in `jws_models/jws_config.py`, and CSV/XLSX writing is in `jws_models/jws_export.py`. Together they enumerate every page of the public JWS `/models/` catalog, download each listed model's SBML, and extract directly RDF-annotated model elements plus related links, reaction kinetics, parameters, model references, and inventory. The output workbook `data/jws/jws_annotated_model_elements_full.xlsx` follows the supplied workbook's sheet names, column order, and header styling. CSV tables and a per-page catalog audit are also written. The SBML files are cached under `data/jws/sbml_cache/` so later runs can reuse successful downloads. A complete run does not apply a model limit.
+
+```sh
+python jws_models/jws_full_extraction.py
+```
+
 ## Extraction and unit statistics
 
 `curated_biomodels/extract_params.py` extracts only curated BioModels records (`BIOMD…` identifiers) and marks each row with `curated=true`. It records model time units, compartment sizes, and species initial amounts/concentrations as distinct `record_type` values, alongside global and kinetic parameters. Curated pipeline files are isolated under `data/curated/`: raw tables in `raw/`, reports in `statistics/`, normalized parameters in `processed/`, and unit defaults in `config/`.
@@ -23,7 +31,7 @@ Run `curated_biomodels/annotations/analyze_curated_biomodel_annotations.py` afte
 
 ## Curated BioModels species
 
-`curated_biomodels/species/extract_curated_species.py` creates a species-level table from curated `BIOMD…` models only at `data/curated/annotations/species_raw.csv`. It includes model and species identifiers, organism, text from each species `<notes>` block, species annotations (semicolon-separated when multiple identifiers exist), the SBML initial amount or concentration, and units. `curated_biomodels/species/analyze_curated_species_annotations.py` counts each annotation identifier by namespace and adds a `no data` count for species with no identifier in that namespace; it writes `data/curated/annotations/species_annotation_statistics.csv`. `curated_biomodels/species/process_curated_species.py` parses units, selects the most frequent exact unit string among units dimensionally equivalent to moles, and converts those species values to that unit. Non-mole, missing, and unparseable units remain visible with a conversion status. Output is `data/curated/annotations/species_processed.csv`. `curated_biomodels/species/analyze_curated_taxonomy_uniprot_values.py` writes the value distribution for the most frequent taxonomy–UniProt combination.
+`curated_biomodels/species/extract_curated_species.py` creates a species-level table from curated `BIOMD…` models only at `data/curated/annotations/species_raw.csv`. It includes model and species identifiers, organism, text from each species `<notes>` block, species annotations (semicolon-separated when multiple identifiers exist), the SBML initial amount or concentration, and units. `curated_biomodels/species/analyze_curated_species_annotations.py` counts each annotation identifier by namespace and adds a `no data` count for species with no identifier in that namespace; it writes `data/curated/annotations/species_annotation_statistics.csv`. `curated_biomodels/species/process_curated_species.py` includes only species whose units have the dimensionality of moles and converts their values to `mole`; species with other, missing, or unparseable units are excluded. Output is `data/curated/annotations/species_processed.csv`. `curated_biomodels/species/analyze_curated_taxonomy_uniprot_values.py` writes the value distribution for the most frequent taxonomy–UniProt combination.
 
 ```sh
 python curated_biomodels/species/extract_curated_species.py
@@ -37,11 +45,57 @@ python curated_biomodels/annotations/extract_curated_biomodel_annotations.py
 python curated_biomodels/annotations/analyze_curated_biomodel_annotations.py
 ```
 
+## Detailed curated BioModels extraction
+
+The separate modules under `curated_biomodels/detailed/` create a detailed curated BioModels workbook with the same seven-sheet layout and annotation fields as the JWS workbook. The extractor uses only curated `BIOMD…` identifiers, scans nested OMEX archives, and supports both SBML and direct CellML variable annotations. It writes the workbook, CSV tables, model audit, and OMEX cache under `data/detailed_curated/`.
+
+```sh
+python curated_biomodels/detailed/extract_detailed_curated.py
+```
+
 Run `python curated_biomodels/analyze_units.py` after extraction to generate `data/curated/statistics/unit_frequency.csv` and `unit_summary.json`. Frequencies are grouped by record type, and `data/curated/config/default_units.json` contains the most common parseable unit for each dimension.
 
 The analysis also refreshes `data/curated/statistics/failed_models.csv`. A model is marked `non_normalizable_units` when a declared unit cannot be parsed, when a time unit is not a time dimension, when a compartment size unit is not a spatial dimension (including dimensionless or unresolved `volume`), or when a species unit is not a substance, mass, or dimensionless unit. The raw unit values and unit-frequency counts are retained for review; only role-compatible, parseable units contribute to default-unit selection.
 
 Each parameter row includes the selected model context needed for analysis: `model_id`, `model_name`, organism, authors, publication ID and title, cell type, tissue, disease, pathway, modeling approach, model type, and format. Rows share the stable `model_id` key; `data/curated/raw/models_metadata.csv` stores the broader set of identifiable named metadata fields, including journal, year, description, and submitter. It does not store the full API JSON response.
+
+## Level 1 database overview
+
+The Level 1 workflow summarizes database inventories before comparing individual model elements. Run these steps from the repository root:
+
+```sh
+python level1_database_overview/fetch_biomodels_catalog.py
+python level1_database_overview/extract_bmdb_created_dates.py
+python level1_database_overview/summarize_years.py
+python level1_database_overview/summarize_counts.py
+```
+
+The catalog step records BioModels curated, uncurated, and automatically generated records with site submission/modification dates. The creation-date step discovers the current BioModels SBML release archive, streams it once, and extracts curated-model `dcterms:created` values. It also retains each model's site submission date as a separate field so XML creation metadata is not confused with when BioModels first received the model. The summary scripts can run on saved inputs without making network requests.
+
+Outputs are written under `data/level1/`. `database_counts.csv` reports available model, author, annotation, and explicit-unit counts/percentages plus latest-date fields with their date basis. `year_distributions.csv` groups BioModels by curation origin and date basis (`dcterms:created` versus site submission date); it also includes VCell `saved_date` years in UTC. Coverage rows show dated versus total records. Blank values mean the repository does not currently have the required metadata or element extraction for that measure; they should not be read as zero. Unit placeholders such as “not explicitly declared” do not count as declared units. JWS and CellML upload/creation dates are not inferred where the current inventories do not provide them.
+
+## Level 2 model metadata
+
+After refreshing the source inventories and Level 1 date tables, run:
+
+```sh
+python cellml_models/enrich_physiome_metadata.py
+python level1_database_overview/summarize_years.py
+python level1_database_overview/summarize_counts.py
+python level2_model_metadata/summarize_metadata.py
+```
+
+The Level 2 script writes `data/level2/model_metadata_by_model.csv`, `metadata_coverage.csv`, and `model_level_annotations_by_year.csv`. Coverage separates model upload/creation year from publication year, and reports publication, model-level annotation, author, and explicit model-type coverage. It classifies ODE/PDE only from explicit type metadata; other type labels and missing values are not inferred. Author sources are source-specific, including BioModels `bibo:authorList`, rather than treating submitters as authors. CellML `dc:creator` values come from the model's source XML and can represent cited publication authors rather than repository submitters. CellML model annotations are joined by source file (not only by exposure/workspace) to avoid assigning one file's annotation to sibling models. Percentages include both total-inventory and assessed denominators where annotation audits cover only part of an inventory. If a source inventory does not expose a field, its count and percentages are blank and `models_assessed` is zero rather than treating unavailable data as a measured zero.
+
+## Annual model and annotation graphics
+
+After generating the Level 1 and Level 2 summaries, run:
+
+```sh
+python analysis/plot_model_year_trends.py
+```
+
+The script writes three PNGs to `data/figures/`: annual model counts by database (plus a total), model-level annotation percentages by year (per assessed database and combined), and combined annual annotation counts. It requires Matplotlib. The plots use each database's available date basis: dated BioModels site submissions across model origins, CellML PMR source-view file dates, and VCell `saved_date` in UTC. Undated BioModels autogenerated records and JWS are omitted from annual model counts. Annotation rates are limited to BMDB curated, file-backed CellML, and VCell, where annual model-level annotation assessments are available. JWS and BMDB uncurated/autogenerated models are not counted as unannotated; their annual annotation data is unavailable. CellML source-view dates are revision-file dates, not confirmed model upload dates.
 
 ## Uncurated and automatically generated BioModels
 
@@ -82,3 +136,5 @@ python cellml_models/normalize_physiome_params.py
 ```
 
 Outputs are isolated under `data/physiome/`. The extractor resumes model IDs already saved in `models_metadata.csv`; use `python cellml_models/extract_physiome_params.py --restart` to replace the previous extraction.
+
+Run `python cellml_models/enrich_physiome_metadata.py` after extracting the CellML inventory. It reads author metadata (`dc:creator`) from each CellML source file and the per-file date shown in PMR's workspace source view, writing `data/physiome/raw/cellml_source_metadata.csv`. The source-view date is the file's date in that workspace revision; it is a useful dated-source proxy, not a guaranteed original upload date. The Level 1 and Level 2 summary scripts include these dates and authors after this enrichment step.
