@@ -17,7 +17,7 @@ This directory contains source inventories, intermediate tables, analysis summar
 
 ## Common interpretation notes
 
-- Blank metadata and coverage fields mean the source field was unavailable or not assessed; they should not automatically be interpreted as zero.
+- Blank metadata and coverage fields mean the source information was unavailable or not checked; do not automatically interpret them as zero.
 - Normalized data retains source values/units where applicable. Check each folder guide for the conversion status and any exclusions.
 - Date columns retain their source basis. In particular, CellML year values use PMR source-view file/revision dates, not confirmed original upload dates.
 - Run pipeline commands from the repository root. The [repository README](../README.md) describes the extraction and analysis workflows.

@@ -28,14 +28,16 @@ These tables summarize metadata per model, field coverage, and annotation rates 
 ### `metadata_coverage.csv`
 
 - `database`: source database/subset.
-- `metadata_field`: field being assessed, such as author, publication, year, annotation, or type.
+- `metadata_field`: field being checked, such as author, publication, year, annotation, or type.
 - `total_models`: full model inventory size.
 - `models_with_field`: models where the field is present.
 - `pct_of_models`: `models_with_field` divided by `total_models`, multiplied by 100.
-- `models_assessed`: models for which this field was actually assessed.
-- `pct_of_assessed`: models with the field divided by `models_assessed`, multiplied by 100.
+- `models_assessed`: models for which the source provided enough information to check this field.
+- `pct_of_assessed`: models with the field divided by the number of models that could be checked, multiplied by 100.
 - `source`: metadata table or source field used.
 - `notes`: interpretation and availability caveats.
+
+The number checked can be smaller than `total_models` when source information is missing. Those models are unknown for that field; they are not counted as models without it.
 
 ### `model_level_annotations_by_year.csv`
 
