@@ -1,5 +1,6 @@
 """Plot annual model counts and model-level annotation coverage."""
 import csv
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -10,6 +11,12 @@ import matplotlib.pyplot as plt
 
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from global_properties import NEUTRAL_COLOR, database_color
+
+
 DATA = ROOT / "data"
 LEVEL1 = DATA / "level1"
 LEVEL2 = DATA / "level2"
@@ -139,12 +146,13 @@ def plot_model_distribution(counts, years):
     ):
         values = counts.get(database, Counter())
         ax.plot(years, [values[year] for year in years], marker="o",
-                linewidth=1.8, markersize=4, label=label)
+                linewidth=1.8, markersize=4, label=label,
+                color=database_color(database))
 
     total = Counter()
     for values in counts.values():
         total.update(values)
-    ax.plot(years, [total[year] for year in years], color="black",
+    ax.plot(years, [total[year] for year in years], color=NEUTRAL_COLOR,
             linestyle="--", linewidth=2.2, marker=".", label="Total (dated inventories)")
     ax.set(title="Models by year and database",
            xlabel="Year", ylabel="Models with an available year")
@@ -180,7 +188,7 @@ def plot_annotation_percentages(annual, years):
             totals[(year, "assessed")] += assessed
             totals[(year, "annotated")] += annotated
         ax.plot(years, percentages, marker="o", linewidth=1.8,
-                markersize=4, label=label)
+                markersize=4, label=label, color=database_color(database))
 
     total_percentages = []
     for year in years:
@@ -189,7 +197,7 @@ def plot_annotation_percentages(annual, years):
         total_percentages.append(
             100 * annotated / assessed if assessed else float("nan")
         )
-    ax.plot(years, total_percentages, color="black", linestyle="--",
+    ax.plot(years, total_percentages, color=NEUTRAL_COLOR, linestyle="--",
             linewidth=2.2, marker=".", label="Total (dated models with annotation results)")
     ax.set(title="Percent of models with model-level annotations by year",
            xlabel="Model year", ylabel="Models with annotations (%)",
