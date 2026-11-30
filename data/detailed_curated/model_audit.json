@@ -1,0 +1,8912 @@
+[
+  {
+    "model_id": "BIOMD0000000001",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000001_url.xml",
+      "BIOMD0000000001_urn.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000002",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000002_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000003",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000003_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000004",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000004_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000005",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000005_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000006",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000006_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000007",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000007_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000008",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000008_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000009",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000009_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000010",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000010_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000011",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000011_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000012",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000012_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000013",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000013_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000014",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000014_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000015",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000015_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000016",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000016_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000017",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000017_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000018",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000018_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000019",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000019_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000020",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000020_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000021",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000021_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000022",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000022_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000023",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000023_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000024",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000024_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000025",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000025_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000026",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000026_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000027",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000027_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000028",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000028_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000029",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000029_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000030",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000030_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000031",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000031_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000032",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000032_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000033",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000033_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000034",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000034_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000035",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000035_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000036",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000036_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000037",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000037_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000038",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000038_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000039",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000039_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000040",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000040_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000041",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000041_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000042",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000042_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000043",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000043_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000044",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000044_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000045",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000045_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000046",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000046_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000047",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000047_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000048",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000048_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000049",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000049_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000050",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000050_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000051",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000051_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000052",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000052_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000053",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000053_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000054",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000054_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000055",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000055_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000056",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000056_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000057",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000057_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000058",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000058_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000059",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000059_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000060",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000060_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000061",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000061_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000062",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000062_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000063",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000063_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000064",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000064_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000065",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000065_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000066",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000066_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000067",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000067_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000068",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000068_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000069",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000069_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000070",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000070_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000071",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000071_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000072",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000072_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000073",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000073_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000074",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000074_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000075",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000075_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000076",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000076_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000077",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000077_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000078",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000078_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000079",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000079_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000080",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000080_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000081",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000081_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000082",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000082_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000083",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000083_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000084",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000084_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000085",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000085_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000086",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000086_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000087",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000087_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000088",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000088_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000089",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000089_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000090",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000090_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000091",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000091_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000092",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000092_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000093",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000093_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000094",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000094_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000095",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000095_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000096",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000096_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000097",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000097_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000098",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000098_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000099",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000099_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000100",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000100_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000101",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000101_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000102",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000102_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000103",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000103_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000104",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000104_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000105",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000105_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000106",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000106_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000107",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000107_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000108",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000108_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000109",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000109_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000110",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000110_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000111",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000111_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000112",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000112_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000113",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000113_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000114",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000114_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000115",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000115_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000116",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000116_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000117",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000117_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000118",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000118_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000119",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000119_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000120",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000120_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000121",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000121_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000122",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000122_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000123",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000123_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000124",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000124_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000125",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000125_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000126",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000126_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000127",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000127_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000128",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000128_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000129",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000129_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000130",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000130_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000131",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000131_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000132",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000132_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000133",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000133_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000134",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000134_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000135",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000135_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000136",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000136_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000137",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000137_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000138",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000138_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000139",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000139_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000140",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000140_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000141",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000141_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000142",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000142_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000143",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000143_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000144",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000144_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000145",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000145_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000146",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000146_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000147",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000147_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000148",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000148_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000149",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000149_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000150",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000150_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000151",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000151_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000152",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000152_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000153",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000153_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000154",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000154_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000155",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000155_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000156",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000156_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000157",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000157_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000158",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000158_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000159",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000159_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000160",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000160_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000161",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000161_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000162",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000162_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000163",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000163_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000164",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000164_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000165",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000165_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000166",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000166_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000167",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000167_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000168",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000168_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000169",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000169_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000170",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000170_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000171",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000171_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000172",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000172_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000173",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000173_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000174",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000174_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000175",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000175_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000176",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000176_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000177",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000177_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000178",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000178_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000179",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000179_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000180",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000180_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000181",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000181_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000182",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000182_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000183",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000183_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000184",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000184_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000185",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000185_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000186",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000186_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000187",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000187_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000188",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000188_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000189",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000189_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000190",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000190_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000191",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000191_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000192",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000192_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000193",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000193_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000194",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000194_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000195",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000195_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000196",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000196_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000197",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000197_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000198",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000198_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000199",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000199_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000200",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000200_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000201",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000201_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000202",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000202_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000203",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000203_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000204",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000204_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000205",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000205_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000206",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000206_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000207",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000207_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000208",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000208_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000209",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000209_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000210",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000210_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000211",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000211_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000212",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000212_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000213",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000213_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000214",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000214_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000215",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000215_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000216",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000216_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000217",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000217_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000218",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000218_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000219",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000219_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000220",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000220_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000221",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000221_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000222",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000222_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000223",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000223_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000224",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000224_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000225",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000225_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000226",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000226_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000227",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000227_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000228",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000228_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000229",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000229_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000230",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000230_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000231",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000231_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000232",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000232_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000233",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000233_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000234",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000234_url.xml",
+      "GemcitabineCorrected.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000235",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000235_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000236",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000236_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000237",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000237_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000238",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000238_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000239",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000239_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000240",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000240_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000241",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000241_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000242",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000242_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000243",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000243_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000244",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000244_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000245",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000245_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000246",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000246_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000247",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000247_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000248",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000248_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000249",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000249_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000250",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000250_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000251",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000251_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000252",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000252_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000253",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000253_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000254",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000254_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000255",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000255_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000256",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000256_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000257",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000257_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000258",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000258_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000259",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000259_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000260",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000260_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000261",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000261_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000262",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000262_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000263",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000263_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000264",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000264_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000265",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000265_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000266",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000266_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000267",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000267_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000268",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000268_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000269",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000269_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000270",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000270_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000271",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000271_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000272",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000272_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000273",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000273_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000274",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000274_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000275",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000275_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000276",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000276_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000277",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000277_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000278",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "lemaire04_addB.xml",
+      "BIOMD0000000278_url.xml",
+      "lemaire04_removeB.xml",
+      "lemaire04_removeR.xml",
+      "lemaire04_removeC.xml",
+      "lemaire04_addOPG.xml",
+      "lemaire04_addOPG_addRANKL.xml",
+      "lemaire04_addR.xml",
+      "lemaire04_addC.xml",
+      "lemaire04_addPTH.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000279",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000279_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000280",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000280_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000281",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000281_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000282",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000282_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000283",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000283_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000284",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000284_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000285",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000285_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000286",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000286_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000287",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000287_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000288",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000288_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000289",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000289_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000290",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000290_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000291",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000291_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000292",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000292_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000293",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000293_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000294",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000294_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000295",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000295_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000296",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000296_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000297",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000297_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000298",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000298_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000299",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000299_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000300",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000300_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000301",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000301_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000302",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000302_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000303",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000303_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000304",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000304_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000305",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000305_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000306",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000306_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000307",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000307_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000308",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000308_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000309",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000309_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000310",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000310_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000311",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000311_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000312",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000312_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000313",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000313_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000314",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000314_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000315",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000315_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000316",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000316_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000317",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000317_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000318",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000318_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000319",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000319_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000320",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000320_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000321",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000321_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000322",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000322_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000323",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000323_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000324",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000324_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000325",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000325_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000326",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000326_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000327",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000327_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000328",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000328_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000329",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000329_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000330",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000330_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000331",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000331_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000332",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000332_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000333",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000333_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000334",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000334_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000335",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000335_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000336",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000336_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000337",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000337_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000338",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000338_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000339",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000339_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000340",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000340_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000341",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000341_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000342",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000342_url.xml",
+      "Zi2011_fig1Cred.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000343",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000343_url.xml",
+      "BIOMD0000000343_withevent.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000344",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1005280000_highstress.xml",
+      "MODEL1005280000_moderatestress.xml",
+      "BIOMD0000000344_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000345",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000345_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000346",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000346_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000347",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000347_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000348",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000348_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000349",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000349_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000350",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000350_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000351",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000351_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000352",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000352_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000353",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000353_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000354",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000354_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000355",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000355_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000356",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000356_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000357",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000357_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000358",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000358_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000359",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000359_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000360",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000360_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000361",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000361_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000362",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000362_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000363",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000363_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000364",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000364_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000365",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000365_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000366",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000366_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000367",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000367_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000368",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000368_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000369",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000369_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000370",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000370_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000371",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000371_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000372",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000372_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000373",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000373_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000374",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000374_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000375",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000375_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000376",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000376_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000377",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000377_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000378",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000378_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000379",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000379_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000380",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000380_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000381",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000381_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000382",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000382_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000383",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000383_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000384",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000384_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000385",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000385_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000386",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000386_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000387",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000387_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000388",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000388_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000389",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000389_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000390",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000390_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000391",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000391_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000392",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000392_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000393",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000393_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000394",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000394_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000395",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000395_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000396",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000396_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000397",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000397_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000398",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000398_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000399",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000399_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000400",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000400_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000401",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000401_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000402",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000402_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000403",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000403_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000404",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000404_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000405",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000405_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000406",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000406_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000407",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000407_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000408",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000408_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000409",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000409_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000410",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000410_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000411",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000411_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000412",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000412_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000413",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000413_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000414",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000414_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000415",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000415_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000416",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000416_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000417",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000417_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000418",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000418_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000419",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000419_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000420",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000420_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000421",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000421_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000422",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000422_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000423",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000423_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000424",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000424_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000425",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000425_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000426",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000426_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000427",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000427_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000428",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000428_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000429",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000429_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000430",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000430_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000431",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000431_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000432",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000432_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000433",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000433_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000434",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000434_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000435",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000435_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000436",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000436_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000437",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000437_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000438",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000438_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000439",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000439_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000440",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000440_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000441",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000441_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000442",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000442_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000443",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000443_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000444",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000444_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000445",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000445_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000446",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000446_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000447",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000447_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000448",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000448_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000449",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000449_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000450",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000450_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000451",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000451_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000452",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000452_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000453",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000453_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000454",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000454_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000455",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000455_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000456",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000456_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000457",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000457_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000458",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000458_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000459",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000459_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000460",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000460_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000461",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000461_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000462",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000462_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000463",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000463_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000464",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000464_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000465",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000465_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000466",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000466_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000467",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000467_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000468",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000468_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000469",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000469_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000470",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000470_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000471",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000471_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000472",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000472_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000473",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000473_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000474",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1212210000_eventsForFigure3A.xml",
+      "BIOMD0000000474_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000475",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000475_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000476",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000476_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000477",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000477_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000478",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000478_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000479",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000479_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000480",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000480_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000481",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000481_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000482",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000482_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000483",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000483_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000484",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000484_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000485",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000485_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000486",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000486_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000487",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000487_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000488",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000488_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000489",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000489_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000490",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000490_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000491",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000491_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000492",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000492_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000493",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000493_url.xml",
+      "Schittler2010_Osteochondroswitch_Figure5b.xml",
+      "Schittler2010_Osteochondroswitch_Figure5d.xml",
+      "Schittler2010_Osteochondroswitch_Figure5c.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000494",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000494_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000495",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000495_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000496",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000496_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000497",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000497_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000498",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000498_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000499",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000499_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000500",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000500_url.xml",
+      "MODEL1311130001_lowcoop.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000501",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000501_url.xml",
+      "MODEL1311130000_lowcoop.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000502",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000502_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000503",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000503_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000504",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000504_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000505",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000505_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000506",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000506_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000507",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000507_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000508",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000508_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000509",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000509_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000510",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000510_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000511",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000511_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000512",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000512_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000513",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000513_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000514",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000514_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000515",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000515_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000516",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000516_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000517",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000517_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000518",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000518_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000519",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000519_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000520",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000520_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000521",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000521_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000522",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000522_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000523",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000523_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000524",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000524_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000525",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000525_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000526",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000526_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000527",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000527_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000528",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000528_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000529",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000529_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000530",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000530_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000531",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000531_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000532",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000532_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000533",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Steckmann2012 (F4).xml",
+      "BIOMD0000000533_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000534",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000534_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000535",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000535_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000536",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000536_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000537",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000537_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000538",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000538_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000539",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000539_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000540",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "PFKL_ins001.xml",
+      "BIOMD0000000540_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000541",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "PFKL_signal_ins001.xml",
+      "PFKL_signal_ins100.xml",
+      "BIOMD0000000541_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000542",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000542_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000543",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000543_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000544",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000544_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000545",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000545_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000546",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000546.xml",
+      "BIOMD0000000546_url model1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000547",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000547_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000548",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000548_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000549",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000549_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000550",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000550_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000551",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000551_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000552",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000552_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000553",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000553_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000554",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000554_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000555",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000555_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000556",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000556_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000557",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000557_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000558",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000558_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000559",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000559_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000560",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000560_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000561",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000561_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000562",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000562_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000563",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000563_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000564",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000564_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000565",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000565_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000566",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000566_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000567",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000567_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000568",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000568_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000569",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000569_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000570",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000570_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000571",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000571_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000572",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000572_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000573",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000573_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000574",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000574_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000575",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000575_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000576",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000576_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000577",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000577_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000578",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000578_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000579",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000579_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000580",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000580_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000581",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000581_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000582",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000582_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000583",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000583_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000584",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000584_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000585",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "PC_100.xml",
+      "PSC_100.xml",
+      "PC_10.xml",
+      "PSC_1.xml",
+      "BIOMD0000000585_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000586",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000586_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000587",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000587_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000588",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000588_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000589",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000589_url.xml",
+      "Valero et al 2015 ASC-GSH-Fig 8.xml",
+      "Valero et al 2015 ASC-GSH-Fig 5.xml",
+      "Valero et al 2015 ASC-GSH-Fig 6.xml",
+      "Valero et al 2015 ASC-GSH-Fig 7.xml",
+      "Valero et al 2015 ASC-GSH-Fig 10b.xml",
+      "Valero et al 2015 ASC-GSH-Fig 10a.xml",
+      "Valero et al 2015 ASC-GSH-Fig 4.xml",
+      "Valero et al 2015 ASC-GSH-Fig 9.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000590",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000590_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000591",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000591_url.xml",
+      "Model_Fig5D.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000592",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000592_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000593",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000593_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000594",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000594_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000595",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000595_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000596",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Philipson2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000597",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000597_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000598",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000598_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000599",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000599_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000600",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000600_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000601",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000601_url.xml",
+      "BIOMD0000000601_urn.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000602",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000602_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000603",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000603_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000604",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000604_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000605",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000605_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000606",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000606_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000607",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000607_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000608",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000608_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000609",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000609_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000610",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000610_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000611",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000611_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000612",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000612_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000613",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000613_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000614",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000614_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000615",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000615_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000616",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000616_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000617",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000617_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000618",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000618_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000619",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000619_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000620",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000620_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000621",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000621_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000622",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000622_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000623",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000623_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000624",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000624_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000625",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000625_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000626",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000626_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000627",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000627_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000628",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000628_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000629",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000629_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000630",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000630_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000631",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000631_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000632",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000632_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000633",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000633_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000634",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000634_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000635",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000635_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000636",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000636_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000637",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000637_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000638",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000638_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000639",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000639_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000640",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000640_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000641",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000641_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000642",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000642_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000643",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000643_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000644",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000644_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000645",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000645_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000646",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000646_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000647",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000647_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000648",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000648_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000650",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000650_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000651",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000651_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000652",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000652_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000653",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000653_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000654",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000654_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000655",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000655_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000656",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000656_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000657",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000657.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000658",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000658_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000659",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000659_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000660",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000660_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000661",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000661_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000662",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000662_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000663",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000663_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000664",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000664_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000665",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000665_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000666",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000666_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000667",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000667_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000668",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000668_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000669",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000669_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000670",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000670_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000671",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000671_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000672",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000672_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000673",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000673_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000674",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000674_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000675",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000675.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000676",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000676_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000677",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000677_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000678",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000678_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000679",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000679_urn.xml",
+      "Waugh2006_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000680",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000680_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000681",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000681_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000682",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000682_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000683",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000683_urn.xml",
+      "BIOMD0000000683.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000684",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000684_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000685",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000685_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000686",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000686_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000687",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000687_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000688",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000688_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000689",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000689_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000690",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000690_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000691",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000691_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000692",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000692_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000693",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000693_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000695",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000695_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000696",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000696_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000697",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000697_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000698",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000698_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000699",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000699_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000700",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000700_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000701",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1202090001_url.xml",
+      "MODEL1202090001_FINAL.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000702",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000702_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000703",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000703_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000704",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000704_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000705",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000705_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000706",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000706_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000707",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1006230047.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000708",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Liu2017 - Dynamics of Avian Influenza with Logistic Growth.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000709",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Liu2017 - Dynamics of Avian Influenza with Allee Growth Effect.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000710",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hernandez-Vargas2012 - Innate immune system dynamics to Influenza virus.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000711",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hancioglu2007 - Human Immune Response to Influenza A virus.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000712",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jena5258.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000713",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "PVR.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000714",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "HealthyOutcome.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000715",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Epidemic Model with the impact of Media Reactions.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000716",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BI reactions.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000717",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "HSI reactions.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000718",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Li2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000719",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Tsai2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000720",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Yan2012.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000721",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000722",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wound Healing with Normal health condition.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000723",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Weis2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000724",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Theinmozhi_2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000725",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1511020000_urn.xml",
+      "Model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000726",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000727",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Li2009.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000728",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Norell1990.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000729",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Goldbeter1996.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000730",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gerard2009.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000731",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "22051568_Tessi.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000732",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kirschner_1998.xml",
+      "MODEL1006230038_urn.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000733",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Moore_2004_fig6.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000734",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "BIOMD0000000734.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000735",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Parmar2017_Adequate_tracer.xml",
+      "MODEL1605030002_urn.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000736",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1605030003_urn.xml",
+      "Parmar2017_Adequate_diet_Anemia_NoTracer.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000737",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1605030004_urn.xml",
+      "Parmar2017_Deficient_NoTracer.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000738",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1605030005_urn.xml",
+      "Parmar2017_Rich_NoTracer.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000739",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bravo2012.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000740",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Panteleev2010_full_model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000741",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Eftimie2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000742",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Garcia2018basic.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000743",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gallaher2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000744",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hu2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000745",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jarrett2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000746",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Saad2017-no treatment.xml",
+      "Saad2017-no checkpoint.xml",
+      "Saad2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000747",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Nagashima2002.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000748",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Phan2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000749",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Reppas2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000750",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lolas2016.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000751",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wilkie2013b.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000752",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wilkie2013r.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000753",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Figueredo2013_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000754",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Figueredo2013_2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000755",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hansen2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000756",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Figueredo2013_3.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000757",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Abernathy2016.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000758",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Babbs2012.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000759",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "denBreems2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000760",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Feizabadi2011_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000761",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Cappuccio2006 v2.0.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000762",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kuznetsov1994.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000763",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dritschel2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000764",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Malinzi2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000765",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Mager2005.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000766",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Macnamara2015_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000767",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Macnamara2015_2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000768",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Eftimie2010.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000769",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Eftimie2017_2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000770",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Eftimie2017_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000771",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bazjer2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000772",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wang2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000773",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wodarz2018_2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000774",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wodarz2018_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000775",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Iarosz2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000776",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Monro2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000777",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chakrabarty2010.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000778",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wei2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000779",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "dePillis2009.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000780",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wang2016_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000781",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wang2016_2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000782",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wang2016_3.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000783",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dong2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000784",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lopez2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000785",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sotolongo-Costa2003.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000786",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lipniacki2004.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000787",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Frascoli2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000788",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Schropp2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000789",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jenner2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000790",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Alvarez2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000791",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wilson2012.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000792",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hu2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000793",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chen2011_1swapped.xml",
+      "Chen2011_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000794",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Benary2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000795",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chen2011_2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000796",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Yang2012.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000797",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hu2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000798",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sharp2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000799",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Cucuianu2010.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000800",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Precup2012.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000801",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sturrock2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000802",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hoffman2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000803",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Park2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000804",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Koenders2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000805",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Al-Husari2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000806",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000807",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000808",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kronik2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000809",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Malinzi2018 - tumour-immune interaction model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000810",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ganguli2018-immuno regulatory mechanisms in tumor microenvironment.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000811",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "He2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000812",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Galante2012.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000813",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Anderson2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000814",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Perez-Garcia19 Computational design of improved standardized chemotherapy protocols for grade 2 oligodendrogliomas.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000815",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chrobak2011.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000816",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "model.xml",
+      "OV25.xml",
+      "OV5.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000817",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "OV25.xml",
+      "model.xml",
+      "OV5.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000818",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lee2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000819",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Nazari2018 - IL6 mediated stem cell driven tumor growth and targeted treatment.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000820",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "West2019 - Cellular interactions constrain tumor growth.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000821",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Yazdjer2019 - reinforcement learning-based control of tumor growth under anti-angiogenic therapy.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000822",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dorvash2019 - Dynamic modeling of signal transduction by mTOR complexes in cancer.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000823",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Varusai2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000824",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lewkiewics2019 - effects of aging on naive T cell populations and diversity.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000825",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Greene2019 - Differentiate Spontaneous and Induced Evolution to Drug Resistance During Cancer Treatment.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000826",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Shin2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000827",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ito2019 - gefitnib resistance of lung adenocarcinoma caused by MET amplification.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000828",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jung2019 model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000829",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jung2019 - egulating glioblastoma signaling pathways and anti-invasion therapy cell cycle dynamics model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000830",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1609100000_url.xml",
+      "Giantsos-Adams2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000831",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL7898438988_url.xml",
+      "Smith1980_HypothalamicRegulation.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000832",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Shin2016.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000833",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "DiCamillo2016.xml",
+      "MODEL1604100005_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000834",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Verma2016.xml",
+      "MODEL1603110003_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000835",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1403250000_urn.xml",
+      "Rao2014.xml",
+      "MODEL1403250000_url-1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000836",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1203070000_url.xml",
+      "Radosavljevic2009.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000837",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hanson2016.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000838",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Tsur2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000839",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Almeida2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000840",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Caldwell2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000841",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dhawan2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000842",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1012080000.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000843",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dudziuk2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000844",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Viertel2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000845",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gulbudak2019.1.Lytic.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000846",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gulbudak2019.2.Chronic.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000847",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Adams2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000848",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "FatehiChenar2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000849",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1710230000_url.xml",
+      "Berg2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000850",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jenner2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000851",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ho2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000852",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Andersen2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000853",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Smolen2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000854",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gray2016.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000855",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Cooper2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000856",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Heldt2018.xml",
+      "Heldt2018_YeastSizeControl_TitrationOfNuclearSites.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000857",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Larbat2016.1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000858",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Larbat2016.2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000859",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Larbat2016.3.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000860",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1610100004_url.xml",
+      "proctor2017_model4.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000861",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bachmann2011.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000862",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1610100000_url.xml",
+      "Proctor2017_model0.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000863",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kosinsky2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000864",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1610100001_url.xml",
+      "Proctor2017_model1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000865",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Nikolaev2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000866",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MM-p52.xml",
+      "Simon2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000867",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Coulibaly2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000868",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MA-p52.xml",
+      "simon2019_model2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000869",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Simon2019_model3.xml",
+      "MM-p52-IkBd.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000870",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Simon2019_model4.xml",
+      "MA-p52-IkBd.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000871",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Simon2019_Figure3b.xml",
+      "MA-p52-IkBd-Fig3B.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000872",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1605030001_url.xml",
+      "verma2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000873",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Soni2018.xml",
+      "M2 Phenotype.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000874",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1006230079_url.xml",
+      "Perelson1993.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000875",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL8268650277_url.xml",
+      "Nelson2000.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000876",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Aavani2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000877",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ontah2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000878",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1201140002_url.xml",
+      "Lenbury2001.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000879",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Rodrigues2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000880",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Trisilowati2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000881",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kogan2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000882",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1008060001_url.xml",
+      "munz2000.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000883",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Giani2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000884",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Cortes2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000885",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sumana2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000886",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dubey2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000887",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lim2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000888",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "unni2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000889",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Fribourg2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000890",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bhattacharya2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000891",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Khajanchi2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000892",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sandip2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000893",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "GonzalezMiranda2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000894",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bose2011.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000895",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Schokker2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000896",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Szymanska2009.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000897",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Khajanchi2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000898",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jiao2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000899",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ota2015_GDI-integrated.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000900",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bianca2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000901",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "ChowHall2008 - Dynamics of Human Weight Change.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000902",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wang2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000903",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Solis-perez2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000904",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Admon2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000905",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dubey2007_model2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000906",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dubey2007_model1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000907",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Navas2019_model3.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000908",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "dePillis2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000909",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "dePillis2003.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000910",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Isaeva2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000911",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Merola2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000912",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Caravagna2010.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000913",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "dePillis2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000914",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Parra_Guillen2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000915",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sun2018.xml",
+      "Sun2018 - Instantaneous mutation rate in cancer initiation and progression.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000916",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kraan1992.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000917",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Phillips2007_Curated.xml",
+      "Phillips2007_Original.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000918",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Schwarz2018_orignal.xml",
+      "Schwarz2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000919",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ledzewicz2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000920",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jarrett2015_orignal.xml",
+      "Jarrett2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000921",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "khajanchi2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000922",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Turner2015_ELP.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000923",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lio2012_Modelling osteomyelitis_Control Model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000924",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Smith2011_V1.xml",
+      "Final Version (7).xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000925",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dunster2016_Nondimensional_Model_Curated.xml",
+      "Dunster2016_Nondimensional_Model (1).xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000926",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Rhodes2019-Immune-Mediated theory of Metastasis.xml",
+      "Rhodes2019-Immune-Mediated theory of Metastasis_V1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000927",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1706070000_url.xml",
+      "Grigolon2018_fig1b.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000928",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1704120000_url.xml",
+      "Baker2017_Fig14.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000929",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Li2016.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000930",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Liu2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000931",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Voliotis2019.xml",
+      "Voliotis2019-original.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000932",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Garde2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000933",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kosiuk2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000934",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Linke2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000935",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ferrel2011.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000936",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ferrel2011_V2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000937",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ferrel2011_V3.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000938",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gerard2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000939",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Iwamoto2010.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000940",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Tang2019.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000941",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "gerard2010.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000942",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sible2007.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000943",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hat2016.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000944",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Goldbeter2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000945",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Evans2004.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000946",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Evans2005.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000947",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lee2017_Paracetamol_Metabolism.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000948",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Landberg2009.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000949",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chitnis2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000950",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chitnis2012_model_1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000951",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Mitrophanov2015.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000952",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Rodenfels2019_V1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000953",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "queralt2006_final.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000954",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Pandey2018_wildtype.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000955",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Giordano2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000956",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bertozzi2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000957",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Roda2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000958",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ndairou2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000959",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "SBML_IFNa_Huh75 (1).xml",
+      "Kok2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000960",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Paiva2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000961",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "McDougal2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000962",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zhao2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000963",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Weitz2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000964",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Mwalili2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000965",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "LeBeau1999_Phosphorylation_CCK.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000966",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Cui2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000967",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "McLean1991.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000968",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Palmer2008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000969",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Cuadros2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000970",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Hou2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000971",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Tang2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000972",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Tang2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000973",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dasgupta2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000974",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Carcione2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000975",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Leloup2004_Set1.xml",
+      "Leloup2004_CircadianRhythmsSet4.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000976",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ghanbari2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000977",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sarkar2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000978",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Mukandavire2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000979",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Malkov2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000980",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Malkov2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000981",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wan2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000982",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Law2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000983",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zongo2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000984",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Fang2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000985",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gex-Fabry1984.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000986",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Aubry1995.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000987",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Aubry1995.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000988",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Westerhoff2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000989",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1712050001.xml",
+      "SMAD2_dose_kinetics.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000990",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1712050002.xml",
+      "Ligand_degradation_kinetics_25pM.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000991",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Okuonghae2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000994",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Restimulation_5pM_3HR.xml",
+      "MODEL1712050003.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000995",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1712050004.xml",
+      "Restimulation_5pM_8HR.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000996",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Restimulation_100pM_6HR.xml",
+      "MODEL1712050005.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000997",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1712050006.xml",
+      "DRB_treatment.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000998",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1712050007.xml",
+      "Figure_5A_class1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000000999",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Figure_5A_class2.xml",
+      "MODEL1712050008.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001000",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Figure_5A_class3.xml",
+      "MODEL1712050009.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001001",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1712050010.xml",
+      "Figure_5A_class4.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001002",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1712050011.xml",
+      "Figure_5A_class5.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001003",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL17120500012.xml",
+      "Figure_5A_class6.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001004",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Intosalmi2015.xml",
+      "12918_2015_223_MOESM2_ESM.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001005",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bae2018.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001006",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Ciliberto2005.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001007",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zhang2007_M1_lowDD.xml",
+      "Zhang2007_M1_highDD.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001008",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Scaramellini1997.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001009",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zhang2007_M2_high_dose.xml",
+      "Zhang2007_M2_low_dose.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001010",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zhang2007_M3_high_DD.xml",
+      "Zhang2007_M3_low_DD.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001011",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Leon-Triana2020 (eqs 4).xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001012",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Leon-Triana2020 (eqs 3).xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001013",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Leon-Triana2021 - eqs 1 and 2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001014",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Leon-Triana2021 (eqs 3-6).xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001015",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Jarrah2014.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001016",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bakshi2020 truncated minimal model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001017",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bakshi2020 minimal model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001018",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bakshi2020 properdin model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001019",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Barros2021_HDLM2.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001020",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Barros2021_RAJI.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001021",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Lavigne2021 - ODE model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001022",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Creemers2021.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001023",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Alharbi2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001024",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chaudhury2020 Eq 4-5.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001025",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Chaudhury2020 Eq 7-9.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001026",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Independent.xml",
+      "Kurlovics2021.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001027",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zake2021_Metformin_Mice_PO.xml",
+      "Zake2021 - PBPK Metformin Mice PO single dose.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001028",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zake2021_Metformin_Human_single_PO_dose.xml",
+      "Zake2021 - PBPK Metformin Human single PO dose.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001029",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zake2021 - PBPK Metformin Human multiple PO dose.xml",
+      "Zake2021_Metformin_Human_multiple_PO_dose.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001030",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Sontag2017.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001031",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Al-Tuwairqi2020 - Phase I virotherapy.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001032",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Al-Tuwairqi2020 - Phase II radiovirotherapy treatment.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001033",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Almuallem2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001034",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Bunimovich-Mendrazitsky2007.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001035",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Al-Tuwairqi2020 - Virotherapy.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001036",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Cappuccio2007.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001037",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Alharbi2019 TNM.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001038",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Alharbi2019 TNVM.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001039",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Zake2021_Metformin_Mice_IV.xml",
+      "Zake2021 - PBPK Metformin Mice IV single dose.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001040",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kurlovics2021_single.xml",
+      "Single.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001041",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kimmel2021.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001042",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Makhlouf2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001043",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Wodarz2001.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001044",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Csikasz-Nagy2006.xml",
+      "MODEL3897771820_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001045",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Smith and moore2004-the SIR Model for Spread of Disease.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001046",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL8568434338_url.xml",
+      "Raman2005_MAP.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001047",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "delta_notch.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001048",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "cancer_therapy.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001052",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Tumor_cells_immune_system_competition.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001053",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Garde2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001054",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "fibrin_polymerization.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001055",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Enzyme_clustering_in glucose_metabolism.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001056",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "chulian2021.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001057",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Nikolov2020.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001058",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Novak2022.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001059",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Stucki2005.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001060",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Frank2021.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001061",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Canto-Encalada2022-FBA_of_simultaneous_degradation_of_ammonia_and_pollutants.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001062",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iDK1463.xml",
+      "idk1463.omex!/idk1463.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001063",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "yeast-GEM.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001064",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Kim2011_VvuMBEL943.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001065",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "vonDassow2000_1x4.timecourse1.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001066",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001067",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001068",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001069",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001070",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001071",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001072",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Phillips2013.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001073",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001074",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001075",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001076",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001077",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "model_jakstat_pa.xml",
+      "Adlung2021 _model_jakstat_pa.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001078",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "PPToP_Model12.xml",
+      "Hammaren-Geissen2022_PPToP_Model12_withParameterSets.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001079",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "DeBoeck2021_cellcycle_bistableapc.xml",
+      "cellcycle_bistableapc.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001080",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "cellcycle_threeswitches.xml",
+      "DeBoeck2021_cellcycle_threeswitches.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001081",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iMsOB3b.omex!/iMsOB3b.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001082",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iPC815.omex!/iPC815.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001083",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iJB785.omex!/iJB785.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001084",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "p_thermo.omex!/p_thermo.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001085",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001086",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "suppl_datasheet_s2_iCJ415.omex!/suppl_datasheet_s2_iCJ415.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001087",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iKS1317.omex!/iKS1317.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001088",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iHN446.omex!/iHN446.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001089",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "253_2019_9630_MOESM3_ESM.omex!/253_2019_9630_MOESM3_ESM.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001090",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Dias2019_iDS372.xml",
+      "FROG.omex!/model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001091",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "FROG.omex!/model.xml",
+      "Kulyashov2020_SBMLL3V1fbcV2-GSM_model_Geobacillus_icigianus.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001092",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "Gautam2020_RQ7_iJG408.xml",
+      "7b566f38-1eb2-49cd-b870-6a014d7cd922.omex!/model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001093",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iJN1463.xml",
+      "801611ee-d0a1-414a-86f6-f8f991a7eda6.omex!/model.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001094",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1507180054_urn.xml",
+      "MODEL1507180054_url.xml",
+      "iYL1228.omex!/iYL1228.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001095",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1507180001_url.xml",
+      "iNJ661.omex!/iNJ661.xml",
+      "MODEL1507180001_urn.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001096",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "ihGlycopastoris.omex!/ihGlycopastoris.xml",
+      "MODEL1510220000_urn.xml",
+      "MODEL1510220000_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001097",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL1507180040_urn.xml",
+      "iMB745.omex!/iMB745.xml",
+      "MODEL1507180040_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001098",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "MODEL5662324959_url.xml",
+      "MODEL5662324959_urn.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001099",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "iMR539.omex!/iMR539.xml",
+      "MODEL1607200000_urn.xml",
+      "MODEL1607200000_url.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001100",
+    "status": "CELLML",
+    "sbml_files_parsed": [
+      "RabbitPurkinjeAPModel.cellml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001101",
+    "status": "NO_SBML",
+    "sbml_files_parsed": [],
+    "errors": [
+      "No SBML or CellML model document found in archive"
+    ]
+  },
+  {
+    "model_id": "BIOMD0000001102",
+    "status": "ok",
+    "sbml_files_parsed": [
+      "model_Burbano2023.xml",
+      "model_Burbano2023_HGFsignaling_in_NAFLD-WDMice_40HGF.xml",
+      "model_Burbano2023_HGFsignaling_in_NAFLD-SDMice_woHGF.xml",
+      "model_Burbano2023_HGFsignaling_in_NAFLD-SDMice_40HGF.xml",
+      "model_Burbano2023_HGFsignaling_in_NAFLD-WDMice_woHGF.xml"
+    ],
+    "errors": []
+  },
+  {
+    "model_id": "BIOMD0000001103",
+    "status": "PARTIAL",
+    "sbml_files_parsed": [
+      "Palaniappan2021_Cell_free_modelling_of_second_generation_toehold_switches_v2.xml"
+    ],
+    "errors": [
+      "Palaniappan2021_Cell_free_modelling_of_second_generation_toehold_switches_v2.omex!/sbml/model.xml: no element found: line 1, column 0",
+      "Palaniappan2021_Cell_free_modelling_of_second_generation_toehold_switches_v2.omex!/sedml/simulation.xml: no element found: line 1, column 0"
+    ]
+  }
+]

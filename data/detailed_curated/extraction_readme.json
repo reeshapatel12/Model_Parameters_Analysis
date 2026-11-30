@@ -1,0 +1,16 @@
+{
+  "Status": "INCOMPLETE (see Model Inventory)",
+  "Extraction time UTC": "2026-11-18T18:38:03+00:00",
+  "Source": "Curated BioModels (BIOMD identifiers only)",
+  "Models scanned": 1096,
+  "Models parsed": 1084,
+  "Models parsed from CellML": 1,
+  "Models with no SBML/CellML source": 12,
+  "Models with errors": 1,
+  "Directly annotated elements": 112647,
+  "Annotation links": 642191,
+  "Scope": "All curated BIOMD records returned by the BioModels identifier service",
+  "What counts": "Direct SBML RDF links and supported CellML variable RDF annotations",
+  "Output directory": "/Users/reeshapatel/software1/Model_Parameters_Analysis/data/detailed_curated",
+  "OMEX cache": "/Users/reeshapatel/software1/Model_Parameters_Analysis/data/detailed_curated/omex_cache"
+}
