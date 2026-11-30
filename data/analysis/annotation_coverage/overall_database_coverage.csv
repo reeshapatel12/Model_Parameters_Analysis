@@ -1,0 +1,4 @@
+database,total_models,total_species,annotated_species,species_coverage_pct,total_reactions,annotated_reactions,reactions_coverage_pct,total_compartments,annotated_compartments,compartments_coverage_pct
+Curated BioModels,1096,49736.0,39323.0,79.06345504262507,88858.0,40164.0,45.20020707195751,2046.0,1277.0,62.41446725317693
+JWS,676,13651.0,5821.0,42.641564720533296,17863.0,4682.0,26.210602922241506,1017.0,354.0,34.80825958702065
+CellML,1056,,,,,,,,,

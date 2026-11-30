@@ -1,0 +1,4 @@
+database,models_extracted,models_with_annotations,annotation_%,models_without_annotations
+Curated BioModels,1096,1042,95.07299270072993,54
+JWS,676,334,49.40828402366864,342
+CellML,1056,16,1.5151515151515151,1040

@@ -1,0 +1,22 @@
+Element type,annotated_elements,database
+assignmentRule,34,Curated BioModels
+compartment,1277,Curated BioModels
+event,43,Curated BioModels
+functionDefinition,2,Curated BioModels
+geneProduct,9157,Curated BioModels
+kineticLaw,45,Curated BioModels
+parameter,2137,Curated BioModels
+rateRule,17,Curated BioModels
+reaction,40164,Curated BioModels
+species,39323,Curated BioModels
+speciesType,1,Curated BioModels
+variable,32,Curated BioModels
+assignmentRule,26,JWS
+compartment,354,JWS
+event,10,JWS
+parameter,122,JWS
+rateRule,3,JWS
+reaction,4682,JWS
+species,5821,JWS
+Model,2,CellML
+Variable,354,CellML

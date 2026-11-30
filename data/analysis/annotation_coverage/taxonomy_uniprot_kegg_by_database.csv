@@ -1,0 +1,10 @@
+database,category,annotation_associations,distinct_annotation_ids,models_with_annotations,models_with_annotations_pct
+CellML,KEGG,38,32,2,0.1893939393939394
+CellML,Taxonomy,1,1,1,0.0946969696969697
+CellML,UniProt,5,3,1,0.0946969696969697
+Curated BioModels,KEGG,40944,6743,260,23.722627737226276
+Curated BioModels,Taxonomy,112,28,37,3.375912408759124
+Curated BioModels,UniProt,19563,5090,528,48.175182481751825
+JWS,KEGG,1741,327,160,23.668639053254438
+JWS,Taxonomy,7,4,3,0.4437869822485207
+JWS,UniProt,4922,614,174,25.7396449704142

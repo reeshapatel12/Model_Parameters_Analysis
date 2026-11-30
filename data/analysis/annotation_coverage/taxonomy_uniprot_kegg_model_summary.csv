@@ -1,0 +1,1167 @@
+database,model_id,category,annotation_associations,distinct_annotation_ids
+CellML,goldbeter_annotated_1991,KEGG,1,1
+CellML,goldbeter_annotated_1991,Taxonomy,1,1
+CellML,goldbeter_annotated_1991,UniProt,5,3
+CellML,teusink_annotated_2000,KEGG,37,31
+Curated BioModels,BIOMD0000000002,KEGG,1,1
+Curated BioModels,BIOMD0000000003,UniProt,3,3
+Curated BioModels,BIOMD0000000004,UniProt,4,2
+Curated BioModels,BIOMD0000000005,UniProt,5,1
+Curated BioModels,BIOMD0000000006,UniProt,2,1
+Curated BioModels,BIOMD0000000007,KEGG,2,1
+Curated BioModels,BIOMD0000000007,UniProt,30,7
+Curated BioModels,BIOMD0000000008,UniProt,2,2
+Curated BioModels,BIOMD0000000009,UniProt,25,4
+Curated BioModels,BIOMD0000000010,UniProt,8,3
+Curated BioModels,BIOMD0000000011,UniProt,25,4
+Curated BioModels,BIOMD0000000012,KEGG,3,1
+Curated BioModels,BIOMD0000000012,UniProt,6,3
+Curated BioModels,BIOMD0000000013,KEGG,42,38
+Curated BioModels,BIOMD0000000014,UniProt,169,4
+Curated BioModels,BIOMD0000000015,KEGG,75,75
+Curated BioModels,BIOMD0000000016,KEGG,1,1
+Curated BioModels,BIOMD0000000016,UniProt,5,1
+Curated BioModels,BIOMD0000000017,KEGG,31,30
+Curated BioModels,BIOMD0000000018,KEGG,44,31
+Curated BioModels,BIOMD0000000018,UniProt,2,1
+Curated BioModels,BIOMD0000000019,KEGG,2,1
+Curated BioModels,BIOMD0000000019,UniProt,27,11
+Curated BioModels,BIOMD0000000021,KEGG,2,1
+Curated BioModels,BIOMD0000000021,UniProt,10,2
+Curated BioModels,BIOMD0000000022,KEGG,3,1
+Curated BioModels,BIOMD0000000022,UniProt,13,5
+Curated BioModels,BIOMD0000000023,KEGG,24,20
+Curated BioModels,BIOMD0000000024,KEGG,2,2
+Curated BioModels,BIOMD0000000025,UniProt,4,2
+Curated BioModels,BIOMD0000000026,UniProt,17,3
+Curated BioModels,BIOMD0000000027,UniProt,5,3
+Curated BioModels,BIOMD0000000028,UniProt,26,3
+Curated BioModels,BIOMD0000000029,UniProt,6,3
+Curated BioModels,BIOMD0000000030,UniProt,30,3
+Curated BioModels,BIOMD0000000031,UniProt,6,3
+Curated BioModels,BIOMD0000000032,UniProt,100,14
+Curated BioModels,BIOMD0000000033,UniProt,40,21
+Curated BioModels,BIOMD0000000034,UniProt,10,4
+Curated BioModels,BIOMD0000000036,UniProt,1,1
+Curated BioModels,BIOMD0000000037,KEGG,1,1
+Curated BioModels,BIOMD0000000038,KEGG,10,6
+Curated BioModels,BIOMD0000000038,UniProt,16,4
+Curated BioModels,BIOMD0000000039,KEGG,2,1
+Curated BioModels,BIOMD0000000041,KEGG,10,5
+Curated BioModels,BIOMD0000000042,KEGG,27,27
+Curated BioModels,BIOMD0000000043,KEGG,3,1
+Curated BioModels,BIOMD0000000044,KEGG,4,2
+Curated BioModels,BIOMD0000000045,KEGG,4,1
+Curated BioModels,BIOMD0000000046,KEGG,15,9
+Curated BioModels,BIOMD0000000048,UniProt,46,7
+Curated BioModels,BIOMD0000000049,KEGG,2,1
+Curated BioModels,BIOMD0000000049,UniProt,199,24
+Curated BioModels,BIOMD0000000050,KEGG,7,7
+Curated BioModels,BIOMD0000000051,KEGG,46,46
+Curated BioModels,BIOMD0000000052,KEGG,4,4
+Curated BioModels,BIOMD0000000053,KEGG,2,2
+Curated BioModels,BIOMD0000000054,KEGG,6,4
+Curated BioModels,BIOMD0000000055,KEGG,4,1
+Curated BioModels,BIOMD0000000055,UniProt,4,2
+Curated BioModels,BIOMD0000000056,KEGG,2,2
+Curated BioModels,BIOMD0000000056,UniProt,74,26
+Curated BioModels,BIOMD0000000058,KEGG,2,1
+Curated BioModels,BIOMD0000000059,KEGG,6,5
+Curated BioModels,BIOMD0000000060,UniProt,4,1
+Curated BioModels,BIOMD0000000061,KEGG,38,33
+Curated BioModels,BIOMD0000000062,KEGG,2,1
+Curated BioModels,BIOMD0000000062,UniProt,1,1
+Curated BioModels,BIOMD0000000063,KEGG,19,18
+Curated BioModels,BIOMD0000000064,KEGG,40,34
+Curated BioModels,BIOMD0000000065,KEGG,2,1
+Curated BioModels,BIOMD0000000065,UniProt,2,2
+Curated BioModels,BIOMD0000000066,KEGG,16,16
+Curated BioModels,BIOMD0000000067,KEGG,7,5
+Curated BioModels,BIOMD0000000067,UniProt,2,2
+Curated BioModels,BIOMD0000000068,KEGG,9,9
+Curated BioModels,BIOMD0000000068,UniProt,2,2
+Curated BioModels,BIOMD0000000069,UniProt,11,4
+Curated BioModels,BIOMD0000000070,KEGG,76,56
+Curated BioModels,BIOMD0000000071,KEGG,37,27
+Curated BioModels,BIOMD0000000072,KEGG,2,2
+Curated BioModels,BIOMD0000000072,UniProt,6,3
+Curated BioModels,BIOMD0000000073,UniProt,31,6
+Curated BioModels,BIOMD0000000074,UniProt,33,7
+Curated BioModels,BIOMD0000000075,UniProt,2,1
+Curated BioModels,BIOMD0000000076,KEGG,5,5
+Curated BioModels,BIOMD0000000077,KEGG,1,1
+Curated BioModels,BIOMD0000000077,UniProt,5,3
+Curated BioModels,BIOMD0000000078,UniProt,31,6
+Curated BioModels,BIOMD0000000080,UniProt,15,3
+Curated BioModels,BIOMD0000000081,KEGG,25,14
+Curated BioModels,BIOMD0000000081,UniProt,5,3
+Curated BioModels,BIOMD0000000082,UniProt,15,3
+Curated BioModels,BIOMD0000000083,UniProt,39,7
+Curated BioModels,BIOMD0000000084,UniProt,8,4
+Curated BioModels,BIOMD0000000085,KEGG,2,2
+Curated BioModels,BIOMD0000000086,KEGG,2,2
+Curated BioModels,BIOMD0000000087,KEGG,5,1
+Curated BioModels,BIOMD0000000087,UniProt,22,14
+Curated BioModels,BIOMD0000000088,KEGG,100,13
+Curated BioModels,BIOMD0000000088,UniProt,142,19
+Curated BioModels,BIOMD0000000089,UniProt,12,6
+Curated BioModels,BIOMD0000000091,KEGG,2,2
+Curated BioModels,BIOMD0000000093,KEGG,4,3
+Curated BioModels,BIOMD0000000093,UniProt,67,6
+Curated BioModels,BIOMD0000000094,KEGG,4,3
+Curated BioModels,BIOMD0000000094,UniProt,67,6
+Curated BioModels,BIOMD0000000095,KEGG,6,1
+Curated BioModels,BIOMD0000000095,UniProt,8,4
+Curated BioModels,BIOMD0000000096,KEGG,6,1
+Curated BioModels,BIOMD0000000096,UniProt,8,4
+Curated BioModels,BIOMD0000000097,KEGG,6,1
+Curated BioModels,BIOMD0000000097,UniProt,8,4
+Curated BioModels,BIOMD0000000098,KEGG,2,1
+Curated BioModels,BIOMD0000000099,KEGG,2,1
+Curated BioModels,BIOMD0000000099,UniProt,3,3
+Curated BioModels,BIOMD0000000100,KEGG,4,2
+Curated BioModels,BIOMD0000000100,UniProt,1,1
+Curated BioModels,BIOMD0000000101,UniProt,10,3
+Curated BioModels,BIOMD0000000102,UniProt,22,4
+Curated BioModels,BIOMD0000000103,UniProt,34,4
+Curated BioModels,BIOMD0000000106,KEGG,11,11
+Curated BioModels,BIOMD0000000106,UniProt,10,10
+Curated BioModels,BIOMD0000000107,UniProt,9,3
+Curated BioModels,BIOMD0000000108,KEGG,4,4
+Curated BioModels,BIOMD0000000109,UniProt,70,8
+Curated BioModels,BIOMD0000000110,UniProt,5,2
+Curated BioModels,BIOMD0000000111,UniProt,7,5
+Curated BioModels,BIOMD0000000112,KEGG,1,1
+Curated BioModels,BIOMD0000000112,UniProt,12,4
+Curated BioModels,BIOMD0000000113,KEGG,2,1
+Curated BioModels,BIOMD0000000114,KEGG,2,1
+Curated BioModels,BIOMD0000000115,KEGG,2,1
+Curated BioModels,BIOMD0000000116,UniProt,6,5
+Curated BioModels,BIOMD0000000117,KEGG,2,1
+Curated BioModels,BIOMD0000000119,KEGG,1,1
+Curated BioModels,BIOMD0000000120,UniProt,5,2
+Curated BioModels,BIOMD0000000122,KEGG,3,2
+Curated BioModels,BIOMD0000000122,UniProt,16,2
+Curated BioModels,BIOMD0000000123,KEGG,3,2
+Curated BioModels,BIOMD0000000123,UniProt,16,2
+Curated BioModels,BIOMD0000000124,KEGG,2,1
+Curated BioModels,BIOMD0000000128,KEGG,3,2
+Curated BioModels,BIOMD0000000137,KEGG,4,4
+Curated BioModels,BIOMD0000000137,UniProt,19,7
+Curated BioModels,BIOMD0000000138,KEGG,1,1
+Curated BioModels,BIOMD0000000139,UniProt,50,7
+Curated BioModels,BIOMD0000000140,UniProt,50,7
+Curated BioModels,BIOMD0000000143,KEGG,19,9
+Curated BioModels,BIOMD0000000144,UniProt,17,6
+Curated BioModels,BIOMD0000000145,UniProt,3,2
+Curated BioModels,BIOMD0000000146,UniProt,4,3
+Curated BioModels,BIOMD0000000147,UniProt,50,7
+Curated BioModels,BIOMD0000000149,UniProt,41,11
+Curated BioModels,BIOMD0000000150,UniProt,3,1
+Curated BioModels,BIOMD0000000151,UniProt,138,13
+Curated BioModels,BIOMD0000000152,UniProt,48,3
+Curated BioModels,BIOMD0000000153,UniProt,56,3
+Curated BioModels,BIOMD0000000154,UniProt,2,2
+Curated BioModels,BIOMD0000000155,UniProt,2,2
+Curated BioModels,BIOMD0000000156,UniProt,2,2
+Curated BioModels,BIOMD0000000157,UniProt,2,2
+Curated BioModels,BIOMD0000000158,UniProt,2,2
+Curated BioModels,BIOMD0000000159,UniProt,2,2
+Curated BioModels,BIOMD0000000160,UniProt,14,6
+Curated BioModels,BIOMD0000000161,KEGG,16,6
+Curated BioModels,BIOMD0000000161,UniProt,21,6
+Curated BioModels,BIOMD0000000162,KEGG,14,3
+Curated BioModels,BIOMD0000000162,UniProt,14,2
+Curated BioModels,BIOMD0000000163,UniProt,24,5
+Curated BioModels,BIOMD0000000164,KEGG,18,2
+Curated BioModels,BIOMD0000000164,UniProt,24,2
+Curated BioModels,BIOMD0000000165,KEGG,5,4
+Curated BioModels,BIOMD0000000165,UniProt,14,5
+Curated BioModels,BIOMD0000000166,KEGG,2,1
+Curated BioModels,BIOMD0000000167,UniProt,6,1
+Curated BioModels,BIOMD0000000168,UniProt,7,4
+Curated BioModels,BIOMD0000000169,KEGG,1,1
+Curated BioModels,BIOMD0000000169,UniProt,15,6
+Curated BioModels,BIOMD0000000170,KEGG,2,1
+Curated BioModels,BIOMD0000000170,UniProt,10,3
+Curated BioModels,BIOMD0000000171,KEGG,9,3
+Curated BioModels,BIOMD0000000171,UniProt,12,2
+Curated BioModels,BIOMD0000000172,KEGG,40,39
+Curated BioModels,BIOMD0000000173,KEGG,14,1
+Curated BioModels,BIOMD0000000173,UniProt,40,10
+Curated BioModels,BIOMD0000000174,UniProt,4,2
+Curated BioModels,BIOMD0000000175,KEGG,6,3
+Curated BioModels,BIOMD0000000175,UniProt,50,22
+Curated BioModels,BIOMD0000000176,KEGG,40,39
+Curated BioModels,BIOMD0000000177,KEGG,43,40
+Curated BioModels,BIOMD0000000178,KEGG,6,1
+Curated BioModels,BIOMD0000000179,KEGG,7,2
+Curated BioModels,BIOMD0000000180,KEGG,8,2
+Curated BioModels,BIOMD0000000181,UniProt,8,7
+Curated BioModels,BIOMD0000000182,KEGG,4,4
+Curated BioModels,BIOMD0000000182,UniProt,25,10
+Curated BioModels,BIOMD0000000183,KEGG,65,2
+Curated BioModels,BIOMD0000000183,UniProt,22,5
+Curated BioModels,BIOMD0000000184,KEGG,3,2
+Curated BioModels,BIOMD0000000185,UniProt,6,2
+Curated BioModels,BIOMD0000000186,UniProt,58,17
+Curated BioModels,BIOMD0000000187,UniProt,58,17
+Curated BioModels,BIOMD0000000188,KEGG,2,1
+Curated BioModels,BIOMD0000000188,UniProt,8,3
+Curated BioModels,BIOMD0000000189,KEGG,1,1
+Curated BioModels,BIOMD0000000189,UniProt,7,3
+Curated BioModels,BIOMD0000000190,KEGG,20,18
+Curated BioModels,BIOMD0000000191,KEGG,6,5
+Curated BioModels,BIOMD0000000192,KEGG,9,2
+Curated BioModels,BIOMD0000000192,UniProt,15,4
+Curated BioModels,BIOMD0000000193,UniProt,17,5
+Curated BioModels,BIOMD0000000194,UniProt,8,3
+Curated BioModels,BIOMD0000000195,UniProt,17,13
+Curated BioModels,BIOMD0000000196,KEGG,3,1
+Curated BioModels,BIOMD0000000196,UniProt,11,5
+Curated BioModels,BIOMD0000000197,KEGG,8,2
+Curated BioModels,BIOMD0000000198,KEGG,1,1
+Curated BioModels,BIOMD0000000198,UniProt,22,2
+Curated BioModels,BIOMD0000000199,KEGG,6,6
+Curated BioModels,BIOMD0000000199,UniProt,9,1
+Curated BioModels,BIOMD0000000200,UniProt,38,6
+Curated BioModels,BIOMD0000000201,KEGG,1,1
+Curated BioModels,BIOMD0000000201,UniProt,14,7
+Curated BioModels,BIOMD0000000202,KEGG,3,2
+Curated BioModels,BIOMD0000000202,UniProt,4,2
+Curated BioModels,BIOMD0000000203,UniProt,9,4
+Curated BioModels,BIOMD0000000204,UniProt,9,4
+Curated BioModels,BIOMD0000000205,UniProt,608,27
+Curated BioModels,BIOMD0000000206,KEGG,18,17
+Curated BioModels,BIOMD0000000207,UniProt,6,5
+Curated BioModels,BIOMD0000000208,UniProt,8,5
+Curated BioModels,BIOMD0000000209,UniProt,15,7
+Curated BioModels,BIOMD0000000210,UniProt,15,7
+Curated BioModels,BIOMD0000000211,KEGG,42,32
+Curated BioModels,BIOMD0000000212,KEGG,33,29
+Curated BioModels,BIOMD0000000212,UniProt,14,14
+Curated BioModels,BIOMD0000000213,KEGG,25,25
+Curated BioModels,BIOMD0000000214,KEGG,2,1
+Curated BioModels,BIOMD0000000214,UniProt,16,2
+Curated BioModels,BIOMD0000000215,KEGG,3,1
+Curated BioModels,BIOMD0000000215,UniProt,6,3
+Curated BioModels,BIOMD0000000216,KEGG,1,1
+Curated BioModels,BIOMD0000000216,UniProt,7,3
+Curated BioModels,BIOMD0000000217,KEGG,11,11
+Curated BioModels,BIOMD0000000217,UniProt,3,3
+Curated BioModels,BIOMD0000000218,KEGG,25,23
+Curated BioModels,BIOMD0000000219,KEGG,26,24
+Curated BioModels,BIOMD0000000220,UniProt,41,16
+Curated BioModels,BIOMD0000000221,KEGG,21,21
+Curated BioModels,BIOMD0000000222,KEGG,21,21
+Curated BioModels,BIOMD0000000223,UniProt,10,3
+Curated BioModels,BIOMD0000000224,KEGG,3,2
+Curated BioModels,BIOMD0000000225,KEGG,10,9
+Curated BioModels,BIOMD0000000226,UniProt,32,6
+Curated BioModels,BIOMD0000000227,UniProt,42,8
+Curated BioModels,BIOMD0000000228,UniProt,17,9
+Curated BioModels,BIOMD0000000229,KEGG,2,1
+Curated BioModels,BIOMD0000000229,UniProt,4,4
+Curated BioModels,BIOMD0000000230,UniProt,50,7
+Curated BioModels,BIOMD0000000231,KEGG,8,8
+Curated BioModels,BIOMD0000000231,UniProt,2,2
+Curated BioModels,BIOMD0000000232,KEGG,23,21
+Curated BioModels,BIOMD0000000235,UniProt,57,6
+Curated BioModels,BIOMD0000000236,KEGG,14,11
+Curated BioModels,BIOMD0000000237,UniProt,52,8
+Curated BioModels,BIOMD0000000239,KEGG,59,43
+Curated BioModels,BIOMD0000000240,UniProt,5,2
+Curated BioModels,BIOMD0000000241,KEGG,3,1
+Curated BioModels,BIOMD0000000242,UniProt,7,6
+Curated BioModels,BIOMD0000000243,UniProt,51,11
+Curated BioModels,BIOMD0000000244,KEGG,18,18
+Curated BioModels,BIOMD0000000244,UniProt,28,22
+Curated BioModels,BIOMD0000000245,KEGG,11,10
+Curated BioModels,BIOMD0000000246,KEGG,14,6
+Curated BioModels,BIOMD0000000246,UniProt,36,8
+Curated BioModels,BIOMD0000000247,KEGG,41,38
+Curated BioModels,BIOMD0000000248,KEGG,12,9
+Curated BioModels,BIOMD0000000249,Taxonomy,13,2
+Curated BioModels,BIOMD0000000251,KEGG,4,3
+Curated BioModels,BIOMD0000000251,UniProt,11,9
+Curated BioModels,BIOMD0000000252,KEGG,1,1
+Curated BioModels,BIOMD0000000252,UniProt,4,2
+Curated BioModels,BIOMD0000000253,KEGG,9,9
+Curated BioModels,BIOMD0000000254,KEGG,4,2
+Curated BioModels,BIOMD0000000255,KEGG,1,1
+Curated BioModels,BIOMD0000000255,UniProt,92,24
+Curated BioModels,BIOMD0000000256,UniProt,40,6
+Curated BioModels,BIOMD0000000258,KEGG,3,2
+Curated BioModels,BIOMD0000000259,KEGG,17,1
+Curated BioModels,BIOMD0000000260,KEGG,17,1
+Curated BioModels,BIOMD0000000261,KEGG,17,1
+Curated BioModels,BIOMD0000000262,KEGG,7,1
+Curated BioModels,BIOMD0000000262,UniProt,16,4
+Curated BioModels,BIOMD0000000263,KEGG,7,1
+Curated BioModels,BIOMD0000000263,UniProt,16,4
+Curated BioModels,BIOMD0000000264,KEGG,8,1
+Curated BioModels,BIOMD0000000264,UniProt,21,4
+Curated BioModels,BIOMD0000000265,UniProt,25,8
+Curated BioModels,BIOMD0000000267,KEGG,4,1
+Curated BioModels,BIOMD0000000268,KEGG,63,47
+Curated BioModels,BIOMD0000000269,KEGG,2,2
+Curated BioModels,BIOMD0000000269,UniProt,8,4
+Curated BioModels,BIOMD0000000270,KEGG,12,1
+Curated BioModels,BIOMD0000000270,UniProt,33,10
+Curated BioModels,BIOMD0000000271,KEGG,6,2
+Curated BioModels,BIOMD0000000271,UniProt,6,2
+Curated BioModels,BIOMD0000000272,KEGG,1,1
+Curated BioModels,BIOMD0000000272,UniProt,6,2
+Curated BioModels,BIOMD0000000273,KEGG,1,1
+Curated BioModels,BIOMD0000000273,UniProt,12,7
+Curated BioModels,BIOMD0000000274,UniProt,1,1
+Curated BioModels,BIOMD0000000275,KEGG,4,4
+Curated BioModels,BIOMD0000000275,UniProt,4,4
+Curated BioModels,BIOMD0000000276,KEGG,1,1
+Curated BioModels,BIOMD0000000276,UniProt,2,1
+Curated BioModels,BIOMD0000000277,KEGG,1,1
+Curated BioModels,BIOMD0000000277,UniProt,2,1
+Curated BioModels,BIOMD0000000281,KEGG,35,26
+Curated BioModels,BIOMD0000000281,UniProt,2,2
+Curated BioModels,BIOMD0000000282,KEGG,1,1
+Curated BioModels,BIOMD0000000282,UniProt,2,2
+Curated BioModels,BIOMD0000000283,KEGG,1,1
+Curated BioModels,BIOMD0000000283,UniProt,3,3
+Curated BioModels,BIOMD0000000285,UniProt,1,1
+Curated BioModels,BIOMD0000000286,KEGG,1,1
+Curated BioModels,BIOMD0000000286,UniProt,60,7
+Curated BioModels,BIOMD0000000287,UniProt,20,8
+Curated BioModels,BIOMD0000000288,UniProt,24,12
+Curated BioModels,BIOMD0000000291,KEGG,5,1
+Curated BioModels,BIOMD0000000291,UniProt,5,1
+Curated BioModels,BIOMD0000000292,KEGG,22,18
+Curated BioModels,BIOMD0000000293,UniProt,150,5
+Curated BioModels,BIOMD0000000294,Taxonomy,16,2
+Curated BioModels,BIOMD0000000295,UniProt,5,1
+Curated BioModels,BIOMD0000000296,KEGG,1,1
+Curated BioModels,BIOMD0000000296,Taxonomy,2,1
+Curated BioModels,BIOMD0000000297,UniProt,21,11
+Curated BioModels,BIOMD0000000298,KEGG,6,2
+Curated BioModels,BIOMD0000000298,UniProt,12,2
+Curated BioModels,BIOMD0000000299,KEGG,1,1
+Curated BioModels,BIOMD0000000299,UniProt,3,1
+Curated BioModels,BIOMD0000000300,UniProt,15,7
+Curated BioModels,BIOMD0000000301,KEGG,1,1
+Curated BioModels,BIOMD0000000301,UniProt,5,3
+Curated BioModels,BIOMD0000000303,KEGG,2,2
+Curated BioModels,BIOMD0000000303,UniProt,48,8
+Curated BioModels,BIOMD0000000305,KEGG,3,3
+Curated BioModels,BIOMD0000000306,KEGG,1,1
+Curated BioModels,BIOMD0000000307,KEGG,1,1
+Curated BioModels,BIOMD0000000308,KEGG,2,1
+Curated BioModels,BIOMD0000000309,KEGG,1,1
+Curated BioModels,BIOMD0000000310,KEGG,1,1
+Curated BioModels,BIOMD0000000311,KEGG,1,1
+Curated BioModels,BIOMD0000000313,KEGG,5,2
+Curated BioModels,BIOMD0000000313,UniProt,33,11
+Curated BioModels,BIOMD0000000314,KEGG,4,2
+Curated BioModels,BIOMD0000000314,UniProt,28,9
+Curated BioModels,BIOMD0000000315,KEGG,19,1
+Curated BioModels,BIOMD0000000318,KEGG,1,1
+Curated BioModels,BIOMD0000000318,UniProt,8,5
+Curated BioModels,BIOMD0000000320,KEGG,2,1
+Curated BioModels,BIOMD0000000321,KEGG,2,1
+Curated BioModels,BIOMD0000000325,UniProt,6,2
+Curated BioModels,BIOMD0000000326,KEGG,44,2
+Curated BioModels,BIOMD0000000326,UniProt,77,10
+Curated BioModels,BIOMD0000000329,UniProt,2,2
+Curated BioModels,BIOMD0000000330,KEGG,3,1
+Curated BioModels,BIOMD0000000330,UniProt,2,2
+Curated BioModels,BIOMD0000000331,UniProt,2,2
+Curated BioModels,BIOMD0000000335,UniProt,58,9
+Curated BioModels,BIOMD0000000336,UniProt,26,6
+Curated BioModels,BIOMD0000000338,UniProt,68,21
+Curated BioModels,BIOMD0000000339,UniProt,68,21
+Curated BioModels,BIOMD0000000340,UniProt,68,21
+Curated BioModels,BIOMD0000000341,KEGG,1,1
+Curated BioModels,BIOMD0000000341,UniProt,1,1
+Curated BioModels,BIOMD0000000342,KEGG,6,1
+Curated BioModels,BIOMD0000000342,UniProt,25,5
+Curated BioModels,BIOMD0000000343,KEGG,3,1
+Curated BioModels,BIOMD0000000343,UniProt,8,3
+Curated BioModels,BIOMD0000000344,KEGG,6,1
+Curated BioModels,BIOMD0000000344,UniProt,18,6
+Curated BioModels,BIOMD0000000345,UniProt,2,2
+Curated BioModels,BIOMD0000000347,KEGG,6,1
+Curated BioModels,BIOMD0000000347,UniProt,21,7
+Curated BioModels,BIOMD0000000350,UniProt,7,2
+Curated BioModels,BIOMD0000000351,UniProt,6,3
+Curated BioModels,BIOMD0000000352,UniProt,6,3
+Curated BioModels,BIOMD0000000353,KEGG,18,14
+Curated BioModels,BIOMD0000000354,KEGG,5,2
+Curated BioModels,BIOMD0000000355,KEGG,5,2
+Curated BioModels,BIOMD0000000355,UniProt,3,3
+Curated BioModels,BIOMD0000000356,UniProt,23,7
+Curated BioModels,BIOMD0000000358,UniProt,12,5
+Curated BioModels,BIOMD0000000359,UniProt,21,4
+Curated BioModels,BIOMD0000000360,UniProt,21,4
+Curated BioModels,BIOMD0000000361,UniProt,17,4
+Curated BioModels,BIOMD0000000362,UniProt,58,9
+Curated BioModels,BIOMD0000000363,UniProt,2,1
+Curated BioModels,BIOMD0000000364,UniProt,16,2
+Curated BioModels,BIOMD0000000365,UniProt,12,2
+Curated BioModels,BIOMD0000000366,UniProt,12,5
+Curated BioModels,BIOMD0000000370,KEGG,2,1
+Curated BioModels,BIOMD0000000370,UniProt,41,19
+Curated BioModels,BIOMD0000000372,UniProt,2,1
+Curated BioModels,BIOMD0000000379,UniProt,5,1
+Curated BioModels,BIOMD0000000382,UniProt,2,1
+Curated BioModels,BIOMD0000000394,UniProt,15,10
+Curated BioModels,BIOMD0000000395,UniProt,6,6
+Curated BioModels,BIOMD0000000396,UniProt,16,15
+Curated BioModels,BIOMD0000000397,UniProt,20,17
+Curated BioModels,BIOMD0000000398,UniProt,14,14
+Curated BioModels,BIOMD0000000399,KEGG,23,1
+Curated BioModels,BIOMD0000000399,UniProt,240,12
+Curated BioModels,BIOMD0000000400,UniProt,17,4
+Curated BioModels,BIOMD0000000404,UniProt,43,7
+Curated BioModels,BIOMD0000000406,KEGG,2,1
+Curated BioModels,BIOMD0000000406,UniProt,39,14
+Curated BioModels,BIOMD0000000407,UniProt,94,17
+Curated BioModels,BIOMD0000000408,KEGG,8,4
+Curated BioModels,BIOMD0000000409,KEGG,1,1
+Curated BioModels,BIOMD0000000409,UniProt,25,11
+Curated BioModels,BIOMD0000000410,KEGG,14,1
+Curated BioModels,BIOMD0000000410,UniProt,77,12
+Curated BioModels,BIOMD0000000411,KEGG,2,1
+Curated BioModels,BIOMD0000000411,UniProt,10,2
+Curated BioModels,BIOMD0000000412,UniProt,34,13
+Curated BioModels,BIOMD0000000413,UniProt,13,7
+Curated BioModels,BIOMD0000000414,UniProt,2,2
+Curated BioModels,BIOMD0000000416,KEGG,3,1
+Curated BioModels,BIOMD0000000416,UniProt,25,9
+Curated BioModels,BIOMD0000000422,KEGG,8,2
+Curated BioModels,BIOMD0000000422,UniProt,11,2
+Curated BioModels,BIOMD0000000423,KEGG,4,1
+Curated BioModels,BIOMD0000000423,UniProt,8,3
+Curated BioModels,BIOMD0000000424,KEGG,22,3
+Curated BioModels,BIOMD0000000424,UniProt,82,14
+Curated BioModels,BIOMD0000000425,UniProt,2,2
+Curated BioModels,BIOMD0000000427,UniProt,20,10
+Curated BioModels,BIOMD0000000429,KEGG,2,1
+Curated BioModels,BIOMD0000000429,UniProt,11,5
+Curated BioModels,BIOMD0000000430,KEGG,18,1
+Curated BioModels,BIOMD0000000430,UniProt,42,5
+Curated BioModels,BIOMD0000000431,KEGG,16,1
+Curated BioModels,BIOMD0000000431,UniProt,42,5
+Curated BioModels,BIOMD0000000432,KEGG,5,1
+Curated BioModels,BIOMD0000000432,UniProt,11,5
+Curated BioModels,BIOMD0000000433,KEGG,5,1
+Curated BioModels,BIOMD0000000433,UniProt,11,5
+Curated BioModels,BIOMD0000000434,UniProt,14,9
+Curated BioModels,BIOMD0000000435,UniProt,4,2
+Curated BioModels,BIOMD0000000436,KEGG,5,5
+Curated BioModels,BIOMD0000000437,UniProt,34,3
+Curated BioModels,BIOMD0000000438,UniProt,2,2
+Curated BioModels,BIOMD0000000439,UniProt,9,3
+Curated BioModels,BIOMD0000000440,KEGG,5,1
+Curated BioModels,BIOMD0000000440,UniProt,11,4
+Curated BioModels,BIOMD0000000441,KEGG,5,1
+Curated BioModels,BIOMD0000000441,UniProt,11,4
+Curated BioModels,BIOMD0000000442,KEGG,6,1
+Curated BioModels,BIOMD0000000442,UniProt,13,4
+Curated BioModels,BIOMD0000000443,KEGG,7,1
+Curated BioModels,BIOMD0000000443,UniProt,18,4
+Curated BioModels,BIOMD0000000444,KEGG,7,1
+Curated BioModels,BIOMD0000000444,UniProt,18,4
+Curated BioModels,BIOMD0000000445,UniProt,37,16
+Curated BioModels,BIOMD0000000446,UniProt,12,12
+Curated BioModels,BIOMD0000000447,UniProt,14,6
+Curated BioModels,BIOMD0000000448,KEGG,10,1
+Curated BioModels,BIOMD0000000448,UniProt,30,11
+Curated BioModels,BIOMD0000000449,KEGG,10,1
+Curated BioModels,BIOMD0000000449,UniProt,29,10
+Curated BioModels,BIOMD0000000450,KEGG,63,47
+Curated BioModels,BIOMD0000000451,UniProt,109,40
+Curated BioModels,BIOMD0000000452,UniProt,241,25
+Curated BioModels,BIOMD0000000453,UniProt,243,24
+Curated BioModels,BIOMD0000000457,UniProt,158,32
+Curated BioModels,BIOMD0000000458,UniProt,3,3
+Curated BioModels,BIOMD0000000462,UniProt,1,1
+Curated BioModels,BIOMD0000000463,Taxonomy,1,1
+Curated BioModels,BIOMD0000000463,UniProt,11,9
+Curated BioModels,BIOMD0000000465,UniProt,8,4
+Curated BioModels,BIOMD0000000466,UniProt,32,11
+Curated BioModels,BIOMD0000000467,UniProt,18,4
+Curated BioModels,BIOMD0000000468,UniProt,56,17
+Curated BioModels,BIOMD0000000469,KEGG,748,721
+Curated BioModels,BIOMD0000000469,UniProt,361,361
+Curated BioModels,BIOMD0000000470,KEGG,748,721
+Curated BioModels,BIOMD0000000470,UniProt,361,361
+Curated BioModels,BIOMD0000000471,KEGG,827,820
+Curated BioModels,BIOMD0000000471,UniProt,347,347
+Curated BioModels,BIOMD0000000472,KEGG,827,820
+Curated BioModels,BIOMD0000000472,UniProt,347,347
+Curated BioModels,BIOMD0000000473,KEGG,900,890
+Curated BioModels,BIOMD0000000473,UniProt,393,393
+Curated BioModels,BIOMD0000000474,UniProt,118,24
+Curated BioModels,BIOMD0000000475,UniProt,39,7
+Curated BioModels,BIOMD0000000476,UniProt,10,5
+Curated BioModels,BIOMD0000000477,UniProt,39,32
+Curated BioModels,BIOMD0000000478,UniProt,34,11
+Curated BioModels,BIOMD0000000480,Taxonomy,6,3
+Curated BioModels,BIOMD0000000481,UniProt,7,4
+Curated BioModels,BIOMD0000000482,KEGG,7,1
+Curated BioModels,BIOMD0000000482,UniProt,13,6
+Curated BioModels,BIOMD0000000488,UniProt,65,7
+Curated BioModels,BIOMD0000000489,KEGG,3,1
+Curated BioModels,BIOMD0000000489,UniProt,87,27
+Curated BioModels,BIOMD0000000490,UniProt,3,1
+Curated BioModels,BIOMD0000000491,UniProt,50,35
+Curated BioModels,BIOMD0000000492,Taxonomy,2,2
+Curated BioModels,BIOMD0000000492,UniProt,49,35
+Curated BioModels,BIOMD0000000494,UniProt,23,8
+Curated BioModels,BIOMD0000000498,KEGG,10,2
+Curated BioModels,BIOMD0000000498,UniProt,24,9
+Curated BioModels,BIOMD0000000499,KEGG,3,1
+Curated BioModels,BIOMD0000000499,UniProt,28,4
+Curated BioModels,BIOMD0000000500,UniProt,1,1
+Curated BioModels,BIOMD0000000501,UniProt,1,1
+Curated BioModels,BIOMD0000000502,KEGG,21,21
+Curated BioModels,BIOMD0000000502,UniProt,9,9
+Curated BioModels,BIOMD0000000503,KEGG,57,56
+Curated BioModels,BIOMD0000000503,UniProt,37,37
+Curated BioModels,BIOMD0000000504,UniProt,95,27
+Curated BioModels,BIOMD0000000507,UniProt,2,2
+Curated BioModels,BIOMD0000000508,UniProt,7,6
+Curated BioModels,BIOMD0000000509,UniProt,7,6
+Curated BioModels,BIOMD0000000510,UniProt,2,1
+Curated BioModels,BIOMD0000000511,UniProt,2,1
+Curated BioModels,BIOMD0000000512,UniProt,3,1
+Curated BioModels,BIOMD0000000514,UniProt,2,1
+Curated BioModels,BIOMD0000000515,UniProt,2,1
+Curated BioModels,BIOMD0000000516,UniProt,1,1
+Curated BioModels,BIOMD0000000522,UniProt,14,9
+Curated BioModels,BIOMD0000000523,UniProt,14,9
+Curated BioModels,BIOMD0000000524,UniProt,14,9
+Curated BioModels,BIOMD0000000525,UniProt,14,9
+Curated BioModels,BIOMD0000000526,UniProt,14,9
+Curated BioModels,BIOMD0000000527,Taxonomy,1,1
+Curated BioModels,BIOMD0000000528,UniProt,6,3
+Curated BioModels,BIOMD0000000529,UniProt,4,2
+Curated BioModels,BIOMD0000000533,UniProt,11,1
+Curated BioModels,BIOMD0000000534,UniProt,41,3
+Curated BioModels,BIOMD0000000535,UniProt,42,3
+Curated BioModels,BIOMD0000000536,UniProt,39,3
+Curated BioModels,BIOMD0000000537,UniProt,44,3
+Curated BioModels,BIOMD0000000540,UniProt,4,3
+Curated BioModels,BIOMD0000000541,UniProt,15,7
+Curated BioModels,BIOMD0000000542,UniProt,63,6
+Curated BioModels,BIOMD0000000543,UniProt,254,21
+Curated BioModels,BIOMD0000000544,UniProt,238,21
+Curated BioModels,BIOMD0000000545,UniProt,22,9
+Curated BioModels,BIOMD0000000546,Taxonomy,1,1
+Curated BioModels,BIOMD0000000547,UniProt,6,4
+Curated BioModels,BIOMD0000000548,UniProt,2,1
+Curated BioModels,BIOMD0000000551,UniProt,2,1
+Curated BioModels,BIOMD0000000552,UniProt,1,1
+Curated BioModels,BIOMD0000000553,UniProt,1,1
+Curated BioModels,BIOMD0000000556,UniProt,5,1
+Curated BioModels,BIOMD0000000557,UniProt,35,4
+Curated BioModels,BIOMD0000000558,UniProt,1,1
+Curated BioModels,BIOMD0000000559,UniProt,104,2
+Curated BioModels,BIOMD0000000560,UniProt,76,24
+Curated BioModels,BIOMD0000000564,KEGG,1,1
+Curated BioModels,BIOMD0000000564,UniProt,12,7
+Curated BioModels,BIOMD0000000566,UniProt,2,1
+Curated BioModels,BIOMD0000000568,UniProt,27,8
+Curated BioModels,BIOMD0000000569,UniProt,2,2
+Curated BioModels,BIOMD0000000571,UniProt,78,7
+Curated BioModels,BIOMD0000000574,KEGG,192,1
+Curated BioModels,BIOMD0000000574,UniProt,65,1
+Curated BioModels,BIOMD0000000575,UniProt,61,19
+Curated BioModels,BIOMD0000000576,UniProt,30,6
+Curated BioModels,BIOMD0000000579,KEGG,285,219
+Curated BioModels,BIOMD0000000579,UniProt,74,68
+Curated BioModels,BIOMD0000000580,UniProt,49,13
+Curated BioModels,BIOMD0000000581,UniProt,37,15
+Curated BioModels,BIOMD0000000582,UniProt,14,9
+Curated BioModels,BIOMD0000000583,Taxonomy,4,2
+Curated BioModels,BIOMD0000000590,KEGG,18,18
+Curated BioModels,BIOMD0000000590,UniProt,10,9
+Curated BioModels,BIOMD0000000591,UniProt,10,2
+Curated BioModels,BIOMD0000000594,UniProt,5,3
+Curated BioModels,BIOMD0000000595,UniProt,7,4
+Curated BioModels,BIOMD0000000596,UniProt,6,6
+Curated BioModels,BIOMD0000000599,UniProt,89,5
+Curated BioModels,BIOMD0000000600,UniProt,6,2
+Curated BioModels,BIOMD0000000602,KEGG,37,29
+Curated BioModels,BIOMD0000000602,UniProt,4,2
+Curated BioModels,BIOMD0000000603,UniProt,5,4
+Curated BioModels,BIOMD0000000604,UniProt,5,4
+Curated BioModels,BIOMD0000000605,UniProt,5,4
+Curated BioModels,BIOMD0000000606,UniProt,5,4
+Curated BioModels,BIOMD0000000607,UniProt,5,4
+Curated BioModels,BIOMD0000000609,UniProt,1,1
+Curated BioModels,BIOMD0000000610,UniProt,5,4
+Curated BioModels,BIOMD0000000612,UniProt,25,11
+Curated BioModels,BIOMD0000000613,UniProt,17,9
+Curated BioModels,BIOMD0000000614,UniProt,1,1
+Curated BioModels,BIOMD0000000615,UniProt,4,1
+Curated BioModels,BIOMD0000000616,UniProt,1,1
+Curated BioModels,BIOMD0000000617,UniProt,2,2
+Curated BioModels,BIOMD0000000620,UniProt,6,3
+Curated BioModels,BIOMD0000000621,UniProt,6,3
+Curated BioModels,BIOMD0000000622,UniProt,13,4
+Curated BioModels,BIOMD0000000623,UniProt,37,19
+Curated BioModels,BIOMD0000000625,UniProt,16,16
+Curated BioModels,BIOMD0000000626,UniProt,6,5
+Curated BioModels,BIOMD0000000627,KEGG,42,20
+Curated BioModels,BIOMD0000000628,KEGG,18,1
+Curated BioModels,BIOMD0000000628,UniProt,78,8
+Curated BioModels,BIOMD0000000629,UniProt,3,1
+Curated BioModels,BIOMD0000000630,UniProt,5,2
+Curated BioModels,BIOMD0000000631,UniProt,12,12
+Curated BioModels,BIOMD0000000632,UniProt,8,4
+Curated BioModels,BIOMD0000000633,KEGG,71,53
+Curated BioModels,BIOMD0000000634,UniProt,65,7
+Curated BioModels,BIOMD0000000635,UniProt,180,26
+Curated BioModels,BIOMD0000000636,UniProt,176,26
+Curated BioModels,BIOMD0000000637,UniProt,26,4
+Curated BioModels,BIOMD0000000638,UniProt,44,4
+Curated BioModels,BIOMD0000000640,UniProt,3,3
+Curated BioModels,BIOMD0000000641,UniProt,9,3
+Curated BioModels,BIOMD0000000643,UniProt,2,2
+Curated BioModels,BIOMD0000000644,UniProt,2,2
+Curated BioModels,BIOMD0000000645,UniProt,2,2
+Curated BioModels,BIOMD0000000646,KEGG,2,1
+Curated BioModels,BIOMD0000000646,UniProt,1,1
+Curated BioModels,BIOMD0000000647,UniProt,9,3
+Curated BioModels,BIOMD0000000648,UniProt,62,27
+Curated BioModels,BIOMD0000000651,UniProt,25,11
+Curated BioModels,BIOMD0000000652,UniProt,62,27
+Curated BioModels,BIOMD0000000653,UniProt,62,27
+Curated BioModels,BIOMD0000000654,UniProt,62,27
+Curated BioModels,BIOMD0000000655,UniProt,62,27
+Curated BioModels,BIOMD0000000656,UniProt,62,27
+Curated BioModels,BIOMD0000000657,UniProt,4,3
+Curated BioModels,BIOMD0000000658,UniProt,26,5
+Curated BioModels,BIOMD0000000659,UniProt,6,4
+Curated BioModels,BIOMD0000000660,UniProt,21,8
+Curated BioModels,BIOMD0000000661,UniProt,4,2
+Curated BioModels,BIOMD0000000664,UniProt,6,5
+Curated BioModels,BIOMD0000000665,UniProt,13,3
+Curated BioModels,BIOMD0000000666,KEGG,34,20
+Curated BioModels,BIOMD0000000666,UniProt,32,18
+Curated BioModels,BIOMD0000000667,KEGG,28,1
+Curated BioModels,BIOMD0000000667,UniProt,151,13
+Curated BioModels,BIOMD0000000672,UniProt,1,1
+Curated BioModels,BIOMD0000000674,KEGG,63,47
+Curated BioModels,BIOMD0000000675,UniProt,23,14
+Curated BioModels,BIOMD0000000678,UniProt,3,1
+Curated BioModels,BIOMD0000000682,KEGG,2,2
+Curated BioModels,BIOMD0000000689,KEGG,22,21
+Curated BioModels,BIOMD0000000689,UniProt,6,6
+Curated BioModels,BIOMD0000000690,KEGG,22,21
+Curated BioModels,BIOMD0000000690,UniProt,6,6
+Curated BioModels,BIOMD0000000691,KEGG,48,22
+Curated BioModels,BIOMD0000000691,Taxonomy,2,1
+Curated BioModels,BIOMD0000000692,KEGG,11,3
+Curated BioModels,BIOMD0000000697,UniProt,20,3
+Curated BioModels,BIOMD0000000698,KEGG,9,9
+Curated BioModels,BIOMD0000000699,UniProt,46,2
+Curated BioModels,BIOMD0000000700,UniProt,28,9
+Curated BioModels,BIOMD0000000701,UniProt,46,2
+Curated BioModels,BIOMD0000000702,UniProt,46,2
+Curated BioModels,BIOMD0000000703,UniProt,11,9
+Curated BioModels,BIOMD0000000704,UniProt,22,9
+Curated BioModels,BIOMD0000000705,UniProt,36,14
+Curated BioModels,BIOMD0000000706,UniProt,48,13
+Curated BioModels,BIOMD0000000707,Taxonomy,2,2
+Curated BioModels,BIOMD0000000708,Taxonomy,7,2
+Curated BioModels,BIOMD0000000709,Taxonomy,7,2
+Curated BioModels,BIOMD0000000710,Taxonomy,1,1
+Curated BioModels,BIOMD0000000710,UniProt,2,2
+Curated BioModels,BIOMD0000000711,Taxonomy,1,1
+Curated BioModels,BIOMD0000000712,Taxonomy,1,1
+Curated BioModels,BIOMD0000000713,Taxonomy,1,1
+Curated BioModels,BIOMD0000000714,Taxonomy,1,1
+Curated BioModels,BIOMD0000000716,Taxonomy,6,2
+Curated BioModels,BIOMD0000000717,Taxonomy,6,2
+Curated BioModels,BIOMD0000000718,Taxonomy,1,1
+Curated BioModels,BIOMD0000000718,UniProt,8,7
+Curated BioModels,BIOMD0000000719,UniProt,10,4
+Curated BioModels,BIOMD0000000720,UniProt,13,10
+Curated BioModels,BIOMD0000000722,Taxonomy,2,2
+Curated BioModels,BIOMD0000000722,UniProt,1,1
+Curated BioModels,BIOMD0000000723,UniProt,27,14
+Curated BioModels,BIOMD0000000724,UniProt,50,12
+Curated BioModels,BIOMD0000000725,KEGG,81,81
+Curated BioModels,BIOMD0000000726,Taxonomy,10,2
+Curated BioModels,BIOMD0000000727,Taxonomy,1,1
+Curated BioModels,BIOMD0000000727,UniProt,19,14
+Curated BioModels,BIOMD0000000730,Taxonomy,1,1
+Curated BioModels,BIOMD0000000730,UniProt,87,26
+Curated BioModels,BIOMD0000000731,UniProt,3,3
+Curated BioModels,BIOMD0000000732,UniProt,1,1
+Curated BioModels,BIOMD0000000734,UniProt,7,2
+Curated BioModels,BIOMD0000000735,UniProt,7,2
+Curated BioModels,BIOMD0000000736,UniProt,4,2
+Curated BioModels,BIOMD0000000737,UniProt,4,2
+Curated BioModels,BIOMD0000000738,UniProt,4,2
+Curated BioModels,BIOMD0000000741,UniProt,2,2
+Curated BioModels,BIOMD0000000746,UniProt,3,3
+Curated BioModels,BIOMD0000000754,UniProt,1,1
+Curated BioModels,BIOMD0000000755,UniProt,14,5
+Curated BioModels,BIOMD0000000756,UniProt,2,2
+Curated BioModels,BIOMD0000000757,UniProt,2,2
+Curated BioModels,BIOMD0000000761,UniProt,3,3
+Curated BioModels,BIOMD0000000779,UniProt,1,1
+Curated BioModels,BIOMD0000000786,UniProt,20,5
+Curated BioModels,BIOMD0000000791,UniProt,1,1
+Curated BioModels,BIOMD0000000792,UniProt,3,3
+Curated BioModels,BIOMD0000000794,UniProt,21,6
+Curated BioModels,BIOMD0000000797,UniProt,1,1
+Curated BioModels,BIOMD0000000806,Taxonomy,1,1
+Curated BioModels,BIOMD0000000808,UniProt,1,1
+Curated BioModels,BIOMD0000000812,UniProt,1,1
+Curated BioModels,BIOMD0000000816,Taxonomy,1,1
+Curated BioModels,BIOMD0000000817,Taxonomy,1,1
+Curated BioModels,BIOMD0000000818,UniProt,10,5
+Curated BioModels,BIOMD0000000819,UniProt,7,2
+Curated BioModels,BIOMD0000000828,UniProt,3,3
+Curated BioModels,BIOMD0000000829,UniProt,8,7
+Curated BioModels,BIOMD0000000831,UniProt,3,3
+Curated BioModels,BIOMD0000000832,UniProt,7,2
+Curated BioModels,BIOMD0000000833,UniProt,39,12
+Curated BioModels,BIOMD0000000834,KEGG,3,2
+Curated BioModels,BIOMD0000000834,UniProt,2,2
+Curated BioModels,BIOMD0000000839,UniProt,3,3
+Curated BioModels,BIOMD0000000842,UniProt,32,11
+Curated BioModels,BIOMD0000000861,UniProt,7,1
+Curated BioModels,BIOMD0000000866,UniProt,3,2
+Curated BioModels,BIOMD0000000868,UniProt,5,2
+Curated BioModels,BIOMD0000000869,UniProt,4,2
+Curated BioModels,BIOMD0000000870,UniProt,8,2
+Curated BioModels,BIOMD0000000871,UniProt,11,3
+Curated BioModels,BIOMD0000000873,UniProt,35,18
+Curated BioModels,BIOMD0000000874,UniProt,3,1
+Curated BioModels,BIOMD0000000878,UniProt,1,1
+Curated BioModels,BIOMD0000000883,UniProt,123,43
+Curated BioModels,BIOMD0000000885,Taxonomy,1,1
+Curated BioModels,BIOMD0000000901,Taxonomy,1,1
+Curated BioModels,BIOMD0000000910,UniProt,1,1
+Curated BioModels,BIOMD0000000912,UniProt,1,1
+Curated BioModels,BIOMD0000000913,UniProt,1,1
+Curated BioModels,BIOMD0000000934,UniProt,25,5
+Curated BioModels,BIOMD0000000935,UniProt,2,2
+Curated BioModels,BIOMD0000000936,UniProt,1,1
+Curated BioModels,BIOMD0000000937,UniProt,3,3
+Curated BioModels,BIOMD0000000938,UniProt,2,2
+Curated BioModels,BIOMD0000000939,UniProt,84,25
+Curated BioModels,BIOMD0000000940,UniProt,20,20
+Curated BioModels,BIOMD0000000941,UniProt,12,9
+Curated BioModels,BIOMD0000000942,UniProt,16,5
+Curated BioModels,BIOMD0000000943,UniProt,49,17
+Curated BioModels,BIOMD0000000945,KEGG,5,1
+Curated BioModels,BIOMD0000000946,KEGG,7,1
+Curated BioModels,BIOMD0000000948,KEGG,4,1
+Curated BioModels,BIOMD0000000949,Taxonomy,3,1
+Curated BioModels,BIOMD0000000951,UniProt,58,9
+Curated BioModels,BIOMD0000000952,UniProt,12,5
+Curated BioModels,BIOMD0000000953,UniProt,28,13
+Curated BioModels,BIOMD0000000954,UniProt,21,8
+Curated BioModels,BIOMD0000000959,UniProt,46,9
+Curated BioModels,BIOMD0000000964,Taxonomy,2,2
+Curated BioModels,BIOMD0000000966,UniProt,3,1
+Curated BioModels,BIOMD0000000967,Taxonomy,2,1
+Curated BioModels,BIOMD0000000968,UniProt,28,7
+Curated BioModels,BIOMD0000000975,UniProt,32,3
+Curated BioModels,BIOMD0000000986,Taxonomy,1,1
+Curated BioModels,BIOMD0000000987,Taxonomy,1,1
+Curated BioModels,BIOMD0000000989,UniProt,35,6
+Curated BioModels,BIOMD0000000990,UniProt,35,6
+Curated BioModels,BIOMD0000000994,UniProt,35,6
+Curated BioModels,BIOMD0000000995,UniProt,35,6
+Curated BioModels,BIOMD0000000996,UniProt,35,6
+Curated BioModels,BIOMD0000000997,UniProt,35,6
+Curated BioModels,BIOMD0000000998,UniProt,35,6
+Curated BioModels,BIOMD0000000999,UniProt,35,6
+Curated BioModels,BIOMD0000001000,UniProt,35,6
+Curated BioModels,BIOMD0000001001,UniProt,35,6
+Curated BioModels,BIOMD0000001002,UniProt,35,6
+Curated BioModels,BIOMD0000001003,UniProt,35,6
+Curated BioModels,BIOMD0000001004,UniProt,10,5
+Curated BioModels,BIOMD0000001005,UniProt,34,11
+Curated BioModels,BIOMD0000001006,UniProt,8,2
+Curated BioModels,BIOMD0000001007,UniProt,3,2
+Curated BioModels,BIOMD0000001009,UniProt,5,2
+Curated BioModels,BIOMD0000001010,UniProt,2,2
+Curated BioModels,BIOMD0000001033,Taxonomy,1,1
+Curated BioModels,BIOMD0000001034,Taxonomy,1,1
+Curated BioModels,BIOMD0000001044,UniProt,32,17
+Curated BioModels,BIOMD0000001046,KEGG,220,47
+Curated BioModels,BIOMD0000001046,UniProt,82,24
+Curated BioModels,BIOMD0000001047,UniProt,4,2
+Curated BioModels,BIOMD0000001054,UniProt,5,1
+Curated BioModels,BIOMD0000001055,UniProt,15,4
+Curated BioModels,BIOMD0000001057,UniProt,1,1
+Curated BioModels,BIOMD0000001058,UniProt,17,14
+Curated BioModels,BIOMD0000001059,UniProt,9,3
+Curated BioModels,BIOMD0000001060,UniProt,2,2
+Curated BioModels,BIOMD0000001061,KEGG,1285,1040
+Curated BioModels,BIOMD0000001062,KEGG,2446,1710
+Curated BioModels,BIOMD0000001062,UniProt,1371,1371
+Curated BioModels,BIOMD0000001063,KEGG,7153,1695
+Curated BioModels,BIOMD0000001065,UniProt,152,5
+Curated BioModels,BIOMD0000001077,UniProt,25,7
+Curated BioModels,BIOMD0000001080,UniProt,3,3
+Curated BioModels,BIOMD0000001081,KEGG,64,56
+Curated BioModels,BIOMD0000001081,UniProt,14,14
+Curated BioModels,BIOMD0000001082,KEGG,1884,1328
+Curated BioModels,BIOMD0000001082,UniProt,809,809
+Curated BioModels,BIOMD0000001083,KEGG,1028,933
+Curated BioModels,BIOMD0000001084,KEGG,3187,2111
+Curated BioModels,BIOMD0000001084,UniProt,1518,570
+Curated BioModels,BIOMD0000001087,KEGG,3906,1960
+Curated BioModels,BIOMD0000001088,KEGG,2331,1787
+Curated BioModels,BIOMD0000001088,UniProt,440,440
+Curated BioModels,BIOMD0000001090,KEGG,1262,719
+Curated BioModels,BIOMD0000001091,KEGG,2413,2317
+Curated BioModels,BIOMD0000001092,KEGG,859,757
+Curated BioModels,BIOMD0000001093,KEGG,2077,1522
+Curated BioModels,BIOMD0000001094,KEGG,2166,1579
+Curated BioModels,BIOMD0000001095,KEGG,1166,1056
+Curated BioModels,BIOMD0000001103,UniProt,2,1
+JWS,achcar1,KEGG,27,16
+JWS,akman1,KEGG,2,1
+JWS,akman1,UniProt,16,2
+JWS,akman2,UniProt,5,1
+JWS,albert1,KEGG,42,32
+JWS,amara1,UniProt,39,7
+JWS,assmus,KEGG,17,12
+JWS,ataullahkhanov1,KEGG,6,4
+JWS,bachmann2,KEGG,6,1
+JWS,bachmann2,UniProt,21,7
+JWS,bai1,UniProt,7,6
+JWS,bakker1,KEGG,14,12
+JWS,balagadde1,KEGG,1,1
+JWS,balagadde1,Taxonomy,2,1
+JWS,bali,KEGG,19,19
+JWS,band1,UniProt,13,7
+JWS,band2,UniProt,2,2
+JWS,bartholome1,KEGG,8,2
+JWS,becker1,KEGG,6,2
+JWS,becker1,UniProt,6,2
+JWS,becker2,KEGG,1,1
+JWS,becker2,UniProt,6,2
+JWS,benson1,UniProt,3,1
+JWS,bertram1,KEGG,3,2
+JWS,bhartiya1,KEGG,2,1
+JWS,bhartiya1,UniProt,1,1
+JWS,bier2,KEGG,4,2
+JWS,bindschadler1,KEGG,2,1
+JWS,blum1,KEGG,1,1
+JWS,blum1,UniProt,5,3
+JWS,borghans1,KEGG,3,1
+JWS,borghans2,KEGG,4,2
+JWS,borghans3,KEGG,4,1
+JWS,borisov1,UniProt,10,3
+JWS,bornheimer1,KEGG,2,2
+JWS,brands1,KEGG,4,4
+JWS,bray1,UniProt,38,6
+JWS,bray2,UniProt,43,7
+JWS,butenas1,UniProt,58,9
+JWS,calzone1,UniProt,17,6
+JWS,chan1,UniProt,5,2
+JWS,chance1,KEGG,35,26
+JWS,chance1,UniProt,2,2
+JWS,chance2,KEGG,1,1
+JWS,chance2,UniProt,2,2
+JWS,chance3,KEGG,1,1
+JWS,chance3,UniProt,3,3
+JWS,chassagnole1,KEGG,16,16
+JWS,chassagnole2,KEGG,46,46
+JWS,chen3,KEGG,3,2
+JWS,chen3,UniProt,4,2
+JWS,clarke1,KEGG,1,1
+JWS,clarke1,UniProt,12,4
+JWS,cloutier1,UniProt,1,1
+JWS,conant1,KEGG,1,1
+JWS,conant2,KEGG,1,1
+JWS,conradie,UniProt,25,8
+JWS,conradie2,UniProt,25,8
+JWS,curien1,KEGG,1,1
+JWS,curien2,KEGG,33,29
+JWS,curien2,UniProt,14,14
+JWS,curto1,KEGG,75,75
+JWS,dallepezze1,UniProt,37,15
+JWS,dallepezze2,UniProt,14,9
+JWS,deback1,UniProt,4,2
+JWS,deineko1,UniProt,8,5
+JWS,delcontezerail1,UniProt,4,2
+JWS,demin1,UniProt,3,1
+JWS,dupont1,KEGG,2,1
+JWS,dupont2,KEGG,2,1
+JWS,dupreez1,KEGG,27,26
+JWS,dupreez2,KEGG,26,25
+JWS,dupreez3,KEGG,26,25
+JWS,dupreez4,KEGG,27,25
+JWS,dupreez5,KEGG,29,26
+JWS,dupreez6,KEGG,26,25
+JWS,dupreez7,KEGG,26,25
+JWS,ehrenstein1,UniProt,1,1
+JWS,ehrenstein2,UniProt,1,1
+JWS,elowitz1,KEGG,3,1
+JWS,elowitz1,UniProt,6,3
+JWS,faratian1,KEGG,22,3
+JWS,faratian1,UniProt,82,14
+JWS,fernandez1,UniProt,48,3
+JWS,fernandez2,UniProt,56,3
+JWS,ferreira1,KEGG,2,2
+JWS,fisher1,KEGG,3,2
+JWS,fisher1,UniProt,16,2
+JWS,fisher2,KEGG,3,2
+JWS,fisher2,UniProt,16,2
+JWS,fribourg1,UniProt,6,3
+JWS,fribourg2,UniProt,4,2
+JWS,fridlyand1,KEGG,6,5
+JWS,friedland1,KEGG,1,1
+JWS,friedland1,UniProt,5,3
+JWS,fung1,KEGG,7,5
+JWS,fung1,UniProt,2,2
+JWS,fuss1,UniProt,11,4
+JWS,galazzo1,KEGG,5,5
+JWS,gardner1,UniProt,2,2
+JWS,goldbeter3,UniProt,4,2
+JWS,goldbeter4,KEGG,2,1
+JWS,goldbeter5,KEGG,1,1
+JWS,goldbeter5,UniProt,5,1
+JWS,goldbeter7,KEGG,1,1
+JWS,goldbeter7,UniProt,14,7
+JWS,goldbeter8,KEGG,4,4
+JWS,goldbeter8,UniProt,4,4
+JWS,gomes,KEGG,6,6
+JWS,gorlich1,KEGG,9,2
+JWS,gorlich1,UniProt,15,4
+JWS,gould1,KEGG,1,1
+JWS,gould1,UniProt,12,7
+JWS,gustavsson1,KEGG,28,26
+JWS,gustavsson2,KEGG,29,26
+JWS,gustavsson3,KEGG,27,25
+JWS,gustavsson4,KEGG,27,25
+JWS,hatakeyama1,UniProt,4,3
+JWS,heldt1,Taxonomy,1,1
+JWS,heldt1,UniProt,11,9
+JWS,hockin1,UniProt,58,9
+JWS,hockin2,UniProt,12,2
+JWS,hoefnagel2,KEGG,27,25
+JWS,hoffmann1,UniProt,50,7
+JWS,hoffmann2,UniProt,50,7
+JWS,holzhutter,KEGG,34,27
+JWS,hong1,KEGG,1,1
+JWS,hong1,UniProt,4,3
+JWS,hynne,KEGG,26,20
+JWS,ibrahim1,UniProt,58,17
+JWS,ibrahim2,UniProt,58,17
+JWS,ibrahim3,UniProt,17,5
+JWS,ibrahim4,UniProt,8,3
+JWS,ihekwaba1,UniProt,50,7
+JWS,jenkinson1,KEGG,23,1
+JWS,jenkinson1,UniProt,240,12
+JWS,jiang1,KEGG,59,43
+JWS,kallenberger1,UniProt,14,9
+JWS,kallenberger2,UniProt,14,9
+JWS,kallenberger3,UniProt,14,9
+JWS,kallenberger4,UniProt,14,9
+JWS,keizer1,UniProt,4,1
+JWS,kerkhovenc,UniProt,2,1
+JWS,kholodenko2,UniProt,8,3
+JWS,kim2,UniProt,41,11
+JWS,kim3,KEGG,7,2
+JWS,kim4,KEGG,8,2
+JWS,kolmeisky1,KEGG,3,3
+JWS,kongas1,KEGG,10,5
+JWS,kouril1,KEGG,8,8
+JWS,kouril2,KEGG,9,9
+JWS,kouril3,KEGG,16,16
+JWS,kouril4,KEGG,3,3
+JWS,kouril9,KEGG,12,12
+JWS,kowald1,KEGG,4,4
+JWS,kuhn1,UniProt,57,6
+JWS,kummer1,UniProt,2,2
+JWS,laub1,KEGG,2,1
+JWS,laub1,UniProt,3,3
+JWS,lavrentovich1,KEGG,3,2
+JWS,lebeda1,KEGG,6,1
+JWS,lebeda2,KEGG,4,1
+JWS,leber1,Taxonomy,4,2
+JWS,lee3,UniProt,2,1
+JWS,lee4,UniProt,16,2
+JWS,legewie1,UniProt,22,4
+JWS,legewie2,UniProt,34,4
+JWS,leloup1,KEGG,2,1
+JWS,leloup1,UniProt,10,2
+JWS,leloup2,UniProt,31,6
+JWS,leloup3,UniProt,33,7
+JWS,leloup4,UniProt,31,6
+JWS,leloup5,UniProt,39,7
+JWS,leloup6,KEGG,9,3
+JWS,leloup6,UniProt,12,2
+JWS,levchenko1,UniProt,25,4
+JWS,levchenko2,UniProt,25,4
+JWS,levering2,KEGG,11,11
+JWS,liu1,KEGG,2,2
+JWS,liu1,UniProt,8,4
+JWS,liu2,KEGG,2,2
+JWS,liu2,UniProt,48,8
+JWS,locke1,KEGG,4,1
+JWS,locke1,UniProt,4,2
+JWS,ma,KEGG,2,1
+JWS,ma,UniProt,4,4
+JWS,maeda1,KEGG,100,13
+JWS,maeda1,UniProt,142,19
+JWS,maheshvare1,KEGG,38,35
+JWS,maheshvare1,UniProt,40,36
+JWS,marhl,KEGG,2,1
+JWS,martins1,KEGG,7,7
+JWS,marwan1,KEGG,1,1
+JWS,mayya1,UniProt,6,1
+JWS,mcauley1,UniProt,14,9
+JWS,middleton1,KEGG,8,2
+JWS,middleton1,UniProt,11,2
+JWS,mol1,UniProt,39,32
+JWS,montagne1,KEGG,19,1
+JWS,montanez1,KEGG,6,5
+JWS,moriya1,KEGG,2,1
+JWS,moriya1,UniProt,39,14
+JWS,morris1,UniProt,3,1
+JWS,mueller1,UniProt,27,8
+JWS,muraro1,KEGG,3,1
+JWS,muraro1,UniProt,25,9
+JWS,nakakuki2,KEGG,4,3
+JWS,nakakuki2,UniProt,11,9
+JWS,nazaret1,KEGG,23,21
+JWS,neumann1,UniProt,51,11
+JWS,neves1,KEGG,4,4
+JWS,neves1,UniProt,25,10
+JWS,nielsen,KEGG,15,12
+JWS,nishio1,UniProt,78,7
+JWS,novak1,UniProt,9,3
+JWS,nyman3,KEGG,4,1
+JWS,nyman3,UniProt,8,3
+JWS,obeyesekere1,UniProt,7,4
+JWS,odea1,UniProt,50,7
+JWS,olah,KEGG,10,10
+JWS,orfao1,UniProt,12,5
+JWS,ouzounoglou1,UniProt,104,2
+JWS,palini1,UniProt,6,2
+JWS,panteleev1,UniProt,21,4
+JWS,panteleev2,UniProt,21,4
+JWS,panteleev3,UniProt,17,4
+JWS,passos1,UniProt,20,8
+JWS,penkler1,KEGG,18,16
+JWS,penkler2,KEGG,18,16
+JWS,penkler2aa,KEGG,18,16
+JWS,pritchard1,KEGG,40,39
+JWS,proctor1,UniProt,65,7
+JWS,qi1,UniProt,254,21
+JWS,qi2,UniProt,238,21
+JWS,queralt1,KEGG,1,1
+JWS,queralt1,UniProt,25,11
+JWS,raia1,KEGG,5,2
+JWS,raia1,UniProt,33,11
+JWS,raia2,KEGG,4,2
+JWS,raia2,UniProt,28,9
+JWS,ralser1,KEGG,41,38
+JWS,rehm1,UniProt,40,6
+JWS,roblitz1,UniProt,23,8
+JWS,romond1,UniProt,6,5
+JWS,rovers1,KEGG,4,4
+JWS,saeidi1,UniProt,2,2
+JWS,santolini1,KEGG,6,6
+JWS,santolini1,UniProt,9,1
+JWS,sarma1,KEGG,18,1
+JWS,sarma1,UniProt,42,5
+JWS,sarma2,KEGG,16,1
+JWS,sarma2,UniProt,42,5
+JWS,sarma3,KEGG,5,1
+JWS,sarma3,UniProt,11,5
+JWS,sarma4,KEGG,5,1
+JWS,sarma4,UniProt,11,5
+JWS,sarma5,KEGG,5,1
+JWS,sarma5,UniProt,11,4
+JWS,sarma6,KEGG,5,1
+JWS,sarma6,UniProt,11,4
+JWS,sarma7,KEGG,6,1
+JWS,sarma7,UniProt,13,4
+JWS,sarma8,KEGG,7,1
+JWS,sarma8,UniProt,18,4
+JWS,sarma9,KEGG,7,1
+JWS,sarma9,UniProt,18,4
+JWS,schaber1,UniProt,52,8
+JWS,scheper1,KEGG,2,2
+JWS,schilling1,KEGG,12,1
+JWS,schilling1,UniProt,33,10
+JWS,schliemann1,UniProt,94,17
+JWS,schoeberl1,KEGG,2,1
+JWS,schoeberl1,UniProt,27,11
+JWS,sharp1,KEGG,3,1
+JWS,sharp1,UniProt,87,27
+JWS,shen1,KEGG,9,9
+JWS,shen2,KEGG,9,9
+JWS,shen3,KEGG,9,9
+JWS,smallbone23,UniProt,3,3
+JWS,somogyi1,KEGG,2,1
+JWS,somogyi2,KEGG,2,1
+JWS,tan1,UniProt,2,2
+JWS,tang1,UniProt,1,1
+JWS,teusink,KEGG,22,22
+JWS,teusink2,KEGG,3,3
+JWS,thomsen1,UniProt,15,3
+JWS,thomsen2,UniProt,15,3
+JWS,tyson1,UniProt,5,1
+JWS,tyson10,KEGG,2,1
+JWS,tyson11,KEGG,1,1
+JWS,tyson12,KEGG,1,1
+JWS,tyson13,KEGG,1,1
+JWS,tyson6,UniProt,1,1
+JWS,tyson7,UniProt,17,13
+JWS,tyson8,KEGG,1,1
+JWS,tyson9,KEGG,1,1
+JWS,ueda1,KEGG,3,1
+JWS,ueda1,UniProt,13,5
+JWS,ung1,UniProt,608,27
+JWS,vaneunen1,KEGG,20,19
+JWS,vanniekerk1,KEGG,18,16
+JWS,veening1,UniProt,5,2
+JWS,vernoux1,UniProt,6,3
+JWS,vernoux2,UniProt,6,3
+JWS,vilar2,UniProt,10,3
+JWS,wang,UniProt,3,2
+JWS,wang3,UniProt,24,12
+JWS,wegner1,KEGG,14,1
+JWS,wegner1,UniProt,77,12
+JWS,weimann1,KEGG,2,1
+JWS,weimann1,UniProt,10,3
+JWS,westermark,KEGG,4,4
+JWS,whillier2,KEGG,4,3
+JWS,wolf,KEGG,8,7
+JWS,wu1,KEGG,2,1
+JWS,xie1,UniProt,14,6
+JWS,yamada1,KEGG,4,3
+JWS,yamada1,UniProt,67,6
+JWS,yamada2,KEGG,4,3
+JWS,yamada2,UniProt,67,6
+JWS,yang,KEGG,11,11
+JWS,yang,UniProt,10,10
+JWS,yao1,KEGG,1,1
+JWS,yao1,UniProt,8,5
+JWS,yildirim1,KEGG,2,1
+JWS,yildirim1,UniProt,2,2
+JWS,zatorskyc,UniProt,2,2
+JWS,zatorskyd,UniProt,2,2
+JWS,zatorskye,UniProt,2,2
+JWS,zeilinger1,KEGG,6,1
+JWS,zeilinger1,UniProt,8,4
+JWS,zeilinger2,KEGG,6,1
+JWS,zeilinger2,UniProt,8,4
+JWS,zeilinger3,KEGG,6,1
+JWS,zeilinger3,UniProt,8,4
+JWS,zhu1,KEGG,2,1
+JWS,zi1,UniProt,24,5

@@ -1,0 +1,163 @@
+namespace,count,database
+chebi,91837,Curated BioModels
+reactome.reaction,50439,Curated BioModels
+rhea,37882,Curated BioModels
+biocyc,29861,Curated BioModels
+bigg.reaction,27629,Curated BioModels
+ec,26995,Curated BioModels
+metanetx.reaction,26203,Curated BioModels
+kegg compound,24753,Curated BioModels
+metanetx.chemical,23137,Curated BioModels
+seed.reaction,22709,Curated BioModels
+bigg.metabolite,21563,Curated BioModels
+uniprot,21043,Curated BioModels
+seed.compound,20039,Curated BioModels
+reactome,16621,Curated BioModels
+kegg.reaction,15480,Curated BioModels
+sabiork,13834,Curated BioModels
+go,13500,Curated BioModels
+hmdb,13119,Curated BioModels
+reactome.compound,12747,Curated BioModels
+sbo,12289,Curated BioModels
+ncbigi,10900,Curated BioModels
+inchi_key,10052,Curated BioModels
+refseq_locus_tag,9223,Curated BioModels
+refseq_synonym,8496,Curated BioModels
+refseq_name,7942,Curated BioModels
+ncbigene,7347,Curated BioModels
+kegg.pathway,6077,Curated BioModels
+ncit,4056,Curated BioModels
+inchikey,3991,Curated BioModels
+kegg.genes,3926,Curated BioModels
+envipath,3882,Curated BioModels
+origin,3700,Curated BioModels
+urn,3579,Curated BioModels
+ncbiprotein,3513,Curated BioModels
+interpro,2894,Curated BioModels
+pubmed,2766,Curated BioModels
+ecogene,2758,Curated BioModels
+asap,2758,Curated BioModels
+inchi,2629,Curated BioModels
+kegg.drug,2443,Curated BioModels
+kegg.subsystem,2359,Curated BioModels
+subsystem,2119,Curated BioModels
+lipidmaps,2083,Curated BioModels
+brenda,1240,Curated BioModels
+sgd,1175,Curated BioModels
+pubchem,1078,Curated BioModels
+refseq_old_locus_tag,900,Curated BioModels
+refseq,816,Curated BioModels
+pato,763,Curated BioModels
+slm,719,Curated BioModels
+pr,707,Curated BioModels
+bto,691,Curated BioModels
+cl,418,Curated BioModels
+kegg.glycan,412,Curated BioModels
+ido,250,Curated BioModels
+efo,191,Curated BioModels
+fma,153,Curated BioModels
+uberon,140,Curated BioModels
+ensembl,131,Curated BioModels
+ncbi taxonomy,117,Curated BioModels
+kegg.orthology,108,Curated BioModels
+obi,104,Curated BioModels
+mod,99,Curated BioModels
+omit,84,Curated BioModels
+bao,75,Curated BioModels
+pirsf,72,Curated BioModels
+doi,69,Curated BioModels
+eco,68,Curated BioModels
+mim,42,Curated BioModels
+cco,39,Curated BioModels
+pubchem.substance,39,Curated BioModels
+https,32,Curated BioModels
+isbn,24,Curated BioModels
+intact,24,Curated BioModels
+so,21,Curated BioModels
+upa,20,Curated BioModels
+fb,20,Curated BioModels
+biopath,16,Curated BioModels
+cas,16,Curated BioModels
+mi,16,Curated BioModels
+3dmet,15,Curated BioModels
+unipathway.reaction,14,Curated BioModels
+chembl.compound,11,Curated BioModels
+hgnc.symbol,11,Curated BioModels
+vario,9,Curated BioModels
+doid,8,Curated BioModels
+smiles,7,Curated BioModels
+http,6,Curated BioModels
+mirbase,6,Curated BioModels
+orphanet,5,Curated BioModels
+mp,5,Curated BioModels
+hp,4,Curated BioModels
+po,4,Curated BioModels
+biomodels.teddy,3,Curated BioModels
+pw,3,Curated BioModels
+tcdb,2,Curated BioModels
+meddra,2,Curated BioModels
+bigg.compartment,2,Curated BioModels
+insdc,2,Curated BioModels
+biomodels.db,2,Curated BioModels
+ncim,2,Curated BioModels
+icd,1,Curated BioModels
+opb,1,Curated BioModels
+mirbase.mature,1,Curated BioModels
+p24385,1,Curated BioModels
+eo,1,Curated BioModels
+metanetx.compound,1,Curated BioModels
+uniprot,4922,JWS
+go,4712,JWS
+chebi,2202,JWS
+kegg compound,1368,JWS
+biomodels.sbo,975,JWS
+ec,644,JWS
+pr,347,JWS
+kegg.reaction,337,JWS
+ncbiprotein,310,JWS
+interpro,277,JWS
+reactome,220,JWS
+bto,168,JWS
+sbo,141,JWS
+pato,137,JWS
+ncbigene,133,JWS
+pubchem,130,JWS
+pubchem.substance,110,JWS
+3dmet,75,JWS
+cas,71,JWS
+hmdb,60,JWS
+pirsf,59,JWS
+obo.chebi,42,JWS
+biocyc,41,JWS
+psimod,35,JWS
+seed.compound,30,JWS
+vmhmetabolite,24,JWS
+bigg.metabolite,23,JWS
+rhea,23,JWS
+inchikey,23,JWS
+metanetx.chemical,23,JWS
+mod,21,JWS
+fma,21,JWS
+ensembl,21,JWS
+cl,20,JWS
+kegg.genes,20,JWS
+bigg.reaction,17,JWS
+vmhreaction,17,JWS
+metanetx.reaction,17,JWS
+omim,17,JWS
+seed,14,JWS
+kegg.orthology,11,JWS
+so,10,JWS
+psimi,10,JWS
+ncit,8,JWS
+chembl.compound,8,JWS
+ncbi taxonomy,7,JWS
+obo.psi-mod,6,JWS
+kegg.pathway,5,JWS
+obo.fma,2,JWS
+insdc,2,JWS
+obo.bto,2,JWS
+intact,1,JWS
+urn,1,JWS
+obo.pato,1,JWS
+cco,1,JWS

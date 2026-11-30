@@ -1,0 +1,7 @@
+database,element_type,models,mean_per_model_pct,median_per_model_pct
+Curated BioModels,Compartments,1075,70.84444444444445,100.0
+Curated BioModels,Reactions,973,65.37040452883662,96.55172413793103
+Curated BioModels,Species,1048,84.43502712720056,100.0
+JWS,Compartments,676,33.43318540433925,0.0
+JWS,Reactions,675,27.717501716254564,0.0
+JWS,Species,676,41.179529937452926,0.0

@@ -1,0 +1,1057 @@
+Model ID,CellML model,total_components,audit_annotated_components,total_variables,audit_annotated_variables,annotated_components,annotated_variables,coverage_pct
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/units.cellml,units,0,0,0,0,0,0,
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/mahajan_shiferaw_2008.cellml,mahajan_shiferaw_2008,17,0,40,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/mahajan_shiferaw_ogiermann_2025.cellml,mahajan_shiferaw_ogiermann_2025,18,0,63,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/experiments/cell/mixed_pacing_experiment_QuinnKohl2016.cellml,mixed_pacing_experiment_QuinnKohl2016,11,0,43,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/experiments/cell/mixed_pacing_experiment_QuinnKohl2016_no_piezo_kinetics.cellml,mixed_pacing_experiment_QuinnKohl2016_no_piezo_kinetics,9,0,34,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/experiments/cell/original_electrical_pacing_experiment.cellml,original_electrical_pacing_experiment,5,0,11,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/experiments/channel/ogiermann_2022_piezo1_rect_clamp.cellml,ogiermann_2022_piezo1_rect_clamp,4,0,21,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/experiments/channel/ogiermann_2022_piezo1_rect_pacing.cellml,ogiermann_2022_piezo1_rect_pacing,4,0,21,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/experiments/common/periodic_electrical_stim_protocol.cellml,periodic_electrical_stim_protocol,1,0,9,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/experiments/common/periodic_mechanical_stim_protocol.cellml,periodic_mechanical_stim_protocol,1,0,6,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/k1_channel.cellml,k1_channel,1,0,8,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/kr_channel.cellml,kr_channel,1,0,12,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/ks_channel.cellml,ks_channel,1,0,13,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/mahajan_2008_LType_calcium_channel.cellml,mahajan_2008_LType_calcium_channel,1,0,63,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/na_channel.cellml,na_channel,1,0,14,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/ogiermann_2025_piezo1.cellml,ogiermann_2025_piezo1,2,0,33,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/ogiermann_2025_piezo1_params.cellml,ogiermann_2025_piezo1_params,2,0,22,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/to_channel.cellml,to_channel,1,0,26,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/channels/trp_type_channel.cellml,trp_type_channel,1,0,2,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/concentrations/calcium.cellml,calcium,3,0,76,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/concentrations/natrium.cellml,natrium,1,0,7,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/pumps/naca_pump.cellml,naca_pump,1,0,24,0,0,0,0.0
+PMR:d20:8465ce0a385c:d20-8465ce0a385c/models/pumps/nak_pump.cellml,nak_pump,1,0,11,0,0,0,0.0
+PMR:5d7:13d5908f9122:5d7-13d5908f9122/ModTrovato2020.cellml,ModTrovato2020,28,0,587,0,0,0,0.0
+PMR:35f:81ef7ed4cf06:35f-81ef7ed4cf06/gupta_2009.cellml,gupta_2009,2,0,59,0,0,0,0.0
+PMR:5d7:793990ed87f4:5d7-793990ed87f4/ModTrovato2020.cellml,ModTrovato2020,28,0,587,0,0,0,0.0
+PMR:friel_1995:5d02b7540693:friel_1995-5d02b7540693/friel_1995.cellml,friel_1995,4,0,28,0,0,0,0.0
+PMR:44c:b4f1199958a2:44c-b4f1199958a2/HOD.cellml,HOD,1,0,60,0,0,0,0.0
+PMR:3e0:f8ea60406d40:3e0-f8ea60406d40/francis_garcia_middleton_2012_spherical.cellml,francis_garcia_middleton_2012_spherical,20,0,270,0,0,0,0.0
+PMR:785:203520b0e61a:785-203520b0e61a/atrialmyofibroblast.cellml,atrialmyofibroblast,2,0,153,0,0,0,0.0
+PMR:35c:82f47cbf0e3e:35c-82f47cbf0e3e/francis_garcia_middleton_2013.cellml,francis_garcia_middleton_2013,17,0,218,0,0,0,0.0
+PMR:c44:75e97c50f542:c44-75e97c50f542/BG_ABC.cellml,BG_ABC,4,0,65,0,0,0,0.0
+PMR:c44:75e97c50f542:c44-75e97c50f542/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:c44:75e97c50f542:c44-75e97c50f542/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:c44:75e97c50f542:c44-75e97c50f542/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:4a3:978a149fc831:4a3-978a149fc831/model.cellml,model,1,0,25,0,0,0,0.0
+PMR:6b9:509a0c339805:6b9-509a0c339805/AE1-BG.cellml,AE1-BG,2,0,34,0,0,0,0.0
+PMR:6b9:509a0c339805:6b9-509a0c339805/Parameters.cellml,Parameters,1,0,17,0,0,0,0.0
+PMR:6b9:509a0c339805:6b9-509a0c339805/Unit.cellml,Unit,0,0,0,0,0,0,
+PMR:6b9:509a0c339805:6b9-509a0c339805/Units.cellml,Units,0,0,0,0,0,0,
+PMR:6b9:509a0c339805:6b9-509a0c339805/Weinstein_2000_AE1.cellml,Weinstein_2000_AE1,1,0,33,0,0,0,0.0
+PMR:6b9:509a0c339805:6b9-509a0c339805/Weinstein_2000_AE1_Fig3.cellml,Weinstein_2000_AE1_Fig3,4,0,22,0,0,0,0.0
+PMR:c78:34a3b19605ab:c78-34a3b19605ab/BG_AE3.cellml,BG_AE3,2,0,77,0,0,0,0.0
+PMR:c78:34a3b19605ab:c78-34a3b19605ab/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:alexander_wahl_2010:7045a36c3bd8:alexander_wahl_2010-7045a36c3bd8/alexander_2010.cellml,alexander_2010,5,0,28,0,0,0,0.0
+PMR:alexander_wahl_2010:7045a36c3bd8:alexander_wahl_2010-7045a36c3bd8/alexander_2010_system2.cellml,alexander_2010_system2,5,0,30,0,0,0,0.0
+PMR:alexander_wahl_2010:7045a36c3bd8:alexander_wahl_2010-7045a36c3bd8/alexander_2010_system3.cellml,alexander_2010_system3,5,0,28,0,0,0,0.0
+PMR:alexander_wahl_2010:7045a36c3bd8:alexander_wahl_2010-7045a36c3bd8/alexander_2010_system4.cellml,alexander_2010_system4,5,0,28,0,0,0,0.0
+PMR:35e:a75faa573b30:35e-a75faa573b30/aguda_b_1999.cellml,aguda_b_1999,51,0,237,0,0,0,0.0
+PMR:gupta_maurya_stephens_dennis_subramanium_2009:38be4c75ab2b:gupta_maurya_stephens_dennis_subramanium_2009-38be4c75ab2b/gupta_2009.cellml,gupta_2009,2,0,59,0,0,0,0.0
+PMR:2d8:14d77c382a43:2d8-14d77c382a43/alexander_2010.cellml,alexander_2010,5,0,28,0,0,0,0.0
+PMR:2d8:14d77c382a43:2d8-14d77c382a43/alexander_2010_system2.cellml,alexander_2010_system2,5,0,30,0,0,0,0.0
+PMR:2d8:14d77c382a43:2d8-14d77c382a43/alexander_2010_system3.cellml,alexander_2010_system3,5,0,28,0,0,0,0.0
+PMR:2d8:14d77c382a43:2d8-14d77c382a43/alexander_2010_system4.cellml,alexander_2010_system4,5,0,28,0,0,0,0.0
+PMR:361:5961f992c9b3:361-5961f992c9b3/goldbeter_guilmot_1995.cellml,goldbeter_guilmot_1995,6,0,29,0,0,0,0.0
+PMR:363:219d126f6f27:363-219d126f6f27/bagci_2008a.cellml,bagci_2008a,9,0,110,0,0,0,0.0
+PMR:363:219d126f6f27:363-219d126f6f27/bagci_2008b.cellml,bagci_2008b,35,0,435,0,0,0,0.0
+PMR:362:794b3900e6b2:362-794b3900e6b2/aslanidi_2009.cellml,aslanidi_2009,52,0,483,0,0,0,0.0
+PMR:4be:ecea16d65843:4be-ecea16d65843/Morgan atrial fibroblast 2016.cellml,Morgan atrial fibroblast 2016,12,0,91,0,0,0,0.0
+PMR:364:ede13a96066e:364-ede13a96066e/barberis_klipp_vanoni_alberghina_2007.cellml,barberis_klipp_vanoni_alberghina_2007,38,0,329,0,0,0,0.0
+PMR:366:a854d85c5ff5:366-a854d85c5ff5/bental_2006.cellml,bental_2006,5,0,61,0,0,0,0.0
+PMR:2e3:e3b73fb35440:2e3-e3b73fb35440/benson_endocardial_2008.cellml,benson_endocardial_2008,27,0,319,0,0,0,0.0
+PMR:2e3:e3b73fb35440:2e3-e3b73fb35440/benson_epicardial_2008.cellml,benson_epicardial_2008,27,0,319,0,0,0,0.0
+PMR:2e3:e3b73fb35440:2e3-e3b73fb35440/benson_mcell_2008.cellml,benson_mcell_2008,27,0,319,0,0,0,0.0
+PMR:bernus_wilders_zemlin_verschelde_panfilov_2002:1503a0990dcc:bernus_wilders_zemlin_verschelde_panfilov_2002-1503a0990dcc//bernus_wilders_zemlin_verschelde_panfilov_2002.cellml,bernus_wilders_zemlin_verschelde_panfilov_2002,21,0,162,0,0,0,0.0
+PMR:2e7:ea80a8b76c17:2e7-ea80a8b76c17/bertram_2008.cellml,bertram_2008,11,0,66,0,0,0,0.0
+PMR:2e7:ea80a8b76c17:2e7-ea80a8b76c17/bertram_2008_noisy.cellml,bertram_2008_noisy,11,0,78,0,0,0,0.0
+PMR:d5e:ac7c68415948:d5e-ac7c68415948/Epithelial cell v1.cellml,Epithelial cell v1,1,0,79,0,0,0,0.0
+PMR:d5e:ac7c68415948:d5e-ac7c68415948/Na-Glc-BC/epithelial-cell-capilliary-bc.cellml,epithelial-cell-capilliary-bc,1,0,84,0,0,0,0.0
+PMR:c2a:4ae7938a2662:c2a-4ae7938a2662/BG_ABC.cellml,BG_ABC,4,0,65,0,0,0,0.0
+PMR:c2a:4ae7938a2662:c2a-4ae7938a2662/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:c2a:4ae7938a2662:c2a-4ae7938a2662/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:c2a:4ae7938a2662:c2a-4ae7938a2662/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:d5e:60305998c833:d5e-60305998c833/Epithelial cell v1.cellml,Epithelial cell v1,1,0,79,0,0,0,0.0
+PMR:496:7969d101dce3:496-7969d101dce3/BG tutorial model solid mechanics 4 Lorenz s-domain.cellml,BG tutorial model solid mechanics 4 Lorenz s-domain,1,0,23,0,0,0,0.0
+PMR:6d7:fba3104851dc:6d7-fba3104851dc/BG_LCC.cellml,BG_LCC,4,0,279,0,0,0,0.0
+PMR:6d7:fba3104851dc:6d7-fba3104851dc/BG_LCC_ExportedFlat.cellml,BG_LCC_ExportedFlat,5,0,243,0,0,0,0.0
+PMR:6d7:fba3104851dc:6d7-fba3104851dc/BG_LCC_withEncapsulation.cellml,BG_LCC_withEncapsulation,5,0,234,0,0,0,0.0
+PMR:6d7:fba3104851dc:6d7-fba3104851dc/BG_LCC_withGHK.cellml,BG_LCC_withGHK,5,0,289,0,0,0,0.0
+PMR:6d7:fba3104851dc:6d7-fba3104851dc/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:6d7:fba3104851dc:6d7-fba3104851dc/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:6ba:3a8c75951d44:6ba-3a8c75951d44/BG_B1AR.cellml,BG_B1AR,4,0,118,0,0,0,0.0
+PMR:6ba:3a8c75951d44:6ba-3a8c75951d44/BG_LRGbinding.cellml,BG_LRGbinding,4,0,57,0,0,0,0.0
+PMR:6ba:3a8c75951d44:6ba-3a8c75951d44/saucerman_b1_AR_kinetic.cellml,saucerman_b1_AR_kinetic,1,0,33,0,0,0,0.0
+PMR:82a:eac8b4671db5:82a-eac8b4671db5/BG_CaB.cellml,BG_CaB,3,0,34,0,0,0,0.0
+PMR:674:83293df373c6:674-83293df373c6/BG_cAMP.cellml,BG_cAMP,4,0,142,0,0,0,0.0
+PMR:856:7e9c6f9a0f6f:856-7e9c6f9a0f6f/BG_cGMP.cellml,BG_cGMP,4,0,55,0,0,0,0.0
+PMR:856:7e9c6f9a0f6f:856-7e9c6f9a0f6f/yang_cGMP.cellml,yang_cGMP,2,0,12,0,0,0,0.0
+PMR:881:ef9e2416e278:881-ef9e2416e278/BG_CHE.cellml,BG_CHE,4,0,84,0,0,0,0.0
+PMR:886:13ec7e6d78f3:886-13ec7e6d78f3/BG_CO2_hyd.cellml,BG_CO2_hyd,4,0,26,0,0,0,0.0
+PMR:7fb:959277c48267:7fb-959277c48267/BG_crossbridge_TRPN.cellml,BG_crossbridge_TRPN,4,0,118,0,0,0,0.0
+PMR:7fb:959277c48267:7fb-959277c48267/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:7fb:959277c48267:7fb-959277c48267/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:826:6009376ce887:826-6009376ce887/BG_fast_Na.cellml,BG_fast_Na,3,0,282,0,0,0,0.0
+PMR:838:7253f3ad1bea:838-7253f3ad1bea/BG_funny.cellml,BG_funny,3,0,72,0,0,0,0.0
+PMR:838:7253f3ad1bea:838-7253f3ad1bea/V_clamp_exp/BG_Vclamp.cellml,BG_Vclamp,4,0,115,0,0,0,0.0
+PMR:838:7253f3ad1bea:838-7253f3ad1bea/V_clamp_experiments_clancy/BG_funny_voltage_clamp.cellml,BG_funny_voltage_clamp,3,0,70,0,0,0,0.0
+PMR:7dd:ce79506f46c9:7dd-ce79506f46c9/BG_GPCR_M2_reduced.cellml,BG_GPCR_M2_reduced,4,0,156,0,0,0,0.0
+PMR:7dd:ce79506f46c9:7dd-ce79506f46c9/BG_GPCR_M2_reduced_Exported_flat.cellml,BG_GPCR_M2_reduced_Exported_flat,4,0,159,0,0,0,0.0
+PMR:7dd:ce79506f46c9:7dd-ce79506f46c9/BG_GPCR_M2_reduced_withRinactive.cellml,BG_GPCR_M2_reduced_withRinactive,4,0,156,0,0,0,0.0
+PMR:7dd:ce79506f46c9:7dd-ce79506f46c9/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:7dd:ce79506f46c9:7dd-ce79506f46c9/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:7dc:be8784119675:7dc-be8784119675/BG_GPCR_B1AR_reduced.cellml,BG_GPCR_B1AR_reduced,4,0,155,0,0,0,0.0
+PMR:7dc:be8784119675:7dc-be8784119675/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:7dc:be8784119675:7dc-be8784119675/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:83a:d538df33e416:83a-d538df33e416/BG_K_ATP.cellml,BG_K_ATP,3,0,34,0,0,0,0.0
+PMR:8ab:21409b951da8:8ab-21409b951da8/BG_IPR.cellml,BG_IPR,4,0,291,0,0,0,0.0
+PMR:8ab:21409b951da8:8ab-21409b951da8/BG_IPR_Siekmann.cellml,BG_IPR_Siekmann,4,0,74,0,0,0,0.0
+PMR:6d6:10bdd9472a1d:6d6-10bdd9472a1d/BG_Inhib1.cellml,BG_Inhib1,4,0,64,0,0,0,0.0
+PMR:818:a67177c16af1:818-a67177c16af1/BG_HaiMurphy.cellml,BG_HaiMurphy,4,0,64,0,0,0,0.0
+PMR:818:a67177c16af1:818-a67177c16af1/BG_HaiMurphy_original.cellml,BG_HaiMurphy_original,5,0,95,0,0,0,0.0
+PMR:82d:0e1a85c3f432:82d-0e1a85c3f432/BG_Ks.cellml,BG_Ks,3,0,68,0,0,0,0.0
+PMR:bbf:625bf04da284:bbf-625bf04da284/BG_KACh.cellml,BG_KACh,3,0,41,0,0,0,0.0
+PMR:bbf:625bf04da284:bbf-625bf04da284/BG_KACh_import_M2.cellml,BG_KACh_import_M2,6,0,83,0,0,0,0.0
+PMR:82c:39d63a7bbd61:82c-39d63a7bbd61/BG_Kr.cellml,BG_Kr,3,0,92,0,0,0,0.0
+PMR:825:32a75a669f04:825-32a75a669f04/BG_Kp.cellml,BG_Kp,3,0,55,0,0,0,0.0
+PMR:827:9d2b43525cbc:827-9d2b43525cbc/BG_NaK.cellml,BG_NaK,3,0,240,0,0,0,0.0
+PMR:828:3477e7e67581:828-3477e7e67581/BG_NCX.cellml,BG_NCX,3,0,117,0,0,0,0.0
+PMR:6f7:ce94ad023ee2:6f7-ce94ad023ee2/BG_LRGbinding_B1AR.cellml,BG_LRGbinding_B1AR,4,0,67,0,0,0,0.0
+PMR:82b:03f7d4a3218c:82b-03f7d4a3218c/BG_NaB.cellml,BG_NaB,3,0,36,0,0,0,0.0
+PMR:6cc:0ce0d5718635:6cc-0ce0d5718635/BG_PKA.cellml,BG_PKA,4,0,140,0,0,0,0.0
+PMR:6cc:0ce0d5718635:6cc-0ce0d5718635/saucerman_PKA.cellml,saucerman_PKA,1,0,25,0,0,0,0.0
+PMR:6d1:b4453294acfd:6d1-b4453294acfd/BG_PLB.cellml,BG_PLB,4,0,64,0,0,0,0.0
+PMR:848:98c2d94ee9d4:848-98c2d94ee9d4/BG_PLC.cellml,BG_PLC,4,0,127,0,0,0,0.0
+PMR:848:98c2d94ee9d4:848-98c2d94ee9d4/bhalla_kinetic.cellml,bhalla_kinetic,22,0,126,0,0,0,0.0
+PMR:833:608d55c6cda3:833-608d55c6cda3/BG_pCa.cellml,BG_pCa,3,0,45,0,0,0,0.0
+PMR:833:608d55c6cda3:833-608d55c6cda3/ca_pump_component.cellml,ca_pump_component,1,0,6,0,0,0,0.0
+PMR:833:608d55c6cda3:833-608d55c6cda3/pCa_3.cellml,pCa_3,2,0,36,0,0,0,0.0
+PMR:833:608d55c6cda3:833-608d55c6cda3/V_clamp_exp/BG_Vclamp.cellml,BG_Vclamp,4,0,57,0,0,0,0.0
+PMR:6e3:86525d0dd9b1:6e3-86525d0dd9b1/BG_RyR.cellml,BG_RyR,5,0,58,0,0,0,0.0
+PMR:b2d:b1e695c9531a:b2d-b1e695c9531a/BG_RTK.cellml,BG_RTK,4,0,83,0,0,0,0.0
+PMR:857:5565dce17c96:857-5565dce17c96/BG_sGC.cellml,BG_sGC,4,0,55,0,0,0,0.0
+PMR:857:5565dce17c96:857-5565dce17c96/yang_sGC.cellml,yang_sGC,2,0,23,0,0,0,0.0
+PMR:7a5:46c17cdd44aa:7a5-46c17cdd44aa/BG_SERCA.cellml,BG_SERCA,4,0,169,0,0,0,0.0
+PMR:7a5:46c17cdd44aa:7a5-46c17cdd44aa/BG_SERCA_noPLB.cellml,BG_SERCA_noPLB,4,0,159,0,0,0,0.0
+PMR:82e:02fd01e551c3:82e-02fd01e551c3/BG_TO.cellml,BG_TO,3,0,87,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_a.cellml,bhalla_iyengar_1999_a,11,0,321,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_b.cellml,bhalla_iyengar_1999_b,2,0,28,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_c.cellml,bhalla_iyengar_1999_c,4,0,43,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_d.cellml,bhalla_iyengar_1999_d,5,0,50,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_e.cellml,bhalla_iyengar_1999_e,3,0,31,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_f.cellml,bhalla_iyengar_1999_f,2,0,31,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_g.cellml,bhalla_iyengar_1999_g,3,0,47,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_h.cellml,bhalla_iyengar_1999_h,4,0,26,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_i.cellml,bhalla_iyengar_1999_i,5,0,52,0,0,0,0.0
+PMR:bhalla_iyengar_1999:24447fa0021f:bhalla_iyengar_1999-24447fa0021f/bhalla_iyengar_1999_j.cellml,bhalla_iyengar_1999_j,21,0,124,0,0,0,0.0
+PMR:831:ef16f59ea55f:831-ef16f59ea55f/BG_TCC.cellml,BG_TCC,3,0,91,0,0,0,0.0
+PMR:831:ef16f59ea55f:831-ef16f59ea55f/tcc_1.cellml,tcc_1,3,0,97,0,0,0,0.0
+PMR:831:ef16f59ea55f:831-ef16f59ea55f/V_clamp_exp/BG_Vclamp.cellml,BG_Vclamp,6,0,139,0,0,0,0.0
+PMR:7a9:97c70a3d4262:7a9-97c70a3d4262/BG_TRPN.cellml,BG_TRPN,4,0,31,0,0,0,0.0
+PMR:7a9:97c70a3d4262:7a9-97c70a3d4262/BG_TRPN_constant_koff.cellml,BG_TRPN_constant_koff,4,0,31,0,0,0,0.0
+PMR:7a9:97c70a3d4262:7a9-97c70a3d4262/BG_TRPN_tension_koff.cellml,BG_TRPN_tension_koff,5,0,59,0,0,0,0.0
+PMR:c99:36c5b4b1c6eb:c99-36c5b4b1c6eb/BloodVolumeControl.cellml,BloodVolumeControl,1,0,85,0,0,0,0.0
+PMR:c99:36c5b4b1c6eb:c99-36c5b4b1c6eb/blood_volume_control.cellml,blood_volume_control,1,0,73,0,0,0,0.0
+PMR:c99:95833578539a:c99-95833578539a/BloodVolumeControl.cellml,BloodVolumeControl,1,0,85,0,0,0,0.0
+PMR:c99:95833578539a:c99-95833578539a/blood_volume_control.cellml,blood_volume_control,1,0,73,0,0,0,0.0
+PMR:c99:cd25c60f24b2:c99-cd25c60f24b2/BloodVolumeControl.cellml,BloodVolumeControl,1,0,85,0,0,0,0.0
+PMR:c99:cd25c60f24b2:c99-cd25c60f24b2/blood_volume_control.cellml,blood_volume_control,1,0,73,0,0,0,0.0
+PMR:bondarenko_szigeti_bett_kim_rasmusson_2004:5019e4a76196:bondarenko_szigeti_bett_kim_rasmusson_2004-5019e4a76196//bondarenko_szigeti_bett_kim_rasmusson_2004_apical.cellml,bondarenko_szigeti_bett_kim_rasmusson_2004_apical,23,0,337,0,0,0,0.0
+PMR:bondarenko_szigeti_bett_kim_rasmusson_2004:5019e4a76196:bondarenko_szigeti_bett_kim_rasmusson_2004-5019e4a76196//bondarenko_szigeti_bett_kim_rasmusson_2004_septal.cellml,bondarenko_szigeti_bett_kim_rasmusson_2004_septal,23,0,337,0,0,0,0.0
+PMR:d28:ee7c1be211c0:d28-ee7c1be211c0/Higgins_SERCA_to_PMCA_wVm_v1.cellml,Higgins_SERCA_to_PMCA_wVm_v1,4,0,92,0,0,0,0.0
+PMR:d39:88a66c92c029:d39-88a66c92c029/BG_cvs_MVP_model.cellml,BG_cvs_MVP_model,1,0,348,0,0,0,0.0
+PMR:c99:720b44d7e9b8:c99-720b44d7e9b8/BloodVolumeControl.cellml,BloodVolumeControl,1,0,73,0,0,0,0.0
+PMR:bornheimer_maurya_farquhar_subramaniam_2004:0958dc339ee1:bornheimer_maurya_farquhar_subramaniam_2004-0958dc339ee1/bornheimer_2004.cellml,bornheimer_2004,27,0,198,0,0,0,0.0
+PMR:711:9f92367b829f:711-9f92367b829f/BPS2020.cellml,BPS2020,25,0,706,0,0,0,0.0
+PMR:butera_rinzel_smith_II_1999:04cd7956502c:butera_rinzel_smith_II_1999-04cd7956502c/butera_single_cell_1999.cellml,butera_single_cell_1999,15,0,93,0,0,0,0.0
+PMR:butera_rinzel_smith_II_1999:04cd7956502c:butera_rinzel_smith_II_1999-04cd7956502c/butera_ten_cell_1999.cellml,butera_ten_cell_1999,12,0,132,0,0,0,0.0
+PMR:2e8:d4ce067eab26:2e8-d4ce067eab26/butera_rinzel_smith_1999.cellml,butera_rinzel_smith_1999,12,0,70,0,0,0,0.0
+PMR:2e8:d4ce067eab26:2e8-d4ce067eab26/butera_rinzel_smith_1999_model2.cellml,butera_rinzel_smith_1999_model2,13,0,76,0,0,0,0.0
+PMR:bdd:5f1a52295a7c:bdd-5f1a52295a7c/BG_CaB.cellml,BG_CaB,3,0,36,0,0,0,0.0
+PMR:bdd:5f1a52295a7c:bdd-5f1a52295a7c/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bdd:5f1a52295a7c:bdd-5f1a52295a7c/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bdd:5f1a52295a7c:bdd-5f1a52295a7c/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:bd9:ac1f2ced3906:bd9-ac1f2ced3906/BG_CaL.cellml,BG_CaL,4,0,279,0,0,0,0.0
+PMR:bd9:ac1f2ced3906:bd9-ac1f2ced3906/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bd9:ac1f2ced3906:bd9-ac1f2ced3906/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bd9:ac1f2ced3906:bd9-ac1f2ced3906/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/Gee_whiz.cellml,Gee_whiz,23,0,32,0,0,0,0.0
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/Gee_whiz_Exported.cellml,Gee_whiz_Exported,34,0,442,0,0,0,0.0
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/cardiovascular.cellml,cardiovascular,2,0,75,0,0,0,0.0
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/closed_loop_Gee_Model.cellml,closed_loop_Gee_Model,13,0,28,0,0,0,0.0
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/neural_control.cellml,neural_control,10,0,141,0,0,0,0.0
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/tentusscher_noble_noble_panfilov_2004_m.cellml,tentusscher_noble_noble_panfilov_2004_m,29,0,268,0,0,0,0.0
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/units.cellml,units,0,0,0,0,0,0,
+PMR:b6e:f340c950c7a9:b6e-f340c950c7a9/models/CellMLV2/Gee_whiz_flat.cellml,Gee_whiz_flat,34,0,442,0,0,0,0.0
+PMR:19e:46f7f036ed8c:19e-46f7f036ed8c/Carro_Rodriguez_Laguna_Pueyo_2011_ENDO.cellml,Carro_Rodriguez_Laguna_Pueyo_2011_ENDO,25,0,427,0,0,0,0.0
+PMR:19e:46f7f036ed8c:19e-46f7f036ed8c/Carro_Rodriguez_Laguna_Pueyo_2011_EPI.cellml,Carro_Rodriguez_Laguna_Pueyo_2011_EPI,25,0,426,0,0,0,0.0
+PMR:66b:6ae1765d034d:66b-6ae1765d034d/Carro_Rodriguez_Laguna_Pueyo_2011_ENDO.cellml,Carro_Rodriguez_Laguna_Pueyo_2011_ENDO,25,0,427,0,0,0,0.0
+PMR:66b:6ae1765d034d:66b-6ae1765d034d/Carro_Rodriguez_Laguna_Pueyo_2011_EPI.cellml,Carro_Rodriguez_Laguna_Pueyo_2011_EPI,25,0,426,0,0,0,0.0
+PMR:bdb:d1ad902d5303:bdb-d1ad902d5303/BG_CaT.cellml,BG_CaT,3,0,91,0,0,0,0.0
+PMR:bdb:d1ad902d5303:bdb-d1ad902d5303/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bdb:d1ad902d5303:bdb-d1ad902d5303/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bdb:d1ad902d5303:bdb-d1ad902d5303/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:b6e:4007df654672:b6e-4007df654672/models/Gee_whiz.cellml,Gee_whiz,23,0,32,0,0,0,0.0
+PMR:b6e:4007df654672:b6e-4007df654672/models/Gee_whiz_Exported.cellml,Gee_whiz_Exported,33,0,377,0,0,0,0.0
+PMR:b6e:4007df654672:b6e-4007df654672/models/cardiovascular.cellml,cardiovascular,2,0,75,0,0,0,0.0
+PMR:b6e:4007df654672:b6e-4007df654672/models/closed_loop_Gee_Model.cellml,closed_loop_Gee_Model,13,0,28,0,0,0,0.0
+PMR:b6e:4007df654672:b6e-4007df654672/models/neural_control.cellml,neural_control,10,0,141,0,0,0,0.0
+PMR:b6e:4007df654672:b6e-4007df654672/models/tentusscher_noble_noble_panfilov_2004_m.cellml,tentusscher_noble_noble_panfilov_2004_m,29,0,268,0,0,0,0.0
+PMR:b6e:4007df654672:b6e-4007df654672/models/units.cellml,units,0,0,0,0,0,0,
+PMR:b6e:4007df654672:b6e-4007df654672/models/CellMLV2/Gee_whiz_flat.cellml,Gee_whiz_flat,34,0,442,0,0,0,0.0
+PMR:c3d:020a6cd32177:c3d-020a6cd32177/models/cvs-model.cellml,cvs-model,1,0,266,0,0,0,0.0
+PMR:1b5:710c4c823969:1b5-710c4c823969/arrhenius-cell-death.cellml,arrhenius-cell-death,1,0,7,0,0,0,0.0
+PMR:1b5:710c4c823969:1b5-710c4c823969/jung-10-lesion.cellml,jung-10-lesion,1,0,16,0,0,0,0.0
+PMR:1b5:710c4c823969:1b5-710c4c823969/moussa.cellml,moussa,1,0,13,0,0,0,0.0
+PMR:1b5:710c4c823969:1b5-710c4c823969/oneill_cell_death_fast.cellml,oneill_cell_death_fast,1,0,9,0,0,0,0.0
+PMR:1b5:6f2177716c3c:1b5-6f2177716c3c/arrhenius-cell-death.cellml,arrhenius-cell-death,1,0,7,0,0,0,0.0
+PMR:1b5:6f2177716c3c:1b5-6f2177716c3c/jung-10-lesion.cellml,jung-10-lesion,1,0,16,0,0,0,0.0
+PMR:1b5:6f2177716c3c:1b5-6f2177716c3c/moussa.cellml,moussa,1,0,13,0,0,0,0.0
+PMR:1b5:6f2177716c3c:1b5-6f2177716c3c/oneill_cell_death_fast.cellml,oneill_cell_death_fast,1,0,9,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1.cellml,Weinstein_2000_AE1,1,0,32,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig2A.cellml,Weinstein_2000_AE1_Fig2A,4,0,10,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig2B.cellml,Weinstein_2000_AE1_Fig2B,4,0,10,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig2C.cellml,Weinstein_2000_AE1_Fig2C,4,0,10,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig2D.cellml,Weinstein_2000_AE1_Fig2D,4,0,10,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig2E.cellml,Weinstein_2000_AE1_Fig2E,4,0,10,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig2F.cellml,Weinstein_2000_AE1_Fig2F,4,0,10,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig3A.cellml,Weinstein_2000_AE1_Fig3A,4,0,8,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig3B.cellml,Weinstein_2000_AE1_Fig3B,4,0,8,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig3C.cellml,Weinstein_2000_AE1_Fig3C,4,0,8,0,0,0,0.0
+PMR:290:6589db271cd1:290-6589db271cd1/Weinstein_2000_AE1_Fig3D.cellml,Weinstein_2000_AE1_Fig3D,4,0,8,0,0,0,0.0
+PMR:chang_fujita_1999:259ed11e8eb1:chang_fujita_1999-259ed11e8eb1/chang_fujita_1999.cellml,chang_fujita_1999,14,0,187,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001.cellml,clancy_rudy_2001,32,0,391,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_IKrN629D_Epi_seconds_flooristim.cellml,clancy_rudy_2001_IKrN629D_Epi_seconds_flooristim,32,0,393,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_IKrN629D_Mcell_seconds_flooristim.cellml,clancy_rudy_2001_IKrN629D_Mcell_seconds_flooristim,32,0,393,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_IKrR56Q_Epi_seconds_flooristim.cellml,clancy_rudy_2001_IKrR56Q_Epi_seconds_flooristim,32,0,391,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_IKrR56Q_Mcell_seconds_flooristim.cellml,clancy_rudy_2001_IKrR56Q_Mcell_seconds_flooristim,32,0,391,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_IKrT474I_Epi_seconds_flooristim.cellml,clancy_rudy_2001_IKrT474I_Epi_seconds_flooristim,32,0,391,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_IKrT474I_Mcell_seconds_flooristim.cellml,clancy_rudy_2001_IKrT474I_Mcell_seconds_flooristim,32,0,391,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_INaKPQ_Epi_seconds_flooristim.cellml,clancy_rudy_2001_INaKPQ_Epi_seconds_flooristim,32,0,398,0,0,0,0.0
+PMR:clancy_rudy_2001:6b827a4ab6b6:clancy_rudy_2001-6b827a4ab6b6/clancy_rudy_2001_WT_Mcell_seconds_flooristim.cellml,clancy_rudy_2001_WT_Mcell_seconds_flooristim,32,0,392,0,0,0,0.0
+PMR:369:433bd6bdd21f:369-433bd6bdd21f/chen_calzone_csikasznagy_cross_novak_tyson_2004.cellml,chen_calzone_csikasznagy_cross_novak_tyson_2004,64,0,644,0,0,0,0.0
+PMR:clancy_rudy_2002:2bd2a331ca0c:clancy_rudy_2002-2bd2a331ca0c/clancy_rudy_2002.cellml,clancy_rudy_2002,32,0,396,0,0,0,0.0
+PMR:clancy_rudy_2002:2bd2a331ca0c:clancy_rudy_2002-2bd2a331ca0c/clancy_rudy_2002_INa1795insD_Endo_seconds_flooristim.cellml,clancy_rudy_2002_INa1795insD_Endo_seconds_flooristim,32,0,401,0,0,0,0.0
+PMR:clancy_rudy_2002:2bd2a331ca0c:clancy_rudy_2002-2bd2a331ca0c/clancy_rudy_2002_INa1795insD_Epi_seconds_flooristim.cellml,clancy_rudy_2002_INa1795insD_Epi_seconds_flooristim,32,0,401,0,0,0,0.0
+PMR:clancy_rudy_2002:2bd2a331ca0c:clancy_rudy_2002-2bd2a331ca0c/clancy_rudy_2002_INa1795insD_Mcell_seconds_flooristim.cellml,clancy_rudy_2002_INa1795insD_Mcell_seconds_flooristim,32,0,401,0,0,0,0.0
+PMR:clancy_rudy_2002:2bd2a331ca0c:clancy_rudy_2002-2bd2a331ca0c/clancy_rudy_2002_WT_Endo_seconds_flooristim.cellml,clancy_rudy_2002_WT_Endo_seconds_flooristim,32,0,396,0,0,0,0.0
+PMR:clancy_rudy_2002:2bd2a331ca0c:clancy_rudy_2002-2bd2a331ca0c/clancy_rudy_2002_WT_Mcell_seconds_flooristim.cellml,clancy_rudy_2002_WT_Mcell_seconds_flooristim,32,0,396,0,0,0,0.0
+PMR:486:2875b84175a1:486-2875b84175a1/HumanSAN_Fabbri_Fantini_Wilders_Severi_2017.cellml,HumanSAN_Fabbri_Fantini_Wilders_Severi_2017,38,0,434,0,0,0,0.0
+PMR:486:74dd66754e25:486-74dd66754e25/HumanSAN_Fabbri_Fantini_Wilders_Severi_2017.cellml,HumanSAN_Fabbri_Fantini_Wilders_Severi_2017,38,0,434,0,0,0,0.0
+PMR:486:5038f17afed0:486-5038f17afed0/HumanSAN_Fabbri_Fantini_Wilders_Severi_2017.cellml,HumanSAN_Fabbri_Fantini_Wilders_Severi_2017,38,0,434,0,0,0,0.0
+PMR:486:55879cbc485e:486-55879cbc485e/HumanSAN_Fabbri_Fantini_Wilders_Severi_2017.cellml,HumanSAN_Fabbri_Fantini_Wilders_Severi_2017,38,0,434,0,0,0,0.0
+PMR:486:d66fd8ec23f5:486-d66fd8ec23f5/HumanSAN_Fabbri_Fantini_Wilders_Severi_2017.cellml,HumanSAN_Fabbri_Fantini_Wilders_Severi_2017,38,0,434,0,0,0,0.0
+PMR:conradie_bruggeman_ciliberto_csikasz-nagy_novak_westerhoff_snoep_2010:46c317f0a362:conradie_bruggeman_ciliberto_csikasz-nagy_novak_westerhoff_snoep_2010-46c317f0a362//conradie_2010.cellml,conradie_2010,7,0,181,0,0,0,0.0
+PMR:354:1dc4fc4918de:354-1dc4fc4918de/cui_kaandorp_2006.cellml,cui_kaandorp_2006,8,0,53,0,0,0,0.0
+PMR:devries_sherman_2000:9d382c8d1945:devries_sherman_2000-9d382c8d1945/devries_sherman_2000.cellml,devries_sherman_2000,9,0,52,0,0,0,0.0
+PMR:decker_2009:7370c8ffa3fb:decker_2009-7370c8ffa3fb/decker_2009.cellml,decker_2009,43,0,465,30,0,30,6.451612903225806
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/C0_S2.cellml,C0_S2,2,0,16,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/CN_S2.cellml,CN_S2,2,0,17,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/C_S3.cellml,C_S3,2,0,21,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/MWC_10.cellml,MWC_10,11,0,54,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/MWC_18.cellml,MWC_18,19,0,85,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/O0_S2.cellml,O0_S2,2,0,17,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/ON_S2.cellml,ON_S2,2,0,17,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/O_S3.cellml,O_S3,2,0,21,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/Para.cellml,Para,1,0,15,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Experiments/MWC_10_test.cellml,MWC_10_test,7,0,39,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Experiments/MWC_18_test.cellml,MWC_18_test,7,0,53,0,0,0,0.0
+PMR:8af:0ce9b52f6ee1:8af-0ce9b52f6ee1/Components/buildsrc/Equations.cellml,Equations,1,0,0,0,0,0,
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/C0_S2.cellml,C0_S2,2,0,16,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/CN_S2.cellml,CN_S2,2,0,17,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/C_S3.cellml,C_S3,2,0,21,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/MWC_10.cellml,MWC_10,11,0,54,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/MWC_18.cellml,MWC_18,19,0,85,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/O0_S2.cellml,O0_S2,2,0,17,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/ON_S2.cellml,ON_S2,2,0,17,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/O_S3.cellml,O_S3,2,0,21,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/Para.cellml,Para,1,0,15,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Experiments/MWC_10_test.cellml,MWC_10_test,7,0,39,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Experiments/MWC_18_test.cellml,MWC_18_test,7,0,53,0,0,0,0.0
+PMR:8af:1b1a07491a4d:8af-1b1a07491a4d/Components/buildsrc/Equations.cellml,Equations,1,0,0,0,0,0,
+PMR:c85:387de517615b:c85-387de517615b/BG_EAAT2.cellml,BG_EAAT2,2,0,111,0,0,0,0.0
+PMR:c85:387de517615b:c85-387de517615b/BG_EAAT2_Exportedflat.cellml,BG_EAAT2_Exportedflat,2,0,167,0,0,0,0.0
+PMR:c85:387de517615b:c85-387de517615b/params_BG.cellml,params_BG,1,0,56,0,0,0,0.0
+PMR:elowitz_leibler_2000:cb2913da4514:elowitz_leibler_2000-cb2913da4514/elowitz_leibler_2000.cellml,elowitz_leibler_2000,8,0,56,0,0,0,0.0
+PMR:eskandari_wright_loo_2005:5d9d9d818d66:eskandari_wright_loo_2005-5d9d9d818d66/Eskandari_et_al_2005.cellml,Eskandari_et_al_2005,8,0,200,0,0,0,0.0
+PMR:eskandari_wright_loo_2005:ca05388fbd9f:eskandari_wright_loo_2005-ca05388fbd9f/Eskandari_et_al_2005.cellml,Eskandari_et_al_2005,8,0,200,0,0,0,0.0
+PMR:25e:976a11364041:25e-976a11364041/faber_rudy_2000.cellml,faber_rudy_2000,38,0,374,0,0,0,0.0
+PMR:25e:976a11364041:25e-976a11364041/faber_rudy_2000_with_corrected_ICaT.cellml,faber_rudy_2000_with_corrected_ICaT,38,0,374,0,0,0,0.0
+PMR:25e:976a11364041:25e-976a11364041/faber_rudy_modified_version_2000.cellml,faber_rudy_modified_version_2000,39,0,372,0,0,0,0.0
+PMR:25e:976a11364041:25e-976a11364041/faber_rudy_modified_version_2000_with_corrected_ICaT.cellml,faber_rudy_modified_version_2000_with_corrected_ICaT,39,0,372,0,0,0,0.0
+PMR:farhy_bowers_veldhuis_2007:1aa30279b2f9:farhy_bowers_veldhuis_2007-1aa30279b2f9/farhy_bowers_veldhuis_2007_a.cellml,farhy_bowers_veldhuis_2007_a,7,0,60,0,0,0,0.0
+PMR:farhy_bowers_veldhuis_2007:1aa30279b2f9:farhy_bowers_veldhuis_2007-1aa30279b2f9/farhy_bowers_veldhuis_2007_b.cellml,farhy_bowers_veldhuis_2007_b,7,0,60,0,0,0,0.0
+PMR:b58:2b37128464bd:b58-2b37128464bd/FAIRDO BG example 4.2.cellml,FAIRDO BG example 4.2,1,0,36,0,0,0,0.0
+PMR:b5b:4136b72c64cf:b5b-4136b72c64cf/FAIRDO BG example 3.7.cellml,FAIRDO BG example 3.7,1,0,34,0,0,0,0.0
+PMR:705:a3428d102cec:705-a3428d102cec/FCU_adenylylCyclase.cellml,FCU_adenylylCyclase,6,0,259,0,0,0,0.0
+PMR:705:a3428d102cec:705-a3428d102cec/FCU_adenylylCyclase_new.cellml,FCU_adenylylCyclase_new,6,0,274,0,0,0,0.0
+PMR:839:d4e4fe4b1b15:839-d4e4fe4b1b15/main.cellml,main,24,0,459,0,0,0,0.0
+PMR:860:942577618540:860-942577618540/FCU_guanylylCyclase.cellml,FCU_guanylylCyclase,5,0,43,0,0,0,0.0
+PMR:860:942577618540:860-942577618540/FCU_guanylylCyclase_withSM.cellml,FCU_guanylylCyclase_withSM,6,0,67,0,0,0,0.0
+PMR:5bb:129998a1e151:5bb-129998a1e151/fenton_karma_1998_BR.cellml,fenton_karma_1998_BR,10,0,65,0,0,0,0.0
+PMR:5bb:129998a1e151:5bb-129998a1e151/fenton_karma_1998_GP.cellml,fenton_karma_1998_GP,10,0,65,0,0,0,0.0
+PMR:5bb:129998a1e151:5bb-129998a1e151/fenton_karma_1998_MBR.cellml,fenton_karma_1998_MBR,10,0,65,0,0,0,0.0
+PMR:5bb:129998a1e151:5bb-129998a1e151/fenton_karma_1998_MLR1.cellml,fenton_karma_1998_MLR1,10,0,65,0,0,0,0.0
+PMR:7a8:2c144e5abe1a:7a8-2c144e5abe1a/FCU_EC_coupling.cellml,FCU_EC_coupling,13,0,248,0,0,0,0.0
+PMR:fujita_toyoshima_uda_ozaki_kubota_kuroda_2010:e404cee704e9:fujita_toyoshima_uda_ozaki_kubota_kuroda_2010-e404cee704e9/fujita_2010_EGFR_inhibited_Akt.cellml,fujita_2010_EGFR_inhibited_Akt,19,0,129,0,0,0,0.0
+PMR:fujita_toyoshima_uda_ozaki_kubota_kuroda_2010:e404cee704e9:fujita_toyoshima_uda_ozaki_kubota_kuroda_2010-e404cee704e9/fujita_2010_EGF_dependent_Akt.cellml,fujita_2010_EGF_dependent_Akt,16,0,97,0,0,0,0.0
+PMR:fujita_toyoshima_uda_ozaki_kubota_kuroda_2010:e404cee704e9:fujita_toyoshima_uda_ozaki_kubota_kuroda_2010-e404cee704e9/fujita_2010_NGF_dependent_Akt.cellml,fujita_2010_NGF_dependent_Akt,16,0,97,0,0,0,0.0
+PMR:b8b:683a1fad69ad:b8b-683a1fad69ad/BG_funny.cellml,BG_funny,3,0,72,0,0,0,0.0
+PMR:b8b:683a1fad69ad:b8b-683a1fad69ad/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:b8b:683a1fad69ad:b8b-683a1fad69ad/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:b8b:683a1fad69ad:b8b-683a1fad69ad/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:285:2a10a6a1fb00:285-2a10a6a1fb00/NormalModel/GattoniCAMK_6Hz.cellml,GattoniCAMK_6Hz,36,0,377,0,0,0,0.0
+PMR:285:2a10a6a1fb00:285-2a10a6a1fb00/NormalModel/Gattoni_1Hz.cellml,Gattoni_1Hz,36,0,371,0,0,0,0.0
+PMR:285:2a10a6a1fb00:285-2a10a6a1fb00/NormalModel/Gattoni_6Hz.cellml,Gattoni_6Hz,36,0,371,0,0,0,0.0
+PMR:285:2a10a6a1fb00:285-2a10a6a1fb00/Sham_AB_models/Gattoni_AB1Hz.cellml,Gattoni_AB1Hz,36,0,371,0,0,0,0.0
+PMR:285:2a10a6a1fb00:285-2a10a6a1fb00/Sham_AB_models/Gattoni_AB6Hz.cellml,Gattoni_AB6Hz,36,0,371,0,0,0,0.0
+PMR:285:2a10a6a1fb00:285-2a10a6a1fb00/Sham_AB_models/Gattoni_SHAM1Hz.cellml,Gattoni_SHAM1Hz,36,0,371,0,0,0,0.0
+PMR:285:2a10a6a1fb00:285-2a10a6a1fb00/Sham_AB_models/Gattoni_SHAM6Hz.cellml,Gattoni_SHAM6Hz,36,0,371,0,0,0,0.0
+PMR:d5c:8975e3be445e:d5c-8975e3be445e/GLUT_BG.cellml,GLUT_BG,2,0,72,0,0,0,0.0
+PMR:d5c:8975e3be445e:d5c-8975e3be445e/GLUT_ss_io.cellml,GLUT_ss_io,2,0,35,0,0,0,0.0
+PMR:d5c:8975e3be445e:d5c-8975e3be445e/GLUT_ss_oi.cellml,GLUT_ss_oi,2,0,35,0,0,0,0.0
+PMR:d5c:8975e3be445e:d5c-8975e3be445e/GLUT_ss_oi_flat.cellml,GLUT_ss_oi_flat,2,0,57,0,0,0,0.0
+PMR:d5c:8975e3be445e:d5c-8975e3be445e/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:d5c:8975e3be445e:d5c-8975e3be445e/units.cellml,units,0,0,0,0,0,0,
+PMR:goldbeter_2006:e51f2a391286:goldbeter_2006-e51f2a391286/goldbeter_2006.cellml,goldbeter_2006,6,0,31,0,0,0,0.0
+PMR:goldbeter_2006:e51f2a391286:goldbeter_2006-e51f2a391286/goldbeter_2006_1.1.cellml,goldbeter_2006_1.1,8,0,31,0,0,0,0.0
+PMR:goldbeter_2006:e51f2a391286:goldbeter_2006-e51f2a391286/goldbeter_2006_law1.cellml,goldbeter_2006_law1,1,0,5,0,0,0,0.0
+PMR:goldbeter_2006:e51f2a391286:goldbeter_2006-e51f2a391286/goldbeter_2006_units.cellml,goldbeter_2006_units,0,0,0,0,0,0,
+PMR:c6b:6f9255662875:c6b-6f9255662875/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:c6b:6f9255662875:c6b-6f9255662875/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:goldbeter_1991:930898d5d5f4:goldbeter_1991-930898d5d5f4/goldbeter_1991.cellml,goldbeter_1991,7,0,39,0,0,0,0.0
+PMR:goldbeter_1991:930898d5d5f4:goldbeter_1991-930898d5d5f4/goldbeter_1991_1.1.cellml,goldbeter_1991_1.1,11,0,45,0,0,0,0.0
+PMR:goldbeter_1991:930898d5d5f4:goldbeter_1991-930898d5d5f4/goldbeter_1991_constitutive_law1.cellml,goldbeter_1991_constitutive_law1,1,0,8,0,0,0,0.0
+PMR:goldbeter_1991:930898d5d5f4:goldbeter_1991-930898d5d5f4/goldbeter_1991_constitutive_law2.cellml,goldbeter_1991_constitutive_law2,1,0,2,0,0,0,0.0
+PMR:goldbeter_1991:930898d5d5f4:goldbeter_1991-930898d5d5f4/goldbeter_1991_units.cellml,goldbeter_1991_units,0,0,0,0,0,0,
+PMR:goldbeter_1991:930898d5d5f4:goldbeter_1991-930898d5d5f4/goldbeter_annotated_1991.cellml,goldbeter_annotated_1991,7,0,39,19,0,19,48.717948717948715
+PMR:goldbeter_1995:81161a603756:goldbeter_1995-81161a603756/goldbeter_1995.cellml,goldbeter_1995,8,0,62,0,0,0,0.0
+PMR:goldbeter_1995:81161a603756:goldbeter_1995-81161a603756/goldbeter_1995_1.1.cellml,goldbeter_1995_1.1,8,0,62,0,0,0,0.0
+PMR:goldbeter_1995:81161a603756:goldbeter_1995-81161a603756/goldbeter_1995_units.cellml,goldbeter_1995_units,0,0,0,0,0,0,
+PMR:35a:8b52d8562bf3:35a-8b52d8562bf3/goldbeter_1990_1.1.cellml,goldbeter_1990_1.1,6,0,36,0,0,0,0.0
+PMR:35a:8b52d8562bf3:35a-8b52d8562bf3/goldbeter_1990_units.cellml,goldbeter_1990_units,0,0,0,0,0,0,
+PMR:35a:8b52d8562bf3:35a-8b52d8562bf3/goldbeter_dupont_berridge_1990.cellml,goldbeter_dupont_berridge_1990,6,0,35,0,0,0,0.0
+PMR:goldbeter_dupont_berridge_1990:e803177d4571:goldbeter_dupont_berridge_1990-e803177d4571/goldbeter_1990_1.1.cellml,goldbeter_1990_1.1,6,0,36,0,0,0,0.0
+PMR:goldbeter_dupont_berridge_1990:e803177d4571:goldbeter_dupont_berridge_1990-e803177d4571/goldbeter_1990_units.cellml,goldbeter_1990_units,0,0,0,0,0,0,
+PMR:goldbeter_dupont_berridge_1990:e803177d4571:goldbeter_dupont_berridge_1990-e803177d4571/goldbeter_dupont_berridge_1990.cellml,goldbeter_dupont_berridge_1990,6,0,35,0,0,0,0.0
+PMR:goldbeter_gonze_pourquie_2007:4c91e7341526:goldbeter_gonze_pourquie_2007-4c91e7341526/goldbeter_2007.cellml,goldbeter_2007,11,0,59,0,0,0,0.0
+PMR:goldbeter_gonze_pourquie_2007:4c91e7341526:goldbeter_gonze_pourquie_2007-4c91e7341526/goldbeter_2007_1.1.cellml,goldbeter_2007_1.1,13,0,59,0,0,0,0.0
+PMR:goldbeter_gonze_pourquie_2007:4c91e7341526:goldbeter_gonze_pourquie_2007-4c91e7341526/goldbeter_2007_law1.cellml,goldbeter_2007_law1,1,0,3,0,0,0,0.0
+PMR:goldbeter_gonze_pourquie_2007:4c91e7341526:goldbeter_gonze_pourquie_2007-4c91e7341526/goldbeter_2007_units.cellml,goldbeter_2007_units,0,0,0,0,0,0,
+PMR:595:24b4356a8f71:595-24b4356a8f71/grandi_2011_atrial_with_meta.cellml,grandi_2011_atrial_with_meta,50,0,581,51,0,51,8.777969018932874
+PMR:595:dce05193451a:595-dce05193451a/grandi_2011_atrial_with_meta.cellml,grandi_2011_atrial_with_meta,50,0,581,51,0,51,8.777969018932874
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_envelope.cellml,grandi_2010_envelope,2,0,5,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_iv.cellml,grandi_2010_iv,2,0,5,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_none.cellml,grandi_2010_none,2,0,1,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_pace1.cellml,grandi_2010_pace1,2,0,2,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_pace2.cellml,grandi_2010_pace2,2,0,2,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_pace4.cellml,grandi_2010_pace4,2,0,2,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_pacenew.cellml,grandi_2010_pacenew,2,0,2,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_recovery.cellml,grandi_2010_recovery,2,0,6,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_2010_vclamp.cellml,grandi_2010_vclamp,2,0,7,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_pasqualini_bers_2010.cellml,grandi_pasqualini_bers_2010,25,0,521,0,0,0,0.0
+PMR:grandi_pasqualini_bers_2010:8a2c891da5f2:grandi_pasqualini_bers_2010-8a2c891da5f2/grandi_pasqualini_bers_2010_flat.cellml,grandi_pasqualini_bers_2010_flat,25,0,524,0,0,0,0.0
+PMR:guyton_volume_receptors_2008:5a3365827fa6:guyton_volume_receptors_2008-5a3365827fa6/environment.cellml,environment,1,0,1,0,0,0,0.0
+PMR:guyton_volume_receptors_2008:5a3365827fa6:guyton_volume_receptors_2008-5a3365827fa6/guyton_volume_receptors_2008.cellml,guyton_volume_receptors_2008,8,0,26,0,0,0,0.0
+PMR:guyton_volume_receptors_2008:5a3365827fa6:guyton_volume_receptors_2008-5a3365827fa6/parameters.cellml,parameters,2,0,277,0,0,0,0.0
+PMR:guyton_volume_receptors_2008:5a3365827fa6:guyton_volume_receptors_2008-5a3365827fa6/units.cellml,units,0,0,0,0,0,0,
+PMR:guyton_volume_receptors_2008:5a3365827fa6:guyton_volume_receptors_2008-5a3365827fa6/volume_receptors.cellml,volume_receptors,8,0,23,0,0,0,0.0
+PMR:guyton_volume_receptors_2008:5a3365827fa6:guyton_volume_receptors_2008-5a3365827fa6/volume_receptors_parent.cellml,volume_receptors_parent,5,0,1,0,0,0,0.0
+PMR:293:ebe84cac89ef:293-ebe84cac89ef/HATPase_test.cellml,HATPase_test,4,0,12,0,0,0,0.0
+PMR:293:ebe84cac89ef:293-ebe84cac89ef/Weinstein_2000_HATPase.cellml,Weinstein_2000_HATPase,1,0,12,0,0,0,0.0
+PMR:guccione_mcculloch_waldman_1991:40bdf00de439:guccione_mcculloch_waldman_1991-40bdf00de439/guccione.cellml,guccione,2,0,35,0,0,0,0.0
+PMR:guccione_mcculloch_waldman_1991:40bdf00de439:guccione_mcculloch_waldman_1991-40bdf00de439/guccione_mcculloch_waldman_1991.cellml,guccione_mcculloch_waldman_1991,2,0,109,0,0,0,0.0
+PMR:4cd:2cf04f333fad:4cd-2cf04f333fad/Feto_maternal_Oxygen_transfer.cellml,Feto_maternal_Oxygen_transfer,1,0,159,0,0,0,0.0
+PMR:4e9:0ad8f43a1851:4e9-0ad8f43a1851/sodium_ion_channel.cellml,sodium_ion_channel,4,0,22,0,0,0,0.0
+PMR:c96:2f86140bdd58:c96-2f86140bdd58/BG_HKE.cellml,BG_HKE,2,0,67,0,0,0,0.0
+PMR:c96:2f86140bdd58:c96-2f86140bdd58/params_BG.cellml,params_BG,1,0,37,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/IK-gating-rates.cellml,IK-gating-rates,2,0,6,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/IK.cellml,IK,5,0,9,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/INa-gating-rates.cellml,INa-gating-rates,4,0,12,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/INa.cellml,INa,8,0,11,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/Ileak.cellml,Ileak,1,0,4,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/clamped_current.cellml,clamped_current,4,0,24,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/default-variable-values.cellml,default-variable-values,2,0,11,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/gate_initials.cellml,gate_initials,11,0,5,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/gate_steady.cellml,gate_steady,1,0,3,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/gating-variable.cellml,gating-variable,1,0,5,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/propagated_AP.cellml,propagated_AP,4,0,28,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/stimulated.cellml,stimulated,4,0,25,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/temperature_factor.cellml,temperature_factor,1,0,2,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/components/units.cellml,units,0,0,0,0,0,0,
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/experiments/AP_propagation_experiment.cellml,AP_propagation_experiment,8,0,18,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/experiments/periodic-IStim-protocol.cellml,periodic-IStim-protocol,1,0,5,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/experiments/periodic-stimulus.cellml,periodic-stimulus,10,0,18,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/experiments/time.cellml,time,1,0,1,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/experiments/voltage_clamp_experiment.cellml,voltage_clamp_experiment,9,0,18,0,0,0,0.0
+PMR:64f:9deb37f114ec:64f-9deb37f114ec/experiments/voltage_clamp_protocol.cellml,voltage_clamp_protocol,1,0,5,0,0,0,0.0
+PMR:hunter_smaill_hunter_1995:245c984e7efa:hunter_smaill_hunter_1995-245c984e7efa/hunter_smaill_hunter_1995.cellml,hunter_smaill_hunter_1995,2,0,73,0,0,0,0.0
+PMR:iancu_2007:6b30877afca4:iancu_2007-6b30877afca4/iancu_jones_harvey_2007.cellml,iancu_jones_harvey_2007,21,0,194,0,0,0,0.0
+PMR:adf:6867eca056fe:adf-6867eca056fe/Lindane_rat_Units.cellml,Lindane_rat_Units,0,0,0,0,0,0,
+PMR:adf:6867eca056fe:adf-6867eca056fe/Rat_lindane_Croom_2015.cellml,Rat_lindane_Croom_2015,1,0,50,0,0,0,0.0
+PMR:inada_2009:48ca091bd032:inada_2009-48ca091bd032/inada_AN_2009.cellml,inada_AN_2009,36,0,289,0,0,0,0.0
+PMR:inada_2009:48ca091bd032:inada_2009-48ca091bd032/inada_NH_2009.cellml,inada_NH_2009,36,0,289,0,0,0,0.0
+PMR:inada_2009:48ca091bd032:inada_2009-48ca091bd032/inada_N_2009.cellml,inada_N_2009,36,0,283,0,0,0,0.0
+PMR:be4:0f278fd7ed10:be4-0f278fd7ed10/fig6.cellml,fig6,6,0,17,0,0,0,0.0
+PMR:be4:0f278fd7ed10:be4-0f278fd7ed10/figs-2-5.cellml,figs-2-5,12,0,21,0,0,0,0.0
+PMR:be4:0f278fd7ed10:be4-0f278fd7ed10/model.cellml,model,2,0,49,0,0,0,0.0
+PMR:be4:0f278fd7ed10:be4-0f278fd7ed10/parameters.cellml,parameters,3,0,22,0,0,0,0.0
+PMR:6fb:41581120c717:6fb-41581120c717/iyer_mazhari_winslow_2004.cellml,iyer_mazhari_winslow_2004,20,0,589,0,0,0,0.0
+PMR:64e:23afaedce2b7:64e-23afaedce2b7/jafri_rice_winslow_1998_a.cellml,jafri_rice_winslow_1998_a,22,0,293,0,0,0,0.0
+PMR:64e:23afaedce2b7:64e-23afaedce2b7/jafri_rice_winslow_1998_b.cellml,jafri_rice_winslow_1998_b,23,0,335,0,0,0,0.0
+PMR:bbb:b48754043758:bbb-b48754043758/BG_K_ATP.cellml,BG_K_ATP,3,0,34,0,0,0,0.0
+PMR:bbb:b48754043758:bbb-b48754043758/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bbb:b48754043758:bbb-b48754043758/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bbb:b48754043758:bbb-b48754043758/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:bc6:7641795e1667:bc6-7641795e1667/BG_KACh.cellml,BG_KACh,3,0,41,0,0,0,0.0
+PMR:bc6:7641795e1667:bc6-7641795e1667/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bc6:7641795e1667:bc6-7641795e1667/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bc6:7641795e1667:bc6-7641795e1667/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:6ed:2c123f3eba5b:6ed-2c123f3eba5b/kernik-2019.cellml,kernik-2019,27,0,381,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Channels.cellml,Channels,17,0,213,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Current_Ica.cellml,Current_Ica,4,0,51,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Current_If.cellml,Current_If,4,0,25,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Current_Ik1.cellml,Current_Ik1,4,0,18,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Current_Ikr.cellml,Current_Ikr,4,0,27,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Current_Iks.cellml,Current_Iks,4,0,19,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Current_Ina.cellml,Current_Ina,4,0,32,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/Current_Ito.cellml,Current_Ito,4,0,27,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_Ica.cellml,gating_Ica,1,0,31,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_Icat.cellml,gating_Icat,1,0,5,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_If.cellml,gating_If,1,0,12,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_Ik1.cellml,gating_Ik1,1,0,9,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_Ikr.cellml,gating_Ikr,1,0,23,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_Iks.cellml,gating_Iks,1,0,12,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_Ina.cellml,gating_Ina,1,0,34,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/gating_Ito.cellml,gating_Ito,1,0,23,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter.cellml,parameter,1,0,16,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter_Ica.cellml,parameter_Ica,1,0,11,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter_If.cellml,parameter_If,1,0,6,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter_Ik1.cellml,parameter_Ik1,1,0,9,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter_Ikr.cellml,parameter_Ikr,1,0,11,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter_Iks.cellml,parameter_Iks,1,0,6,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter_Ina.cellml,parameter_Ina,1,0,14,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/parameter_Ito.cellml,parameter_Ito,1,0,11,0,0,0,0.0
+PMR:c17:d44e06713a1d:c17-d44e06713a1d/unit.cellml,unit,0,0,0,0,0,0,
+PMR:394:6029198d56f3:394-6029198d56f3/kholodenko_demin_moehren_hoek_1999.cellml,kholodenko_demin_moehren_hoek_1999,50,0,273,0,0,0,0.0
+PMR:bc8:1db7ff68feb4:bc8-1db7ff68feb4/BG_KACh.cellml,BG_KACh,3,0,41,0,0,0,0.0
+PMR:bc8:1db7ff68feb4:bc8-1db7ff68feb4/BG_K_ATP.cellml,BG_K_ATP,3,0,34,0,0,0,0.0
+PMR:bc8:1db7ff68feb4:bc8-1db7ff68feb4/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bc8:1db7ff68feb4:bc8-1db7ff68feb4/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bc8:1db7ff68feb4:bc8-1db7ff68feb4/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:630:dbf305e925d3:630-dbf305e925d3/koivumaki-2011-pmr.cellml,koivumaki-2011-pmr,25,0,381,4,0,4,1.0498687664041995
+PMR:bcf:95d6e791801e:bcf-95d6e791801e/BG_Kp.cellml,BG_Kp,3,0,55,0,0,0,0.0
+PMR:bcf:95d6e791801e:bcf-95d6e791801e/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bcf:95d6e791801e:bcf-95d6e791801e/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bcf:95d6e791801e:bcf-95d6e791801e/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:bd1:7b6cee28f4cb:bd1-7b6cee28f4cb/BG_Kto.cellml,BG_Kto,3,0,87,0,0,0,0.0
+PMR:bd1:7b6cee28f4cb:bd1-7b6cee28f4cb/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bd1:7b6cee28f4cb:bd1-7b6cee28f4cb/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bd1:7b6cee28f4cb:bd1-7b6cee28f4cb/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:762:222a97905fac:762-222a97905fac/Experiments/Ano1_Lees_2021.cellml,Ano1_Lees_2021,37,0,362,0,0,0,0.0
+PMR:762:222a97905fac:762-222a97905fac/Experiments/ICC_Lees_2021.cellml,ICC_Lees_2021,37,0,359,0,0,0,0.0
+PMR:762:222a97905fac:762-222a97905fac/Simulations/Ano1_Lees_2021.cellml,Ano1_Lees_2021,37,0,362,0,0,0,0.0
+PMR:762:222a97905fac:762-222a97905fac/Simulations/ICC_Lees_2021.cellml,ICC_Lees_2021,37,0,359,0,0,0,0.0
+PMR:leloup_goldbeter_2004:e12c13b3c70b:leloup_goldbeter_2004-e12c13b3c70b/law1.cellml,law1,1,0,15,0,0,0,0.0
+PMR:leloup_goldbeter_2004:e12c13b3c70b:leloup_goldbeter_2004-e12c13b3c70b/law2.cellml,law2,1,0,11,0,0,0,0.0
+PMR:leloup_goldbeter_2004:e12c13b3c70b:leloup_goldbeter_2004-e12c13b3c70b/law3.cellml,law3,1,0,16,0,0,0,0.0
+PMR:leloup_goldbeter_2004:e12c13b3c70b:leloup_goldbeter_2004-e12c13b3c70b/leloup_2004_1.1model.cellml,leloup_2004_1.1model,31,0,242,0,0,0,0.0
+PMR:leloup_goldbeter_2004:e12c13b3c70b:leloup_goldbeter_2004-e12c13b3c70b/leloup_goldbeter_2004.cellml,leloup_goldbeter_2004,18,0,226,0,0,0,0.0
+PMR:leloup_goldbeter_2004:e12c13b3c70b:leloup_goldbeter_2004-e12c13b3c70b/mRNAs.cellml,mRNAs,1,0,10,0,0,0,0.0
+PMR:58f:e9e032fae07b:58f-e9e032fae07b/LoeweLutzFabbriSeveri.cellml,LoeweLutzFabbriSeveri,40,0,419,0,0,0,0.0
+PMR:li_smith_2009:b4c2308e064c:li_smith_2009-b4c2308e064c/C57BL7_WT_model_version1.cellml,C57BL7_WT_model_version1,25,0,353,0,0,0,0.0
+PMR:li_smith_2009:b4c2308e064c:li_smith_2009-b4c2308e064c/Li_Smith_2009_C57BL7_WT.cellml,Li_Smith_2009_C57BL7_WT,25,0,353,0,0,0,0.0
+PMR:luo_rudy_1994:9ada34786558:luo_rudy_1994-9ada34786558/luo_rudy_1994.cellml,luo_rudy_1994,24,0,277,0,0,0,0.0
+PMR:mackenzie_loo_panayotova-heiermann_wright_1996:b0a32e5099ae:mackenzie_loo_panayotova-heiermann_wright_1996-b0a32e5099ae/mackenzie_1996.cellml,mackenzie_1996,8,0,193,0,0,0,0.0
+PMR:5fc:2196aa0bba83:5fc-2196aa0bba83/maleckar_greenstein_trayanova_giles_2009.cellml,maleckar_greenstein_trayanova_giles_2009,30,0,293,0,0,0,0.0
+PMR:mackenzie_loo_panayotova-heiermann_wright_1996:9e1413fd9151:mackenzie_loo_panayotova-heiermann_wright_1996-9e1413fd9151/mackenzie_1996.cellml,mackenzie_1996,8,0,193,0,0,0,0.0
+PMR:maurya_bornheimer_venkatasubramanian_subramaniam_2005:ef66087f6377:maurya_bornheimer_venkatasubramanian_subramaniam_2005-ef66087f6377/maurya_2005.cellml,maurya_2005,20,0,105,0,0,0,0.0
+PMR:b3b:0daa8342d786:b3b-0daa8342d786/Calvo_Gallego_et_al_2022_hip.cellml,Calvo_Gallego_et_al_2022_hip,16,0,299,0,0,0,0.0
+PMR:b3b:0daa8342d786:b3b-0daa8342d786/Calvo_Gallego_et_al_2022_lumbar_spine.cellml,Calvo_Gallego_et_al_2022_lumbar_spine,16,0,299,0,0,0,0.0
+PMR:5f5:125f548ce204:5f5-125f548ce204/mcintyre_richardson_grill_model_2001.cellml,mcintyre_richardson_grill_model_2001,12,0,69,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/diabetic_calcium.cellml,diabetic_calcium,2,0,4,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_diabetic.cellml,musgrave_2025_diabetic,8,0,87,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_diabetic_RS1.cellml,musgrave_2025_diabetic_RS1,8,0,87,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_diabetic_RS2.cellml,musgrave_2025_diabetic_RS2,8,0,87,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_diabetic_isoton.cellml,musgrave_2025_diabetic_isoton,8,0,89,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_nondiabetic.cellml,musgrave_2025_nondiabetic,8,0,87,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_nondiabetic_RS1.cellml,musgrave_2025_nondiabetic_RS1,8,0,87,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_nondiabetic_RS2.cellml,musgrave_2025_nondiabetic_RS2,8,0,87,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/musgrave_2025_nondiabetic_isoton.cellml,musgrave_2025_nondiabetic_isoton,8,0,89,0,0,0,0.0
+PMR:d52:bda6d1f6a739:d52-bda6d1f6a739/CellML/nondiabetic_calcium.cellml,nondiabetic_calcium,2,0,4,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/diabetic_calcium.cellml,diabetic_calcium,2,0,4,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_diabetic.cellml,musgrave_2025_diabetic,8,0,87,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_diabetic_RS1.cellml,musgrave_2025_diabetic_RS1,8,0,87,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_diabetic_RS2.cellml,musgrave_2025_diabetic_RS2,8,0,87,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_diabetic_isoton.cellml,musgrave_2025_diabetic_isoton,8,0,89,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_nondiabetic.cellml,musgrave_2025_nondiabetic,8,0,87,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_nondiabetic_RS1.cellml,musgrave_2025_nondiabetic_RS1,8,0,87,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_nondiabetic_RS2.cellml,musgrave_2025_nondiabetic_RS2,8,0,87,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/musgrave_2025_nondiabetic_isoton.cellml,musgrave_2025_nondiabetic_isoton,8,0,89,0,0,0,0.0
+PMR:d52:4bac6e1b6e74:d52-4bac6e1b6e74/CellML/nondiabetic_calcium.cellml,nondiabetic_calcium,2,0,4,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Components/EC_uSMC.cellml,EC_uSMC,9,0,41,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Components/J_Ca.cellml,J_Ca,5,0,30,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Components/Unit_uSMC.cellml,Unit_uSMC,9,0,41,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Components/default_values.cellml,default_values,3,0,28,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Experiments/Cai_experiment1.cellml,Cai_experiment1,8,0,14,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Experiments/Cai_experiment2.cellml,Cai_experiment2,8,0,18,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Experiments/Multi_stim_experiment.cellml,Multi_stim_experiment,9,0,17,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Experiments/Nai_experiment.cellml,Nai_experiment,10,0,19,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Experiments/Single_stim_experiment.cellml,Single_stim_experiment,9,0,16,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Experiments/Vm_stim_experiment.cellml,Vm_stim_experiment,8,0,17,0,0,0,0.0
+PMR:6bb:5766fc294ca1:6bb-5766fc294ca1/Experiments/Vramp_experiment.cellml,Vramp_experiment,9,0,15,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Components/EC_uSMC.cellml,EC_uSMC,9,0,39,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Components/J_Ca.cellml,J_Ca,5,0,30,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Components/Unit_uSMC.cellml,Unit_uSMC,9,0,39,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Components/default_values.cellml,default_values,3,0,26,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Experiments/Cai_experiment1.cellml,Cai_experiment1,8,0,14,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Experiments/Cai_experiment2.cellml,Cai_experiment2,8,0,18,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Experiments/Multi_stim_experiment.cellml,Multi_stim_experiment,9,0,17,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Experiments/Nai_experiment.cellml,Nai_experiment,10,0,19,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Experiments/Single_stim_experiment.cellml,Single_stim_experiment,9,0,16,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Experiments/Vm_stim_experiment.cellml,Vm_stim_experiment,8,0,17,0,0,0,0.0
+PMR:6bb:ea9d4586c4e4:6bb-ea9d4586c4e4/Experiments/Vramp_experiment.cellml,Vramp_experiment,9,0,15,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/test.cellml,test,3,0,5,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/testrate.cellml,testrate,3,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/CB4HM_Cai.cellml,CB4HM_Cai,4,0,30,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Cai.cellml,Cai,2,0,15,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Car.cellml,Car,1,0,10,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Cau.cellml,Cau,1,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Cli.cellml,Cli,2,0,9,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICaL.cellml,ICaL,12,0,37,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICaL_gating.cellml,ICaL_gating,4,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICaT.cellml,ICaT,9,0,23,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICaT_0.cellml,ICaT_0,9,0,23,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICaT_gating.cellml,ICaT_gating,4,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICaT_gating_0.cellml,ICaT_gating_0,4,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICapump.cellml,ICapump,2,0,12,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICl.cellml,ICl,11,0,34,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ICl_gating.cellml,ICl_gating,4,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IK1.cellml,IK1,12,0,29,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IK1_gating.cellml,IK1_gating,5,0,10,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IK2.cellml,IK2,12,0,29,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IK2_gating.cellml,IK2_gating,5,0,10,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IKA.cellml,IKA,10,0,26,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IKA_0.cellml,IKA_0,10,0,26,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IKA_gating.cellml,IKA_gating,4,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IKCa.cellml,IKCa,4,0,24,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IKCa_0.cellml,IKCa_0,4,0,24,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IKCa_gating.cellml,IKCa_gating,1,0,3,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IKleak.cellml,IKleak,4,0,16,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSCa.cellml,INSCa,6,0,33,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSCa_0.cellml,INSCa_0,6,0,33,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSK.cellml,INSK,6,0,33,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSK_0.cellml,INSK_0,6,0,33,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSNa.cellml,INSNa,6,0,33,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSNa_0.cellml,INSNa_0,6,0,33,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSleak.cellml,INSleak,5,0,31,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INSleak_0.cellml,INSleak_0,5,0,31,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INa.cellml,INa,10,0,26,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INaCa.cellml,INaCa,2,0,30,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INaCa_0.cellml,INaCa_0,2,0,30,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INaK.cellml,INaK,3,0,18,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INaKCl.cellml,INaKCl,1,0,16,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/INa_gating.cellml,INa_gating,4,0,8,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ISOCCa.cellml,ISOCCa,4,0,14,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/ISOCNa.cellml,ISOCNa,5,0,18,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Ih.cellml,Ih,7,0,28,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Ih_gating.cellml,Ih_gating,2,0,4,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IndividualCurrents.cellml,IndividualCurrents,30,0,218,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IndividualCurrents_0.cellml,IndividualCurrents_0,30,0,218,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/IndividualCurrents_1.cellml,IndividualCurrents_1,30,0,218,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Irel.cellml,Irel,1,0,10,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Itr.cellml,Itr,1,0,7,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Iup.cellml,Iup,2,0,7,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Ki.cellml,Ki,2,0,9,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/Nai.cellml,Nai,2,0,9,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/cppEqs.cellml,cppEqs,20,0,0,0,0,0,
+PMR:701:674128382997:701-674128382997/Components/default_values.cellml,default_values,3,0,166,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/default_values_0.cellml,default_values_0,3,0,166,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/default_values_1.cellml,default_values_1,3,0,166,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/forceProduction.cellml,forceProduction,1,0,29,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/g_Xo.cellml,g_Xo,1,0,3,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/wholeCell.cellml,wholeCell,33,0,270,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/wholeCell_0.cellml,wholeCell_0,33,0,270,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/wholeCell_1.cellml,wholeCell_1,33,0,270,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/wholeCell_2.cellml,wholeCell_2,30,0,267,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Components/wholeCell_3.cellml,wholeCell_3,30,0,267,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Patch_clamp_INa.cellml,Patch_clamp_INa,8,0,11,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Patch_clamp_experiment.cellml,Patch_clamp_experiment,8,0,64,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Patch_clamp_experiment_0.cellml,Patch_clamp_experiment_0,8,0,64,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Patch_clamp_experiment_1.cellml,Patch_clamp_experiment_1,8,0,64,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Patch_clamp_experiment_2.cellml,Patch_clamp_experiment_2,8,0,64,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Patch_clamp_experiment_3.cellml,Patch_clamp_experiment_3,8,0,64,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment.cellml,Single_stim_experiment,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_0.cellml,Single_stim_experiment_0,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_1.cellml,Single_stim_experiment_1,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_2.cellml,Single_stim_experiment_2,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_3.cellml,Single_stim_experiment_3,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_4.cellml,Single_stim_experiment_4,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_5.cellml,Single_stim_experiment_5,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_6.cellml,Single_stim_experiment_6,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Single_stim_experiment_7.cellml,Single_stim_experiment_7,8,0,55,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Voltage_ramp_experiment.cellml,Voltage_ramp_experiment,8,0,86,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Voltage_ramp_experiment_0.cellml,Voltage_ramp_experiment_0,8,0,86,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Voltage_ramp_experiment_1.cellml,Voltage_ramp_experiment_1,8,0,86,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Voltage_ramp_experiment_2.cellml,Voltage_ramp_experiment_2,8,0,86,0,0,0,0.0
+PMR:701:674128382997:701-674128382997/Experiments/Voltage_ramp_experiment_3.cellml,Voltage_ramp_experiment_3,8,0,86,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/Clamped_current.cellml,Clamped_current,13,0,104,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/Clamped_current_Xi.cellml,Clamped_current_Xi,10,0,92,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/E_Nernst.cellml,E_Nernst,9,0,12,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/IBK.cellml,IBK,4,0,23,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/IBK_channel_states.cellml,IBK_channel_states,1,0,56,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/ICaL.cellml,ICaL,4,0,25,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/ICaL_channel_states.cellml,ICaL_channel_states,2,0,58,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/ICaL_channel_states_off.cellml,ICaL_channel_states_off,2,0,58,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/ICaL_off.cellml,ICaL_off,4,0,24,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/ICaT.cellml,ICaT,8,0,15,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/ICaT_gating_inf.cellml,ICaT_gating_inf,2,0,4,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/IKv.cellml,IKv,7,0,16,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/IKv_gating_inf.cellml,IKv_gating_inf,2,0,4,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/INCX.cellml,INCX,1,0,14,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/INS_K.cellml,INS_K,3,0,7,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/INS_Na.cellml,INS_Na,3,0,7,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/INa.cellml,INa,4,0,17,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/INaK.cellml,INaK,1,0,12,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/INa_channel_states.cellml,INa_channel_states,2,0,31,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/Ionic_concentrations.cellml,Ionic_concentrations,3,0,39,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/Ionic_currents.cellml,Ionic_currents,1,0,5,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/Membrane_potential.cellml,Membrane_potential,13,0,109,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/Nernst_potential.cellml,Nernst_potential,1,0,7,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/default_values.cellml,default_values,3,0,86,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/gating_kinetics.cellml,gating_kinetics,2,0,9,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/temperature_factor.cellml,temperature_factor,1,0,4,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/time.cellml,time,1,0,1,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/time_constant_f.cellml,time_constant_f,1,0,2,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Components/units.cellml,units,0,0,0,0,0,0,
+PMR:692:209ecb42181f:692-209ecb42181f/Experiments/Patch_clampXi_experiment.cellml,Patch_clampXi_experiment,7,0,29,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Experiments/Patch_clamp_experiment.cellml,Patch_clamp_experiment,7,0,24,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Experiments/Patch_clamp_protocol.cellml,Patch_clamp_protocol,1,0,5,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Experiments/Periodic_IStim_protocol.cellml,Periodic_IStim_protocol,1,0,13,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Experiments/Periodic_stimulation.cellml,Periodic_stimulation,7,0,38,0,0,0,0.0
+PMR:692:209ecb42181f:692-209ecb42181f/Experiments/Periodic_stimulation_SA.cellml,Periodic_stimulation_SA,8,0,41,0,0,0,0.0
+PMR:7fd:7e0450c5e3cd:7fd-7e0450c5e3cd/sampson-2010.cellml,sampson-2010,25,0,540,4,0,4,0.7407407407407407
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/Clamped_current.cellml,Clamped_current,13,0,104,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/Clamped_current_Xi.cellml,Clamped_current_Xi,10,0,92,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/E_Nernst.cellml,E_Nernst,9,0,12,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/IBK.cellml,IBK,4,0,23,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/IBK_channel_states.cellml,IBK_channel_states,1,0,56,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/ICaL.cellml,ICaL,4,0,25,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/ICaL_channel_states.cellml,ICaL_channel_states,2,0,58,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/ICaL_channel_states_off.cellml,ICaL_channel_states_off,2,0,58,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/ICaL_off.cellml,ICaL_off,4,0,24,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/ICaT.cellml,ICaT,8,0,15,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/ICaT_gating_inf.cellml,ICaT_gating_inf,2,0,4,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/IKv.cellml,IKv,7,0,16,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/IKv_gating_inf.cellml,IKv_gating_inf,2,0,4,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/INCX.cellml,INCX,1,0,14,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/INS_K.cellml,INS_K,3,0,7,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/INS_Na.cellml,INS_Na,3,0,7,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/INa.cellml,INa,4,0,17,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/INaK.cellml,INaK,1,0,12,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/INa_channel_states.cellml,INa_channel_states,2,0,31,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/Ionic_concentrations.cellml,Ionic_concentrations,3,0,39,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/Ionic_currents.cellml,Ionic_currents,1,0,5,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/Membrane_potential.cellml,Membrane_potential,13,0,109,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/Nernst_potential.cellml,Nernst_potential,1,0,7,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/default_values.cellml,default_values,3,0,86,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/gating_kinetics.cellml,gating_kinetics,2,0,9,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/temperature_factor.cellml,temperature_factor,1,0,4,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/time.cellml,time,1,0,1,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/time_constant_f.cellml,time_constant_f,1,0,2,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Components/units.cellml,units,0,0,0,0,0,0,
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Experiments/Patch_clampXi_experiment.cellml,Patch_clampXi_experiment,7,0,29,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Experiments/Patch_clamp_experiment.cellml,Patch_clamp_experiment,7,0,24,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Experiments/Patch_clamp_protocol.cellml,Patch_clamp_protocol,1,0,5,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Experiments/Periodic_IStim_protocol.cellml,Periodic_IStim_protocol,1,0,13,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Experiments/Periodic_stimulation.cellml,Periodic_stimulation,7,0,38,0,0,0,0.0
+PMR:692:b98a10f69ee7:692-b98a10f69ee7/Experiments/Periodic_stimulation_SA.cellml,Periodic_stimulation_SA,8,0,41,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/Cai.cellml,Cai,1,0,10,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/IP3.cellml,IP3,1,0,6,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/JCli.cellml,JCli,2,0,9,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/JIP3i.cellml,JIP3i,1,0,4,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/JKi.cellml,JKi,2,0,19,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/JNKAi.cellml,JNKAi,1,0,2,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/JPLCdeltai.cellml,JPLCdeltai,1,0,4,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/Jdegradi.cellml,Jdegradi,1,0,3,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/Para.cellml,Para,1,0,39,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/SMC.cellml,SMC,17,0,49,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Experiments/SMC_KCl_noise.cellml,SMC_KCl_noise,8,0,19,0,0,0,0.0
+PMR:874:e49ff561204d:874-e49ff561204d/Components/buildsrc/Equations.cellml,Equations,1,0,0,0,0,0,
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/Cai.cellml,Cai,1,0,10,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/IP3.cellml,IP3,1,0,6,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/JCli.cellml,JCli,2,0,9,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/JIP3i.cellml,JIP3i,1,0,4,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/JKi.cellml,JKi,2,0,19,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/JNKAi.cellml,JNKAi,1,0,2,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/JPLCdeltai.cellml,JPLCdeltai,1,0,4,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/Jdegradi.cellml,Jdegradi,1,0,3,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/Para.cellml,Para,1,0,39,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/SMC.cellml,SMC,17,0,49,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Experiments/SMC_KCl_noise.cellml,SMC_KCl_noise,8,0,19,0,0,0,0.0
+PMR:874:eb9b6ae06871:874-eb9b6ae06871/Components/buildsrc/Equations.cellml,Equations,1,0,0,0,0,0,
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/BlueSkyCatastrophy.cellml,BlueSkyCatastrophy,1,0,4,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/Firstorder.cellml,Firstorder,1,0,4,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/HH.cellml,HH,5,0,10,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/Noble62_K_channel.cellml,Noble62_K_channel,2,0,15,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/Noble62_L_channel.cellml,Noble62_L_channel,1,0,4,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/Noble62_Na_channel.cellml,Noble62_Na_channel,3,0,21,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/Noble62_parameters.cellml,Noble62_parameters,1,0,4,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/Noble62_units.cellml,Noble62_units,0,0,0,0,0,0,
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/Noble_1962.cellml,Noble_1962,6,0,17,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/SimpleFirstOrderEqn.cellml,SimpleFirstOrderEqn,1,0,9,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/leakage_ion_channel.cellml,leakage_ion_channel,2,0,6,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/lorenz.cellml,lorenz,1,0,7,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/potassium_ion_channel.cellml,potassium_ion_channel,3,0,17,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/sodium_ion_channel.cellml,sodium_ion_channel,4,0,20,0,0,0,0.0
+PMR:25d:c702d05c6a69:25d-c702d05c6a69/vanderpol.cellml,vanderpol,1,0,4,0,0,0,0.0
+PMR:2d5:adc249fb7f09:2d5-adc249fb7f09/moore_li_2004.cellml,moore_li_2004,5,0,27,0,0,0,0.0
+PMR:2d5:adc249fb7f09:2d5-adc249fb7f09/moore_li_2004b.cellml,moore_li_2004b,5,0,27,0,0,0,0.0
+PMR:2d5:adc249fb7f09:2d5-adc249fb7f09/moore_li_2004c.cellml,moore_li_2004c,5,0,27,0,0,0,0.0
+PMR:morris_lecar_1981:c5624f23dcbe:morris_lecar_1981-c5624f23dcbe/morris_1981.cellml,morris_1981,7,0,40,0,0,0,0.0
+PMR:morris_lecar_1981:c5624f23dcbe:morris_lecar_1981-c5624f23dcbe/morris_1981_reduced.cellml,morris_1981_reduced,6,0,33,0,0,0,0.0
+PMR:b7e:dc2602bed865:b7e-dc2602bed865/BG_Na.cellml,BG_Na,3,0,282,0,0,0,0.0
+PMR:b7e:dc2602bed865:b7e-dc2602bed865/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:b7e:dc2602bed865:b7e-dc2602bed865/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:b7e:dc2602bed865:b7e-dc2602bed865/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:28f:7b31eb3e8a44:28f-7b31eb3e8a44/Weinstein_1995_NHE3.cellml,Weinstein_1995_NHE3,1,0,30,0,0,0,0.0
+PMR:28f:7b31eb3e8a44:28f-7b31eb3e8a44/Weinstein_1995_NHE3_Fig2.cellml,Weinstein_1995_NHE3_Fig2,4,0,15,0,0,0,0.0
+PMR:28f:7b31eb3e8a44:28f-7b31eb3e8a44/Weinstein_1995_NHE3_Fig3A.cellml,Weinstein_1995_NHE3_Fig3A,4,0,14,0,0,0,0.0
+PMR:28f:7b31eb3e8a44:28f-7b31eb3e8a44/Weinstein_1995_NHE3_Fig3B.cellml,Weinstein_1995_NHE3_Fig3B,4,0,14,0,0,0,0.0
+PMR:28f:7b31eb3e8a44:28f-7b31eb3e8a44/Weinstein_1995_NHE3_Fig4A.cellml,Weinstein_1995_NHE3_Fig4A,4,0,13,0,0,0,0.0
+PMR:28f:7b31eb3e8a44:28f-7b31eb3e8a44/Weinstein_1995_NHE3_Fig4B.cellml,Weinstein_1995_NHE3_Fig4B,4,0,13,0,0,0,0.0
+PMR:295:2439e1ebf3c4:295-2439e1ebf3c4/NBC_test.cellml,NBC_test,4,0,9,0,0,0,0.0
+PMR:295:2439e1ebf3c4:295-2439e1ebf3c4/Ostby_2009_NBC.cellml,Ostby_2009_NBC,1,0,13,0,0,0,0.0
+PMR:294:f0ee705bdeff:294-f0ee705bdeff/NaK_test.cellml,NaK_test,4,0,10,0,0,0,0.0
+PMR:294:f0ee705bdeff:294-f0ee705bdeff/Strieter_1992_NaK.cellml,Strieter_1992_NaK,1,0,12,0,0,0,0.0
+PMR:bd4:d51d1321f713:bd4-d51d1321f713/BG_NaB.cellml,BG_NaB,3,0,36,0,0,0,0.0
+PMR:bd4:d51d1321f713:bd4-d51d1321f713/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bd4:d51d1321f713:bd4-d51d1321f713/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bd4:d51d1321f713:bd4-d51d1321f713/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:c91:8d59a1dde0f9:c91-8d59a1dde0f9/BG_NBCe1.cellml,BG_NBCe1,2,0,100,0,0,0,0.0
+PMR:c91:8d59a1dde0f9:c91-8d59a1dde0f9/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:c72:11846e21ed00:c72-11846e21ed00/BG_NCE.cellml,BG_NCE,2,0,99,0,0,0,0.0
+PMR:c72:11846e21ed00:c72-11846e21ed00/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:bd6:536fb3ace66e:bd6-536fb3ace66e/BG_NCE.cellml,BG_NCE,3,0,117,0,0,0,0.0
+PMR:bd6:536fb3ace66e:bd6-536fb3ace66e/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bd6:536fb3ace66e:bd6-536fb3ace66e/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bd6:536fb3ace66e:bd6-536fb3ace66e/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:c93:3b2f83d333ca:c93-3b2f83d333ca/BG_NDCBE.cellml,BG_NDCBE,2,0,105,0,0,0,0.0
+PMR:c93:3b2f83d333ca:c93-3b2f83d333ca/params_BG.cellml,params_BG,1,0,53,0,0,0,0.0
+PMR:nelson_perelson_1995:837457a7e189:nelson_perelson_1995-837457a7e189/nelson_1995a.cellml,nelson_1995a,11,0,84,0,0,0,0.0
+PMR:nelson_perelson_1995:837457a7e189:nelson_perelson_1995-837457a7e189/nelson_1995b.cellml,nelson_1995b,11,0,89,0,0,0,0.0
+PMR:c74:8ec889668489:c74-8ec889668489/BG_NHE1.cellml,BG_NHE1,2,0,77,0,0,0,0.0
+PMR:c74:8ec889668489:c74-8ec889668489/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:5b0:537991ca82f9:5b0-537991ca82f9/ni_2017.cellml,ni_2017,25,0,313,39,0,39,12.460063897763579
+PMR:5b0:28bb4238f19c:5b0-28bb4238f19c/ni_2017.cellml,ni_2017,25,0,313,39,0,39,12.460063897763579
+PMR:b9a:02eef12049ac:b9a-02eef12049ac/BG_NaK.cellml,BG_NaK,3,0,240,0,0,0,0.0
+PMR:b9a:02eef12049ac:b9a-02eef12049ac/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:b9a:02eef12049ac:b9a-02eef12049ac/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:b9a:02eef12049ac:b9a-02eef12049ac/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:5b0:6894509149e3:5b0-6894509149e3/ni_2017.cellml,ni_2017,26,0,333,0,0,0,0.0
+PMR:cd4:a3940e07ccfd:cd4-a3940e07ccfd/NKE_pump_BG_4states.cellml,NKE_pump_BG_4states,1,0,101,0,0,0,0.0
+PMR:cd4:a3940e07ccfd:cd4-a3940e07ccfd/NKE_pump_BG_6states.cellml,NKE_pump_BG_6states,1,0,104,0,0,0,0.0
+PMR:noble_1962:c70f8962407d:noble_1962-c70f8962407d/noble_1962.cellml,noble_1962,8,0,41,0,0,0,0.0
+PMR:noble_2000:e958cd879749:noble_2000-e958cd879749/noble_2000_a.cellml,noble_2000_a,32,0,302,0,0,0,0.0
+PMR:noble_2000:e958cd879749:noble_2000-e958cd879749/noble_2000_b.cellml,noble_2000_b,32,0,305,0,0,0,0.0
+PMR:da0:ed34856fa179:da0-ed34856fa179/noble_difrancesco_denyer_1989.cellml,noble_difrancesco_denyer_1989,24,0,210,0,0,0,0.0
+PMR:da8:bd2816434c6b:da8-bd2816434c6b/noble_denyer_brown_difrancesco_1992.cellml,noble_denyer_brown_difrancesco_1992,24,0,211,0,0,0,0.0
+PMR:314:4c7ab2c8cd93:314-4c7ab2c8cd93/novak_tyson_1993_a.cellml,novak_tyson_1993_a,14,0,130,0,0,0,0.0
+PMR:314:4c7ab2c8cd93:314-4c7ab2c8cd93/novak_tyson_1993_b.cellml,novak_tyson_1993_b,14,0,130,0,0,0,0.0
+PMR:4e4:2c2629a8e2b6:4e4-2c2629a8e2b6/ohara_rudy_cipa_v1_2017.cellml,ohara_rudy_cipa_v1_2017,25,0,626,53,0,53,8.466453674121405
+PMR:oyehaug_ostby_lloyd_ottersen_omholt_einevoll_2009:218a299de13f:oyehaug_ostby_lloyd_ottersen_omholt_einevoll_2009-218a299de13f/oyehaug_2009_version1.cellml,oyehaug_2009_version1,33,0,266,0,0,0,0.0
+PMR:oyehaug_ostby_lloyd_ottersen_omholt_einevoll_2009:218a299de13f:oyehaug_ostby_lloyd_ottersen_omholt_einevoll_2009-218a299de13f/oyehaug_2009_version2.cellml,oyehaug_2009_version2,33,0,266,0,0,0,0.0
+PMR:oyehaug_ostby_lloyd_omholt_einevoll_2011:218a299de13f:oyehaug_ostby_lloyd_omholt_einevoll_2011-218a299de13f/oyehaug_2009_version1.cellml,oyehaug_2009_version1,33,0,266,0,0,0,0.0
+PMR:oyehaug_ostby_lloyd_omholt_einevoll_2011:218a299de13f:oyehaug_ostby_lloyd_omholt_einevoll_2011-218a299de13f/oyehaug_2009_version2.cellml,oyehaug_2009_version2,33,0,266,0,0,0,0.0
+PMR:593:d31c9935f403:593-d31c9935f403/paci_hyttinen_aaltosetala_severi_atrialVersion.cellml,paci_hyttinen_aaltosetala_severi_atrialVersion,31,0,280,0,0,0,0.0
+PMR:593:d31c9935f403:593-d31c9935f403/paci_hyttinen_aaltosetala_severi_ventricularVersion.cellml,paci_hyttinen_aaltosetala_severi_ventricularVersion,33,0,321,0,0,0,0.0
+PMR:pivonka_zimak_smith_gardiner_dunstan_sims_martin_mundy_2008:42ee9fdabb91:pivonka_zimak_smith_gardiner_dunstan_sims_martin_mundy_2008-42ee9fdabb91/pivonka_2008.cellml,pivonka_2008,10,0,87,0,0,0,0.0
+PMR:baf:0a3133b06ec8:baf-0a3133b06ec8/BG_PMCA.cellml,BG_PMCA,3,0,47,0,0,0,0.0
+PMR:baf:0a3133b06ec8:baf-0a3133b06ec8/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:baf:0a3133b06ec8:baf-0a3133b06ec8/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:baf:0a3133b06ec8:baf-0a3133b06ec8/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:b80:ba27086cf91a:b80-ba27086cf91a/BG_Kr.cellml,BG_Kr,3,0,90,0,0,0,0.0
+PMR:b80:ba27086cf91a:b80-ba27086cf91a/BG_Ks.cellml,BG_Ks,3,0,68,0,0,0,0.0
+PMR:b80:ba27086cf91a:b80-ba27086cf91a/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:b80:ba27086cf91a:b80-ba27086cf91a/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:b80:ba27086cf91a:b80-ba27086cf91a/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:ca5:3f7111fec2c0:ca5-3f7111fec2c0/BG_H_pump.cellml,BG_H_pump,2,0,66,0,0,0,0.0
+PMR:ca5:3f7111fec2c0:ca5-3f7111fec2c0/params_BG.cellml,params_BG,1,0,35,0,0,0,0.0
+PMR:beeler_reuter_1977:cb090c96a2ce:beeler_reuter_1977-cb090c96a2ce/beeler_reuter_1977.cellml,beeler_reuter_1977,13,0,70,0,0,0,0.0
+PMR:239:507eb5c74435:239-507eb5c74435/beeler_reuter_1977.cellml,beeler_reuter_1977,13,0,70,0,0,0,0.0
+PMR:rice_winslow_hunter_1999:1403ca54f018:rice_winslow_hunter_1999-1403ca54f018/rice_winslow_hunter_1999_a.cellml,rice_winslow_hunter_1999_a,7,0,46,0,0,0,0.0
+PMR:rice_winslow_hunter_1999:1403ca54f018:rice_winslow_hunter_1999-1403ca54f018/rice_winslow_hunter_1999_b.cellml,rice_winslow_hunter_1999_b,7,0,45,0,0,0,0.0
+PMR:rice_winslow_hunter_1999:1403ca54f018:rice_winslow_hunter_1999-1403ca54f018/rice_winslow_hunter_1999_c.cellml,rice_winslow_hunter_1999_c,9,0,56,0,0,0,0.0
+PMR:rice_winslow_hunter_1999:1403ca54f018:rice_winslow_hunter_1999-1403ca54f018/rice_winslow_hunter_1999_d.cellml,rice_winslow_hunter_1999_d,11,0,88,0,0,0,0.0
+PMR:rice_winslow_hunter_1999:1403ca54f018:rice_winslow_hunter_1999-1403ca54f018/rice_winslow_hunter_1999_e.cellml,rice_winslow_hunter_1999_e,11,0,90,0,0,0,0.0
+PMR:bb8:6fb27d23e26a:bb8-6fb27d23e26a/BG_RyR.cellml,BG_RyR,5,0,58,0,0,0,0.0
+PMR:bb8:6fb27d23e26a:bb8-6fb27d23e26a/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:bb8:6fb27d23e26a:bb8-6fb27d23e26a/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:bb8:6fb27d23e26a:bb8-6fb27d23e26a/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:saucerman_brunton_michailova_mcculloch_2003:31f9a2a8b298:saucerman_brunton_michailova_mcculloch_2003-31f9a2a8b298//saucerman_brunton_michailova_mcculloch_2003.cellml,saucerman_brunton_michailova_mcculloch_2003,29,0,486,0,0,0,0.0
+PMR:schmid_nash_young_hunter_2006:dcf21e2ed6fb:schmid_nash_young_hunter_2006-dcf21e2ed6fb/schmid_nash_young_hunter_2006_a.cellml,schmid_nash_young_hunter_2006_a,2,0,48,0,0,0,0.0
+PMR:schmid_nash_young_hunter_2006:dcf21e2ed6fb:schmid_nash_young_hunter_2006-dcf21e2ed6fb/schmid_nash_young_hunter_2006_b.cellml,schmid_nash_young_hunter_2006_b,2,0,48,0,0,0,0.0
+PMR:schoeberl_eichlerjonsson_gilles_muller_2002:8b48eacb54d2:schoeberl_eichlerjonsson_gilles_muller_2002-8b48eacb54d2//Schoeberl_EichlerJonsson_Gilles_Muller_2002.cellml,Schoeberl_EichlerJonsson_Gilles_Muller_2002,228,0,1327,0,0,0,0.0
+PMR:59a:0c3da9a59fd0:59a-0c3da9a59fd0/model/DiFrancesco_Noble_1985.cellml,DiFrancesco_Noble_1985,26,0,237,0,0,0,0.0
+PMR:4c6:5257320c5ba4:4c6-5257320c5ba4/vanderpol.cellml,vanderpol,1,0,4,0,0,0,0.0
+PMR:c98:3066609b7923:c98-3066609b7923/BG_SERCA.cellml,BG_SERCA,2,0,104,0,0,0,0.0
+PMR:c98:3066609b7923:c98-3066609b7923/params_BG.cellml,params_BG,1,0,53,0,0,0,0.0
+PMR:c6c:b8fa8dba4bb0:c6c-b8fa8dba4bb0/BG_SGLT1.cellml,BG_SGLT1,2,0,99,0,0,0,0.0
+PMR:c6c:b8fa8dba4bb0:c6c-b8fa8dba4bb0/params_BG.cellml,params_BG,1,0,46,0,0,0,0.0
+PMR:b9f:a9728eaa72d3:b9f-a9728eaa72d3/BG_SERCA.cellml,BG_SERCA,4,0,169,0,0,0,0.0
+PMR:b9f:a9728eaa72d3:b9f-a9728eaa72d3/units_and_constants/constants_BG.cellml,constants_BG,1,0,3,0,0,0,0.0
+PMR:b9f:a9728eaa72d3:b9f-a9728eaa72d3/units_and_constants/ion_valency.cellml,ion_valency,1,0,4,0,0,0,0.0
+PMR:b9f:a9728eaa72d3:b9f-a9728eaa72d3/units_and_constants/units_BG.cellml,units_BG,1,0,0,0,0,0,
+PMR:shiferaw_watanabe_garfinkel_weiss_karma_2003:b21a103f3f16:shiferaw_watanabe_garfinkel_weiss_karma_2003-b21a103f3f16//shiferaw_watanabe_garfinkel_weiss_karma_2003.cellml,shiferaw_watanabe_garfinkel_weiss_karma_2003,20,0,156,0,0,0,0.0
+PMR:1ac:dc008a6714dc:1ac-dc008a6714dc/Linear2ndOrderODE.cellml,Linear2ndOrderODE,1,0,6,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/Cai.cellml,Cai,1,0,9,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/Casr.cellml,Casr,1,0,6,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JCICRi.cellml,JCICRi,1,0,6,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JCli.cellml,JCli,1,0,4,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JKi.cellml,JKi,2,0,19,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JNCXi.cellml,JNCXi,1,0,6,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JNKAi.cellml,JNKAi,1,0,4,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JPMCAi.cellml,JPMCAi,1,0,6,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JSERCAi.cellml,JSERCAi,1,0,4,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/JVOCCi.cellml,JVOCCi,1,0,6,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/Jleaki.cellml,Jleaki,1,0,3,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/PASMC.cellml,PASMC,13,0,40,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/Para.cellml,Para,1,0,35,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/Vm.cellml,Vm,1,0,9,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Experiments/PASMC_test.cellml,PASMC_test,6,0,9,0,0,0,0.0
+PMR:83f:309a2cd1708e:83f-309a2cd1708e/Components/buildsrc/Equations.cellml,Equations,1,0,0,0,0,0,
+PMR:83f:225052a89a07:83f-225052a89a07/Components/Cai.cellml,Cai,1,0,9,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/Casr.cellml,Casr,1,0,6,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/Equations.cellml,Equations,1,0,0,0,0,0,
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JCICRi.cellml,JCICRi,1,0,6,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JCli.cellml,JCli,1,0,4,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JKi.cellml,JKi,2,0,19,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JNCXi.cellml,JNCXi,1,0,6,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JNKAi.cellml,JNKAi,1,0,4,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JPMCAi.cellml,JPMCAi,1,0,6,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JSERCAi.cellml,JSERCAi,1,0,4,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/JVOCCi.cellml,JVOCCi,1,0,6,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/Jleaki.cellml,Jleaki,1,0,3,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/PASMC.cellml,PASMC,13,0,40,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/Para.cellml,Para,1,0,35,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Components/Vm.cellml,Vm,1,0,10,0,0,0,0.0
+PMR:83f:225052a89a07:83f-225052a89a07/Experiments/PASMC_test.cellml,PASMC_test,6,0,9,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/SGLT1_BG_FIG10.cellml,SGLT1_BG_FIG10,2,0,98,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/SGLT1_BG_fast.cellml,SGLT1_BG_fast,3,0,100,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/SGLT1_kinetic.cellml,SGLT1_kinetic,2,0,48,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/params_BG.cellml,params_BG,1,0,46,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/params_BG_FIG10.cellml,params_BG_FIG10,1,0,46,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/params_BG_fast.cellml,params_BG_fast,1,0,46,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/params_kinetic.cellml,params_kinetic,1,0,35,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/SGLT1_BG_fast.cellml,SGLT1_BG_fast,2,0,98,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/params_BG_fast.cellml,params_BG_fast,1,0,44,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Electrogenic cotransporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/CellMLV2/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/CellMLV2/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/CellMLV2/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/CellMLV2/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/CellMLV2/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:cc4effc03581:b65-cc4effc03581/Facilitated transporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/SGLT1_BG_fast.cellml,SGLT1_BG_fast,2,0,98,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/params_BG.cellml,params_BG,1,0,46,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/params_BG_fast.cellml,params_BG_fast,1,0,46,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/SGLT1_BG_fast.cellml,SGLT1_BG_fast,2,0,98,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/params_BG_fast.cellml,params_BG_fast,1,0,44,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Electrogenic cotransporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/CellMLV2/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/CellMLV2/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/CellMLV2/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/CellMLV2/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/CellMLV2/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:fc0fce7e35c5:b65-fc0fce7e35c5/Facilitated transporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/SGLT1_BG_fast.cellml,SGLT1_BG_fast,2,0,98,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/params_BG.cellml,params_BG,1,0,46,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/params_BG_fast.cellml,params_BG_fast,1,0,46,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/SGLT1_BG_fast.cellml,SGLT1_BG_fast,2,0,98,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/params_BG_fast.cellml,params_BG_fast,1,0,44,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Electrogenic cotransporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/CellMLV2/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/CellMLV2/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/CellMLV2/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/CellMLV2/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/CellMLV2/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:54428a600e2c:b65-54428a600e2c/Facilitated transporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/SGLT1_BG_FIG10.cellml,SGLT1_BG_FIG10,2,0,98,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/SGLT1_BG_fast.cellml,SGLT1_BG_fast,3,0,100,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/params_BG.cellml,params_BG,1,0,46,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/params_BG_FIG10.cellml,params_BG_FIG10,1,0,46,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/params_BG_fast.cellml,params_BG_fast,1,0,46,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/SGLT1_BG_fast.cellml,SGLT1_BG_fast,2,0,98,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/params_BG_fast.cellml,params_BG_fast,1,0,44,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Electrogenic cotransporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/CellMLV2/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/CellMLV2/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/CellMLV2/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/CellMLV2/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/CellMLV2/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:65898d4880ef:b65-65898d4880ef/Facilitated transporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:smith_abdala_koizumi_rybak_paton_2007:8018c7dc4da8:smith_abdala_koizumi_rybak_paton_2007-8018c7dc4da8/smith_2007_aug_E.cellml,smith_2007_aug_E,18,0,98,0,0,0,0.0
+PMR:smith_abdala_koizumi_rybak_paton_2007:8018c7dc4da8:smith_abdala_koizumi_rybak_paton_2007-8018c7dc4da8/smith_2007_early_I.cellml,smith_2007_early_I,18,0,100,0,0,0,0.0
+PMR:smith_abdala_koizumi_rybak_paton_2007:8018c7dc4da8:smith_abdala_koizumi_rybak_paton_2007-8018c7dc4da8/smith_2007_post_I.cellml,smith_2007_post_I,18,0,98,0,0,0,0.0
+PMR:smith_abdala_koizumi_rybak_paton_2007:8018c7dc4da8:smith_abdala_koizumi_rybak_paton_2007-8018c7dc4da8/smith_2007_pre_I.cellml,smith_2007_pre_I,15,0,81,0,0,0,0.0
+PMR:smith_abdala_koizumi_rybak_paton_2007:8018c7dc4da8:smith_abdala_koizumi_rybak_paton_2007-8018c7dc4da8/smith_2007_synaptic_coupling.cellml,smith_2007_synaptic_coupling,10,0,14,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/SGLT1_BG_FIG10.cellml,SGLT1_BG_FIG10,2,0,98,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/SGLT1_BG_fast.cellml,SGLT1_BG_fast,3,0,100,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/SGLT1_kinetic.cellml,SGLT1_kinetic,2,0,48,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/params_BG.cellml,params_BG,1,0,46,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/params_BG_FIG10.cellml,params_BG_FIG10,1,0,46,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/params_BG_fast.cellml,params_BG_fast,1,0,46,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/params_kinetic.cellml,params_kinetic,1,0,35,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/SGLT1_BG.cellml,SGLT1_BG,2,0,98,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/SGLT1_BG_fast.cellml,SGLT1_BG_fast,2,0,98,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/SGLT1_ss.cellml,SGLT1_ss,2,0,50,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/SGLT1_ss_fast.cellml,SGLT1_ss_fast,2,0,50,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/params_BG.cellml,params_BG,1,0,44,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/params_BG_fast.cellml,params_BG_fast,1,0,44,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/params_ss.cellml,params_ss,1,0,40,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/params_ss_fast.cellml,params_ss_fast,1,0,40,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Electrogenic cotransporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/CellMLV2/GLUT2_BG.cellml,GLUT2_BG,2,0,49,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/CellMLV2/GLUT2_kinetic.cellml,GLUT2_kinetic,1,0,21,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/CellMLV2/GLUT2_ss_io.cellml,GLUT2_ss_io,2,0,35,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/CellMLV2/GLUT2_ss_oi.cellml,GLUT2_ss_oi,2,0,35,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/CellMLV2/params_BG.cellml,params_BG,1,0,22,0,0,0,0.0
+PMR:b65:84dab8cf27ef:b65-84dab8cf27ef/Facilitated transporter/CellMLV2/units.cellml,units,0,0,0,0,0,0,
+PMR:4f0:746a9569a425:4f0-746a9569a425/1998_nash.cellml,1998_nash,2,0,18,0,0,0,0.0
+PMR:7f0:c7c17e0cbab7:7f0-c7c17e0cbab7/stewart_aslanidi_noble_noble_boyett_zhang_2009.cellml,stewart_aslanidi_noble_noble_boyett_zhang_2009,33,0,300,0,0,0,0.0
+PMR:c65:c858eebb4bdb:c65-c858eebb4bdb/HumanSAN_Fabbri_Fantini_Wilders_Severi_2017.cellml,HumanSAN_Fabbri_Fantini_Wilders_Severi_2017,42,0,539,0,0,0,0.0
+PMR:c65:c858eebb4bdb:c65-c858eebb4bdb/severi_fantini_charawi_difrancesco_2012.cellml,severi_fantini_charawi_difrancesco_2012,39,0,512,0,0,0,0.0
+PMR:tabak_mascagni_bertram_2010:1b01e88f8cde:tabak_mascagni_bertram_2010-1b01e88f8cde/tabak_mascagni_bertram_2010.cellml,tabak_mascagni_bertram_2010,3,0,18,0,0,0,0.0
+PMR:604:de5a4e600b57:604-de5a4e600b57/ten_tusscher_model_2006_endo.cellml,ten_tusscher_model_2006_endo,30,0,284,0,0,0,0.0
+PMR:604:de5a4e600b57:604-de5a4e600b57/ten_tusscher_model_2006_epi.cellml,ten_tusscher_model_2006_epi,30,0,284,0,0,0,0.0
+PMR:604:de5a4e600b57:604-de5a4e600b57/ten_tusscher_model_2006_m.cellml,ten_tusscher_model_2006_m,30,0,284,0,0,0,0.0
+PMR:605:0eac6f2330f9:605-0eac6f2330f9/tentusscher_noble_noble_panfilov_2004_endo.cellml,tentusscher_noble_noble_panfilov_2004_endo,29,0,268,0,0,0,0.0
+PMR:605:0eac6f2330f9:605-0eac6f2330f9/tentusscher_noble_noble_panfilov_2004_epi.cellml,tentusscher_noble_noble_panfilov_2004_epi,29,0,268,0,0,0,0.0
+PMR:605:0eac6f2330f9:605-0eac6f2330f9/tentusscher_noble_noble_panfilov_2004_m.cellml,tentusscher_noble_noble_panfilov_2004_m,29,0,268,0,0,0,0.0
+PMR:teusink_passarge_reijenga_esgalhado_vanderweijden_schepper_walsh_bakker_vandam_westerhoff_snoep_2000:452129d229a3:teusink_passarge_reijenga_esgalhado_vanderweijden_schepper_walsh_bakker_vandam_westerhoff_snoep_2000-452129d229a3//teusink_annotated_2000.cellml,teusink_annotated_2000,41,0,238,39,0,39,16.386554621848738
+PMR:teusink_passarge_reijenga_esgalhado_vanderweijden_schepper_walsh_bakker_vandam_westerhoff_snoep_2000:452129d229a3:teusink_passarge_reijenga_esgalhado_vanderweijden_schepper_walsh_bakker_vandam_westerhoff_snoep_2000-452129d229a3//teusink_passarge_reijenga_esgalhado_vanderweijden_schepper_walsh_bakker_vandam_westerhoff_snoep_2000.cellml,teusink_passarge_reijenga_esgalhado_vanderweijden_schepper_walsh_bakker_vandam_westerhoff_snoep_2000,41,0,238,0,0,0,0.0
+PMR:6ec:c240497a46fb:6ec-c240497a46fb/heijman-2011.cellml,heijman-2011,54,0,1304,0,0,0,0.0
+PMR:6ec:8d775390d9bd:6ec-8d775390d9bd/heijman-2011.cellml,heijman-2011,54,0,1304,0,0,0,0.0
+PMR:aed:d4accf8429db:aed-d4accf8429db/FAIRDO BG example 3.1.1.cellml,FAIRDO BG example 3.1.1,1,0,20,0,0,0,0.0
+PMR:aed:d4accf8429db:aed-d4accf8429db/FAIRDO BG example 3.1.cellml,FAIRDO BG example 3.1,1,0,12,0,0,0,0.0
+PMR:aee:7576ca2867d3:aee-7576ca2867d3/FAIRDO BG example 3.2.cellml,FAIRDO BG example 3.2,1,0,10,0,0,0,0.0
+PMR:aef:40e27e2bbfad:aef-40e27e2bbfad/FAIRDO BG example 3.3.cellml,FAIRDO BG example 3.3,2,0,23,0,0,0,0.0
+PMR:af0:7166e945597f:af0-7166e945597f/FAIRDO BG example 3.4.cellml,FAIRDO BG example 3.4,1,0,12,0,0,0,0.0
+PMR:af1:385e62f15780:af1-385e62f15780/FAIRDO BG example 3.5.cellml,FAIRDO BG example 3.5,1,0,18,0,0,0,0.0
+PMR:af2:b70c68cac481:af2-b70c68cac481/FAIRDO BG example 3.6.cellml,FAIRDO BG example 3.6,1,0,18,0,0,0,0.0
+PMR:af4:ca0ee1a16a2b:af4-ca0ee1a16a2b/FAIRDO BG example 3.9.cellml,FAIRDO BG example 3.9,1,0,17,0,0,0,0.0
+PMR:5e1:bfc578e28020:5e1-bfc578e28020/Tomek_model_endo.cellml,Tomek_model_endo,27,0,618,37,0,37,5.9870550161812295
+PMR:5e1:bfc578e28020:5e1-bfc578e28020/Tomek_model_epi.cellml,Tomek_model_epi,27,0,618,37,0,37,5.9870550161812295
+PMR:5e1:bfc578e28020:5e1-bfc578e28020/Tomek_model_mid.cellml,Tomek_model_mid,27,0,618,37,0,37,5.9870550161812295
+PMR:8bc:0856c80bb5de:8bc-0856c80bb5de/Tong_Choi_Kharche_Holden_Zhang_Taggart_2011.cellml,Tong_Choi_Kharche_Holden_Zhang_Taggart_2011,22,0,326,0,0,0,0.0
+PMR:8bc:0856c80bb5de:8bc-0856c80bb5de/Tong_Choi_Kharche_Holden_Zhang_Taggart_2011_reduce1_ss1_currentmod1.cellml,Tong_Choi_Kharche_Holden_Zhang_Taggart_2011_reduce1_ss1_currentmod1,17,0,245,0,0,0,0.0
+PMR:8bc:0856c80bb5de:8bc-0856c80bb5de/smeans_fig2c_repro1.cellml,smeans_fig2c_repro1,17,0,245,0,0,0,0.0
+PMR:8bc:0856c80bb5de:8bc-0856c80bb5de/smeans_fig2d_repro1.cellml,smeans_fig2d_repro1,17,0,245,0,0,0,0.0
+PMR:8bc:0856c80bb5de:8bc-0856c80bb5de/smeans_fig2e_repro1.cellml,smeans_fig2e_repro1,17,0,255,0,0,0,0.0
+PMR:261:6d08ab1bfd0c:261-6d08ab1bfd0c/Tong_Choi_Kharche_Holden_Zhang_Taggart_2011.cellml,Tong_Choi_Kharche_Holden_Zhang_Taggart_2011,22,0,326,0,0,0,0.0
+PMR:262:3403dedc0956:262-3403dedc0956/Tong_Tribe_Smith_Taggart_2014.cellml,Tong_Tribe_Smith_Taggart_2014,26,0,390,0,0,0,0.0
+PMR:d59:c44d71270186:d59-c44d71270186/noble_2000_a.cellml,noble_2000_a,32,0,302,0,0,0,0.0
+PMR:d59:c44d71270186:d59-c44d71270186/noble_2000_b.cellml,noble_2000_b,32,0,305,0,0,0,0.0
+PMR:d59:f038abc4bff9:d59-f038abc4bff9/noble_2000_a.cellml,noble_2000_a,32,0,302,0,0,0,0.0
+PMR:d59:f038abc4bff9:d59-f038abc4bff9/noble_2000_b.cellml,noble_2000_b,32,0,305,0,0,0,0.0
+PMR:tran_2009:d13a29d07a2c:tran_2009-d13a29d07a2c/tran_2009.cellml,tran_2009,9,0,207,0,0,0,0.0
+PMR:47c:a9ee067108b4:47c-a9ee067108b4/Varela_LA_2016.cellml,Varela_LA_2016,37,0,326,0,0,0,0.0
+PMR:47c:a9ee067108b4:47c-a9ee067108b4/Varela_PV_2016.cellml,Varela_PV_2016,37,0,326,0,0,0,0.0
+PMR:47c:a9ee067108b4:47c-a9ee067108b4/Varela_RA_2016.cellml,Varela_RA_2016,37,0,326,0,0,0,0.0
+PMR:vasalou_henson_2010:48e0e8d07104:vasalou_henson_2010-48e0e8d07104/vasalou_2010.cellml,vasalou_2010,22,0,369,0,0,0,0.0
+PMR:2f1:b73ad1c71089:2f1-b73ad1c71089/vasalou_2010.cellml,vasalou_2010,22,0,369,0,0,0,0.0
+PMR:633:067263e3f406:633-067263e3f406/voigt-heijman-2013-pmr.cellml,voigt-heijman-2013-pmr,32,0,506,4,0,4,0.7905138339920948
+PMR:wang_cirit_haugh_2009:174b58815bc0:wang_cirit_haugh_2009-174b58815bc0/wang_2009.cellml,wang_2009,20,0,158,0,0,0,0.0
+PMR:633:d163c98c4971:633-d163c98c4971/voigt-heijman-2013-pmr.cellml,voigt-heijman-2013-pmr,32,0,504,4,0,4,0.7936507936507936
+PMR:650:4dad3d8d14e2:650-4dad3d8d14e2/wang_sobie_2008.cellml,wang_sobie_2008,28,0,339,0,0,0,0.0
+PMR:wang_sobie_2008:e46c3504eb74:wang_sobie_2008-e46c3504eb74/wang_sobie_2008.cellml,wang_sobie_2008,28,0,339,0,0,0,0.0
+PMR:winslow_rice_jafri_marban_ororke_1999:3ffc9c312766:winslow_rice_jafri_marban_ororke_1999-3ffc9c312766/winslow_rice_jafri_marban_ororke_1999.cellml,winslow_rice_jafri_marban_ororke_1999,29,0,328,0,0,0,0.0
+PMR:2e6:6788ff9d1853:2e6-6788ff9d1853/wodarz_hamer_2007_a.cellml,wodarz_hamer_2007_a,3,0,12,0,0,0,0.0
+PMR:2e6:6788ff9d1853:2e6-6788ff9d1853/wodarz_hamer_2007_b.cellml,wodarz_hamer_2007_b,5,0,29,0,0,0,0.0
+PMR:2e6:6788ff9d1853:2e6-6788ff9d1853/wodarz_hamer_2007_c.cellml,wodarz_hamer_2007_c,7,0,46,0,0,0,0.0
+PMR:2e6:6788ff9d1853:2e6-6788ff9d1853/wodarz_hamer_2007_d.cellml,wodarz_hamer_2007_d,19,0,114,0,0,0,0.0
