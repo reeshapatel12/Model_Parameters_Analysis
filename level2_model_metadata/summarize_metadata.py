@@ -156,7 +156,12 @@ def model_row(
 
 def write_csv(path, fieldnames, rows):
     with path.open("w", newline="", encoding="utf-8") as file:
-        writer = csv.DictWriter(file, fieldnames=fieldnames, extrasaction="ignore")
+        writer = csv.DictWriter(
+            file,
+            fieldnames=fieldnames,
+            extrasaction="ignore",
+            lineterminator="\n",
+        )
         writer.writeheader()
         writer.writerows(rows)
 
@@ -164,6 +169,12 @@ def write_csv(path, fieldnames, rows):
 def build_records():
     curated = read(DATA / "curated/raw/models_metadata.csv")
     cellml = read(DATA / "physiome/raw/models_metadata.csv")
+    cellml_source_rows = read(
+        DATA / "physiome/raw/cellml_source_metadata.csv", optional=True
+    )
+    cellml_source_by_id = {
+        row["model_id"]: row for row in cellml_source_rows if row.get("model_id")
+    }
     vcell = read(DATA / "vcell/raw/models_metadata.csv")
     jws = read(DATA / "jws/model_inventory.csv")
     bmdb_annotations = read(DATA / "curated/annotations/curated_biomodel_annotations.csv")
@@ -204,6 +215,21 @@ def build_records():
         term = "; ".join(value for value in (row.get("Qualifier", ""), row.get("Database ID", "")) if value)
         if model_id and term:
             jws_annotation_by_id.setdefault(model_id, []).append(term)
+
+    cellml_audit = read(DATA / "detailed_cellml/cellml_model_audit.csv")
+    cellml_annotation_assessed = len({
+        row.get("Model ID", "").strip()
+        for row in cellml_audit
+        if row.get("Model ID", "").strip()
+    })
+    cellml_date_assessed = sum(
+        row.get("date_status") in {"found", "not_found"}
+        for row in cellml_source_rows
+    )
+    cellml_author_assessed = sum(
+        row.get("author_status") in {"found", "no_authors"}
+        for row in cellml_source_rows
+    )
 
     records = []
     for row in jws:
@@ -256,19 +282,25 @@ def build_records():
 
     for row in cellml:
         model_id = row.get("model_id", "").strip()
+        source_metadata = cellml_source_by_id.get(model_id, {})
         source_file = row.get("source_file", "").strip()
         annotation_terms = "; ".join(sorted(cellml_annotation_by_file.get(source_file, set())))
         publication_ids = row.get("publication_id", "")
         publication_title = row.get("publication_title", "")
+        source_file_date = source_metadata.get("source_view_file_date", "")
+        model_year = year_from_date(source_file_date)
+        author_list = source_metadata.get("authors", "") or row.get("authors", "")
         records.append(model_row(
             "CellML (Physiome)", model_id,
+            year=model_year,
+            year_basis="PMR source-view file date" if model_year else "",
             publication_year=row.get("publication_year", ""),
             publication_ids=publication_ids,
             publication_title=publication_title,
             has_publication=any(is_present(row.get(key, "")) for key in
                                 ("publication_id", "publication_title", "citation")),
-            author_list=row.get("authors", ""),
-            author_source="Physiome model metadata authors field",
+            author_list=author_list,
+            author_source="CellML source XML dc:creator metadata",
             annotation_terms=annotation_terms,
             annotation_source="CellML model-level annotation records linked by source file",
             model_type=row.get("model_type", "") or row.get("modeling_approach", ""),
@@ -322,15 +354,21 @@ def build_records():
         },
         "CellML (Physiome)": {
             "model_count": len(cellml),
-            "annotation_assessed": len({
-                row.get("Model ID", "").strip()
-                for row in read(DATA / "detailed_cellml/cellml_model_audit.csv")
-                if row.get("Model ID", "").strip()
-            }),
-            "unavailable_fields": {"model_year"},
-            "author_source": "Physiome model metadata authors field",
+            "annotation_assessed": cellml_annotation_assessed,
+            "assessed_by_field": {
+                "model_year": cellml_date_assessed,
+                "author": cellml_author_assessed,
+            },
+            "unavailable_fields": {
+                field for field, assessed in (
+                    ("model_year", cellml_date_assessed),
+                    ("author", cellml_author_assessed),
+                )
+                if not assessed
+            },
+            "author_source": "CellML source XML dc:creator metadata",
             "publication_source": "Physiome model metadata publication_id/title",
-            "year_source": "No upload/creation date or publication_year in local metadata",
+            "year_source": "PMR source-view file date (workspace revision)",
             "type_source": "Physiome model metadata model_type/modeling_approach",
             "annotation_source": "CellML model-level annotation records",
         },
@@ -351,7 +389,7 @@ def build_coverage(records, source_info):
     field_checks = (
         ("model_year", lambda row: is_present(row["model_year"]),
          lambda info: info["year_source"],
-         "Model upload/creation year; date basis is retained per model."),
+         "Model year from the available database date; exact basis is retained per model."),
         ("publication_year", lambda row: is_present(row["publication_year"]),
          lambda info: info["publication_source"],
          "Publication year is reported separately from model upload/creation year."),
@@ -379,8 +417,11 @@ def build_coverage(records, source_info):
             count = "" if unavailable else sum(check(row) for row in rows)
             assessed = (
                 0 if unavailable
-                else info["annotation_assessed"] if field == "model_level_annotations"
-                else total
+                else info.get("assessed_by_field", {}).get(
+                    field,
+                    info["annotation_assessed"]
+                    if field == "model_level_annotations" else total,
+                )
             )
             coverage.append({
                 "database": database,

@@ -23,6 +23,7 @@ OUTPUT_FIELDS = [
     "models_with_units_pct",
     "unit_source",
     "models_with_dcterms_created",
+    "models_with_source_view_file_date",
     "last_dcterms_created",
     "latest_model_date",
     "latest_model_date_basis",
@@ -102,6 +103,14 @@ def main():
     curated = read(DATA / "curated/raw/models_metadata.csv")
     vcell = read(DATA / "vcell/raw/models_metadata.csv")
     physiome = read(DATA / "physiome/raw/models_metadata.csv")
+    cellml_source_path = DATA / "physiome/raw/cellml_source_metadata.csv"
+    cellml_source_metadata = (
+        read(cellml_source_path) if cellml_source_path.exists() else []
+    )
+    cellml_authors_assessed = [
+        row for row in cellml_source_metadata
+        if row.get("author_status") in {"found", "no_authors"}
+    ]
     jws = read(DATA / "jws/model_inventory.csv")
     site_inventory_path = OUT / "biomodels_site_inventory.csv"
     site_inventory = read(site_inventory_path) if site_inventory_path.exists() else []
@@ -152,8 +161,13 @@ def main():
             "database": "CellML (Physiome)",
             "metadata": physiome,
             "model_key": "model_id",
-            "author_key": "authors",
-            "author_source": "data/physiome/raw/models_metadata.csv authors",
+            "author_rows": cellml_authors_assessed,
+            "author_key": "authors" if cellml_authors_assessed else None,
+            "author_source": (
+                "CellML source XML dc:creator metadata"
+                if cellml_authors_assessed else
+                "not extracted; run cellml_models/enrich_physiome_metadata.py"
+            ),
             "parameters": read(DATA / "physiome/raw/parameters_raw.csv"),
             "parameter_model_key": "model_id",
             "unit_key": "units",
@@ -172,7 +186,8 @@ def main():
         metadata = source["metadata"]
         model_ids = unique_ids(metadata, source["model_key"])
         total_models = len(model_ids)
-        authors, models_with_authors = author_metrics(metadata, source["author_key"])
+        author_rows = source.get("author_rows", metadata)
+        authors, models_with_authors = author_metrics(author_rows, source["author_key"])
         unit_models = models_with_units(
             source["parameters"], source["parameter_model_key"], source["unit_key"]
         )
@@ -214,6 +229,16 @@ def main():
         if source["database"] == "VCDB (VCell)":
             latest_date = latest_vcell_saved_date(metadata)
             latest_date_basis = "saved_date (UTC)" if latest_date else ""
+        elif source["database"].startswith("CellML") and cellml_source_metadata:
+            latest_date = max(
+                (row.get("source_view_file_date", "") for row in cellml_source_metadata
+                 if row.get("source_view_file_date", "")),
+                default="",
+            )
+            latest_date_basis = (
+                "PMR source-view file date (workspace revision)"
+                if latest_date else ""
+            )
         elif latest_submission:
             latest_date = latest_submission
             latest_date_basis = "BioModels site submissionDate"
@@ -231,6 +256,13 @@ def main():
             f"{dated_models}/{len(created_dates)}"
             if source["database"] == "BMDB curated" and created_dates else ""
         )
+        source_view_date_coverage = ""
+        if source["database"].startswith("CellML") and cellml_source_metadata:
+            dated_source_models = sum(
+                bool(row.get("source_view_file_date"))
+                for row in cellml_source_metadata
+            )
+            source_view_date_coverage = f"{dated_source_models}/{total_models}"
         rows_out.append({
             "database": source["database"],
             "models": total_models,
@@ -247,6 +279,7 @@ def main():
             "models_with_units_pct": percentage(unit_count, total_models),
             "unit_source": source["unit_source"],
             "models_with_dcterms_created": date_coverage,
+            "models_with_source_view_file_date": source_view_date_coverage,
             "last_dcterms_created": last_created if source["database"] == "BMDB curated" else "",
             "latest_model_date": latest_date,
             "latest_model_date_basis": latest_date_basis,
@@ -283,7 +316,9 @@ def main():
         })
 
     with (OUT / "database_counts.csv").open("w", newline="", encoding="utf-8") as file:
-        writer = csv.DictWriter(file, fieldnames=OUTPUT_FIELDS)
+        writer = csv.DictWriter(
+            file, fieldnames=OUTPUT_FIELDS, lineterminator="\n"
+        )
         writer.writeheader()
         writer.writerows(rows_out)
     print(f"Wrote {OUT / 'database_counts.csv'}")

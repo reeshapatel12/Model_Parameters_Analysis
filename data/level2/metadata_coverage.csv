@@ -1,26 +1,26 @@
 database,metadata_field,total_models,models_with_field,pct_of_models,models_assessed,pct_of_assessed,source,notes
-JWS,model_year,676,,,0,,No upload/creation date in local JWS inventory,Model upload/creation year; date basis is retained per model.
+JWS,model_year,676,,,0,,No upload/creation date in local JWS inventory,Model year from the available database date; exact basis is retained per model.
 JWS,publication_year,676,,,0,,No publication metadata in local model inventory,Publication year is reported separately from model upload/creation year.
 JWS,publication,676,,,0,,No publication metadata in local model inventory,"At least one publication identifier, title, journal, or citation is present."
 JWS,model_level_annotations,676,0,0.0,676,0.0,Model References table,Only annotations attached to the model itself are counted.
 JWS,author,676,,,0,,No author field in local JWS inventory,Presence of the requested source-specific author field.
 JWS,model_type_metadata,676,247,36.54,676,36.54,JWS inventory Model type; no ODE/PDE labels,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
 JWS,type_ODE_or_PDE,676,0,0.0,676,0.0,JWS inventory Model type; no ODE/PDE labels,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
-BMDB curated,model_year,1096,1096,100.0,1096,100.0,"dcterms:created, then site submission date",Model upload/creation year; date basis is retained per model.
+BMDB curated,model_year,1096,1096,100.0,1096,100.0,"dcterms:created, then site submission date",Model year from the available database date; exact basis is retained per model.
 BMDB curated,publication_year,1096,1096,100.0,1096,100.0,BioModels publication title/journal metadata,Publication year is reported separately from model upload/creation year.
 BMDB curated,publication,1096,1096,100.0,1096,100.0,BioModels publication title/journal metadata,"At least one publication identifier, title, journal, or citation is present."
 BMDB curated,model_level_annotations,1096,1046,95.44,1096,95.44,Model-level GO/taxonomy/MAMO table,Only annotations attached to the model itself are counted.
 BMDB curated,author,1096,299,27.28,1096,27.28,bibo:authorList extracted from model notes,Presence of the requested source-specific author field.
 BMDB curated,model_type_metadata,1096,1095,99.91,1096,99.91,BioModels model_type/modeling_approach metadata,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
 BMDB curated,type_ODE_or_PDE,1096,1017,92.79,1096,92.79,BioModels model_type/modeling_approach metadata,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
-CellML (Physiome),model_year,1451,,,0,,No upload/creation date or publication_year in local metadata,Model upload/creation year; date basis is retained per model.
+CellML (Physiome),model_year,1451,1056,72.78,1056,100.0,PMR source-view file date (workspace revision),Model year from the available database date; exact basis is retained per model.
 CellML (Physiome),publication_year,1451,0,0.0,1451,0.0,Physiome model metadata publication_id/title,Publication year is reported separately from model upload/creation year.
 CellML (Physiome),publication,1451,389,26.81,1451,26.81,Physiome model metadata publication_id/title,"At least one publication identifier, title, journal, or citation is present."
 CellML (Physiome),model_level_annotations,1451,2,0.14,1056,0.19,CellML model-level annotation records,Only annotations attached to the model itself are counted.
-CellML (Physiome),author,1451,0,0.0,1451,0.0,Physiome model metadata authors field,Presence of the requested source-specific author field.
+CellML (Physiome),author,1451,104,7.17,1056,9.85,CellML source XML dc:creator metadata,Presence of the requested source-specific author field.
 CellML (Physiome),model_type_metadata,1451,0,0.0,1451,0.0,Physiome model metadata model_type/modeling_approach,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
 CellML (Physiome),type_ODE_or_PDE,1451,0,0.0,1451,0.0,Physiome model metadata model_type/modeling_approach,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
-VCDB (VCell),model_year,214,214,100.0,214,100.0,VCell saved_date in UTC,Model upload/creation year; date basis is retained per model.
+VCDB (VCell),model_year,214,214,100.0,214,100.0,VCell saved_date in UTC,Model year from the available database date; exact basis is retained per model.
 VCDB (VCell),publication_year,214,158,73.83,214,73.83,"VCell publication, DOI, and PubMed fields",Publication year is reported separately from model upload/creation year.
 VCDB (VCell),publication,214,158,73.83,214,73.83,"VCell publication, DOI, and PubMed fields","At least one publication identifier, title, journal, or citation is present."
 VCDB (VCell),model_level_annotations,214,119,55.61,214,55.61,VCell model metadata annotation field,Only annotations attached to the model itself are counted.

@@ -9,6 +9,8 @@ LEVEL1 = ROOT / "data" / "level1"
 CREATED_DATES = LEVEL1 / "bmdb_curated_created_dates.csv"
 SITE_INVENTORY = LEVEL1 / "biomodels_site_inventory.csv"
 VCELL_METADATA = ROOT / "data" / "vcell" / "raw" / "models_metadata.csv"
+CELLML_METADATA = ROOT / "data" / "physiome" / "raw" / "models_metadata.csv"
+CELLML_SOURCE_METADATA = ROOT / "data" / "physiome" / "raw" / "cellml_source_metadata.csv"
 OUT = ROOT / "data" / "level1" / "year_distributions.csv"
 
 
@@ -24,13 +26,14 @@ def year_from_date(value):
     return value[:4] if len(value) >= 4 and value[:4].isdigit() else ""
 
 
-def add_distribution(output, database, origin, basis, rows, date_key):
+def add_distribution(output, database, origin, basis, rows, date_key, total_count=None):
     years = Counter(year_from_date(row.get(date_key, "")) for row in rows)
     years.pop("", None)
     for year, count in sorted(years.items()):
         output.append([database, origin, basis, year, count])
     dated = sum(years.values())
-    output.append([database, origin, f"{basis} coverage", "dated", f"{dated}/{len(rows)}"])
+    denominator = len(rows) if total_count is None else total_count
+    output.append([database, origin, f"{basis} coverage", "dated", f"{dated}/{denominator}"])
 
 
 output = []
@@ -59,9 +62,23 @@ if vcell_rows:
     add_distribution(output, "VCDB", "all", "saved_date (UTC)",
                      dated_vcell_rows, "saved_year")
 
+cellml_rows = read(CELLML_SOURCE_METADATA)
+cellml_models = read(CELLML_METADATA)
+if cellml_rows:
+    cellml_total = len({row.get("model_id", "") for row in cellml_models if row.get("model_id")})
+    add_distribution(
+        output,
+        "CellML (Physiome)",
+        "all",
+        "PMR source-view file date",
+        cellml_rows,
+        "source_view_file_date",
+        total_count=cellml_total,
+    )
+
 OUT.parent.mkdir(parents=True, exist_ok=True)
 with OUT.open("w", newline="", encoding="utf-8") as f:
-    writer = csv.writer(f)
+    writer = csv.writer(f, lineterminator="\n")
     writer.writerow(["database", "model_origin", "year_basis", "year", "models"])
     writer.writerows(output)
 print(f"Wrote {OUT} with {len(output)} year/coverage rows")
