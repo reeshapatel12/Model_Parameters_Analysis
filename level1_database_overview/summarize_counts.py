@@ -1,0 +1,293 @@
+"""Summarize Level 1 inventory, annotation, author, and unit counts."""
+import csv
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+OUT = DATA / "level1"
+
+OUTPUT_FIELDS = [
+    "database",
+    "models",
+    "authors",
+    "models_with_author_metadata",
+    "author_source",
+    "models_with_annotations",
+    "annotation_denominator",
+    "models_with_annotations_pct",
+    "annotation_pct_of_assessed_models",
+    "annotation_assessment_coverage_pct",
+    "annotation_source",
+    "models_with_units",
+    "models_with_units_pct",
+    "unit_source",
+    "models_with_dcterms_created",
+    "last_dcterms_created",
+    "latest_model_date",
+    "latest_model_date_basis",
+    "year_distribution",
+]
+
+
+def read(path):
+    with path.open(newline="", encoding="utf-8-sig") as file:
+        return list(csv.DictReader(file))
+
+
+def unique_ids(rows, key):
+    return {row.get(key, "").strip() for row in rows if row.get(key, "").strip()}
+
+
+def author_metrics(rows, key):
+    if key is None:
+        return "", ""
+    names = {
+        name.strip().casefold()
+        for row in rows
+        for name in row.get(key, "").split(";")
+        if name.strip()
+    }
+    models_with_authors = sum(bool(row.get(key, "").strip()) for row in rows)
+    return len(names), models_with_authors
+
+
+def has_explicit_unit(value):
+    return value.strip().casefold() not in {
+        "",
+        "not explicitly declared",
+        "unit not explicitly declared",
+        "not declared",
+        "none",
+        "n/a",
+        "na",
+        "unknown",
+        "null",
+    }
+
+
+def models_with_units(rows, model_key, unit_key):
+    return {
+        row.get(model_key, "").strip()
+        for row in rows
+        if row.get(model_key, "").strip()
+        and has_explicit_unit(row.get(unit_key, ""))
+    }
+
+
+def latest_vcell_saved_date(rows):
+    timestamps = []
+    for row in rows:
+        try:
+            timestamps.append(int(row.get("saved_date", "")))
+        except ValueError:
+            continue
+    if not timestamps:
+        return ""
+    return datetime.fromtimestamp(max(timestamps) / 1000, tz=timezone.utc).isoformat()
+
+
+def percentage(numerator, denominator):
+    if numerator == "" or denominator == "" or not denominator:
+        return ""
+    return round(100 * numerator / denominator, 2)
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    annotation_summaries = {
+        row["database"]: row
+        for row in read(DATA / "analysis/annotation_coverage/models_with_annotations_by_database.csv")
+    }
+    curated = read(DATA / "curated/raw/models_metadata.csv")
+    vcell = read(DATA / "vcell/raw/models_metadata.csv")
+    physiome = read(DATA / "physiome/raw/models_metadata.csv")
+    jws = read(DATA / "jws/model_inventory.csv")
+    site_inventory_path = OUT / "biomodels_site_inventory.csv"
+    site_inventory = read(site_inventory_path) if site_inventory_path.exists() else []
+    created_dates_path = OUT / "bmdb_curated_created_dates.csv"
+    created_dates = read(created_dates_path) if created_dates_path.exists() else []
+
+    sources = [
+        {
+            "database": "JWS",
+            "metadata": jws,
+            "model_key": "Model",
+            "author_key": None,
+            "author_source": "not available in the local JWS inventory",
+            "parameters": read(DATA / "jws/parameters.csv"),
+            "parameter_model_key": "Model",
+            "unit_key": "Units",
+            "unit_source": "data/jws/parameters.csv",
+            "annotation_key": "JWS",
+            "annotation_source": "directly annotated JWS model elements",
+        },
+        {
+            "database": "VCDB (VCell)",
+            "metadata": vcell,
+            "model_key": "model_id",
+            "author_key": "authors",
+            "author_source": "data/vcell/raw/models_metadata.csv authors",
+            "parameters": read(DATA / "vcell/raw/parameters_raw.csv"),
+            "parameter_model_key": "model_id",
+            "unit_key": "units",
+            "unit_source": "data/vcell/raw/parameters_raw.csv",
+            "annotation_key": None,
+            "annotation_source": "data/vcell/raw/models_metadata.csv annotation field",
+        },
+        {
+            "database": "BMDB curated",
+            "metadata": curated,
+            "model_key": "model_id",
+            "author_key": "authors",
+            "author_source": "data/curated/raw/models_metadata.csv authors",
+            "parameters": read(DATA / "curated/raw/parameters_raw.csv"),
+            "parameter_model_key": "model_id",
+            "unit_key": "units",
+            "unit_source": "data/curated/raw/parameters_raw.csv",
+            "annotation_key": "Curated BioModels",
+            "annotation_source": "directly annotated curated BioModels elements",
+        },
+        {
+            "database": "CellML (Physiome)",
+            "metadata": physiome,
+            "model_key": "model_id",
+            "author_key": "authors",
+            "author_source": "data/physiome/raw/models_metadata.csv authors",
+            "parameters": read(DATA / "physiome/raw/parameters_raw.csv"),
+            "parameter_model_key": "model_id",
+            "unit_key": "units",
+            "unit_source": "data/physiome/raw/parameters_raw.csv",
+            "annotation_key": "CellML",
+            "annotation_source": "CellML detailed audit; models with annotation links",
+        },
+    ]
+
+    inventory_by_origin = {
+        origin: [row for row in site_inventory if row.get("model_origin") == origin]
+        for origin in ("curated", "uncurated", "autogenerated")
+    }
+    rows_out = []
+    for source in sources:
+        metadata = source["metadata"]
+        model_ids = unique_ids(metadata, source["model_key"])
+        total_models = len(model_ids)
+        authors, models_with_authors = author_metrics(metadata, source["author_key"])
+        unit_models = models_with_units(
+            source["parameters"], source["parameter_model_key"], source["unit_key"]
+        )
+
+        if source["database"] == "VCDB (VCell)":
+            annotation_count = sum(bool(row.get("annotation", "").strip()) for row in metadata)
+            annotation_denominator = total_models
+            annotation_assessed = total_models
+        else:
+            annotation_summary = annotation_summaries.get(source["annotation_key"], {})
+            annotation_count = (
+                int(annotation_summary["models_with_annotations"])
+                if annotation_summary else ""
+            )
+            annotation_denominator = (
+                int(annotation_summary["models_extracted"])
+                if annotation_summary else ""
+            )
+            annotation_assessed = annotation_denominator
+
+        if source["database"].startswith("CellML"):
+            unit_models = {
+                row.get("model_id", "").strip()
+                for row in source["parameters"]
+                if row.get("model_id", "").strip()
+                and has_explicit_unit(row.get("units", ""))
+            }
+        unit_count = len(unit_models & model_ids)
+
+        origin = {
+            "BMDB curated": "curated",
+        }.get(source["database"])
+        origin_rows = inventory_by_origin.get(origin, [])
+        latest_submission = max(
+            (row.get("site_submission_date", "") for row in origin_rows
+             if row.get("site_submission_date", "")),
+            default="",
+        )
+        if source["database"] == "VCDB (VCell)":
+            latest_date = latest_vcell_saved_date(metadata)
+            latest_date_basis = "saved_date (UTC)" if latest_date else ""
+        elif latest_submission:
+            latest_date = latest_submission
+            latest_date_basis = "BioModels site submissionDate"
+        else:
+            latest_date = ""
+            latest_date_basis = ""
+
+        dated_models = sum(bool(row.get("dcterms_created", "")) for row in created_dates)
+        last_created = max(
+            (row.get("dcterms_created", "") for row in created_dates
+             if row.get("dcterms_created", "")),
+            default="",
+        )
+        date_coverage = (
+            f"{dated_models}/{len(created_dates)}"
+            if source["database"] == "BMDB curated" and created_dates else ""
+        )
+        rows_out.append({
+            "database": source["database"],
+            "models": total_models,
+            "authors": authors,
+            "models_with_author_metadata": models_with_authors,
+            "author_source": source["author_source"],
+            "models_with_annotations": annotation_count,
+            "annotation_denominator": annotation_denominator,
+            "models_with_annotations_pct": percentage(annotation_count, total_models),
+            "annotation_pct_of_assessed_models": percentage(annotation_count, annotation_assessed),
+            "annotation_assessment_coverage_pct": percentage(annotation_assessed, total_models),
+            "annotation_source": source["annotation_source"],
+            "models_with_units": unit_count,
+            "models_with_units_pct": percentage(unit_count, total_models),
+            "unit_source": source["unit_source"],
+            "models_with_dcterms_created": date_coverage,
+            "last_dcterms_created": last_created if source["database"] == "BMDB curated" else "",
+            "latest_model_date": latest_date,
+            "latest_model_date_basis": latest_date_basis,
+            "year_distribution": "see year_distributions.csv; date basis is shown per row",
+        })
+
+    for origin in ("uncurated", "autogenerated"):
+        rows = inventory_by_origin[origin]
+        model_ids = unique_ids(rows, "model_id")
+        if not model_ids:
+            continue
+        dates = [row.get("site_submission_date", "") for row in rows
+                 if row.get("site_submission_date", "")]
+        rows_out.append({
+            "database": f"BMDB {origin}",
+            "models": len(model_ids),
+            "authors": "",
+            "models_with_author_metadata": "",
+            "author_source": "not extracted for this origin",
+            "models_with_annotations": "",
+            "annotation_denominator": "",
+            "models_with_annotations_pct": "",
+            "annotation_pct_of_assessed_models": "",
+            "annotation_assessment_coverage_pct": "",
+            "annotation_source": "not extracted for this origin",
+            "models_with_units": "",
+            "models_with_units_pct": "",
+            "unit_source": "not extracted for this origin",
+            "models_with_dcterms_created": "",
+            "last_dcterms_created": "",
+            "latest_model_date": max(dates, default=""),
+            "latest_model_date_basis": "BioModels site submissionDate" if dates else "",
+            "year_distribution": "see year_distributions.csv; date basis is shown per row",
+        })
+
+    with (OUT / "database_counts.csv").open("w", newline="", encoding="utf-8") as file:
+        writer = csv.DictWriter(file, fieldnames=OUTPUT_FIELDS)
+        writer.writeheader()
+        writer.writerows(rows_out)
+    print(f"Wrote {OUT / 'database_counts.csv'}")
+
+
+if __name__ == "__main__":
+    main()
