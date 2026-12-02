@@ -1,0 +1,184 @@
+﻿Model,Qualifier,Database,Database ID,URL,SBML source URL
+171423478,bqmodel:isDescribedBy,PubMed,PubMed:21414480,urn:miriam:pubmed:21414480,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423478/biomodel.sbml
+171423486,bqmodel:isDescribedBy,PubMed,PubMed:21414480,urn:miriam:pubmed:21414480,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423486/biomodel.sbml
+171423593,bqmodel:isDescribedBy,PubMed,PubMed:21414480,urn:miriam:pubmed:21414480,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423593/biomodel.sbml
+171423851,bqmodel:isDescribedBy,PubMed,PubMed:+23580192,urn:miriam:pubmed:+23580192,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423851/biomodel.sbml
+171423920,bqmodel:isDescribedBy,PubMed,PubMed:+23580192,urn:miriam:pubmed:+23580192,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423920/biomodel.sbml
+171423957,bqmodel:isDescribedBy,PubMed,PubMed:+23580192,urn:miriam:pubmed:+23580192,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423957/biomodel.sbml
+172370156,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370156,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:3701,http://identifiers.org/taxonomy/3701,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370156,bqbiol:isVersionOf,GO,GO:0009958,http://identifiers.org/go/GO:0009958,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370156,bqbiol:isVersionOf,GO,GO:0090354,http://identifiers.org/go/GO:0090354,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370156,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000413,http://identifiers.org/biomodels.db/BIOMD0000000413,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370156,bqmodel:is,biomodels.db,biomodels.db:MODEL1203230002,http://identifiers.org/biomodels.db/MODEL1203230002,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370156,bqmodel:isDescribedBy,DOI,DOI:10.1073/pnas.1201498109+,urn:miriam:doi:10.1073%2Fpnas.1201498109+,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370156,bqmodel:isDescribedBy,PubMed,PubMed:22393022,http://identifiers.org/pubmed/22393022,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370156/biomodel.sbml
+172370242,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370242/biomodel.sbml
+172370242,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:3701,http://identifiers.org/taxonomy/3701,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370242/biomodel.sbml
+172370242,bqbiol:isVersionOf,GO,GO:0009958,http://identifiers.org/go/GO:0009958,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370242/biomodel.sbml
+172370242,bqbiol:isVersionOf,GO,GO:0090354,http://identifiers.org/go/GO:0090354,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370242/biomodel.sbml
+172370242,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000414,http://identifiers.org/biomodels.db/BIOMD0000000414,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370242/biomodel.sbml
+172370242,bqmodel:is,biomodels.db,biomodels.db:MODEL1203230001,http://identifiers.org/biomodels.db/MODEL1203230001,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370242/biomodel.sbml
+172370242,bqmodel:isDescribedBy,PubMed,PubMed:22393022,http://identifiers.org/pubmed/22393022,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172370242/biomodel.sbml
+172371167,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+172371167,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:3701,http://identifiers.org/taxonomy/3701,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+172371167,bqbiol:isVersionOf,GO,GO:0009958,http://identifiers.org/go/GO:0009958,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+172371167,bqbiol:isVersionOf,GO,GO:0090354,http://identifiers.org/go/GO:0090354,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+172371167,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000413,http://identifiers.org/biomodels.db/BIOMD0000000413,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+172371167,bqmodel:is,biomodels.db,biomodels.db:MODEL1203230002,http://identifiers.org/biomodels.db/MODEL1203230002,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+172371167,bqmodel:isDescribedBy,DOI,DOI:10.1073/pnas.1201498109+,urn:miriam:doi:10.1073%2Fpnas.1201498109+,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+172371167,bqmodel:isDescribedBy,PubMed,PubMed:22393022,http://identifiers.org/pubmed/22393022,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/172371167/biomodel.sbml
+176190469,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176190469/biomodel.sbml
+176190469,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:131567,http://identifiers.org/taxonomy/131567,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176190469/biomodel.sbml
+176190469,bqbiol:isVersionOf,GO,GO:0051098,http://identifiers.org/go/GO:0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176190469/biomodel.sbml
+176190469,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000309,http://identifiers.org/biomodels.db/BIOMD0000000309,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176190469/biomodel.sbml
+176190469,bqmodel:is,biomodels.db,biomodels.db:MODEL1102100003,http://identifiers.org/biomodels.db/MODEL1102100003,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176190469/biomodel.sbml
+176190469,bqmodel:isDescribedBy,DOI,DOI:10.1016/S0955-0674(03)00017-6,urn:miriam:doi:10.1016%2FS0955-0674%2803%2900017-6,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176190469/biomodel.sbml
+176190469,bqmodel:isDescribedBy,PubMed,PubMed:12648679,http://identifiers.org/pubmed/12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176190469/biomodel.sbml
+176191843,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176191843/biomodel.sbml
+176191843,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:131567,http://identifiers.org/taxonomy/131567,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176191843/biomodel.sbml
+176191843,bqbiol:isVersionOf,GO,GO:0051098,http://identifiers.org/go/GO:0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176191843/biomodel.sbml
+176191843,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000307,http://identifiers.org/biomodels.db/BIOMD0000000307,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176191843/biomodel.sbml
+176191843,bqmodel:is,biomodels.db,biomodels.db:MODEL1102100006,http://identifiers.org/biomodels.db/MODEL1102100006,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176191843/biomodel.sbml
+176191843,bqmodel:isDescribedBy,PubMed,PubMed:12648679,http://identifiers.org/pubmed/12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/176191843/biomodel.sbml
+188152002,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188152002/biomodel.sbml
+188152002,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:131567,http://identifiers.org/taxonomy/131567,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188152002/biomodel.sbml
+188152002,bqbiol:isVersionOf,GO,GO:0051098,http://identifiers.org/go/GO:0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188152002/biomodel.sbml
+188152002,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000306,http://identifiers.org/biomodels.db/BIOMD0000000306,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188152002/biomodel.sbml
+188152002,bqmodel:is,biomodels.db,biomodels.db:MODEL1102100005,http://identifiers.org/biomodels.db/MODEL1102100005,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188152002/biomodel.sbml
+188152002,bqmodel:isDescribedBy,PubMed,PubMed:12648679,http://identifiers.org/pubmed/12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188152002/biomodel.sbml
+188456707,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,urn:miriam:mamo:MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188456707/biomodel.sbml
+188456707,bqbiol:isVersionOf,GO,GO:0051098,urn:miriam:obo.go:GO%3A0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188456707/biomodel.sbml
+188456707,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000312,urn:miriam:biomodels.db:BIOMD0000000312,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188456707/biomodel.sbml
+188456707,bqmodel:is,biomodels.db,biomodels.db:MODEL1102100000,urn:miriam:biomodels.db:MODEL1102100000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188456707/biomodel.sbml
+188456707,bqmodel:isDescribedBy,DOI,DOI:10.1016/S0955-0674(03)00017-6,urn:miriam:doi:10.1016%2FS0955-0674%2803%2900017-6,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188456707/biomodel.sbml
+188456707,bqmodel:isDescribedBy,PubMed,PubMed:12648679,urn:miriam:pubmed:12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188456707/biomodel.sbml
+188458250,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:9606,http://identifiers.org/taxonomy/9606,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000174,http://identifiers.org/biomodels.db/BIOMD0000000174,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqmodel:is,biomodels.db,biomodels.db:MODEL5937037510,http://identifiers.org/biomodels.db/MODEL5937037510,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqmodel:isDerivedFrom,PubMed,PubMed:10591225,http://identifiers.org/pubmed/10591225,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqmodel:isDerivedFrom,PubMed,PubMed:16890441,http://identifiers.org/pubmed/16890441,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqmodel:isDescribedBy,DOI,DOI:10.1038/msb.2008.45+,urn:miriam:doi:10.1038%2Fmsb.2008.45+,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqmodel:isDescribedBy,GO,GO:0043087,urn:miriam:obo.go:GO%3A0043087,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+188458250,bqmodel:isDescribedBy,PubMed,PubMed:18628746,http://identifiers.org/pubmed/18628746,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/188458250/biomodel.sbml
+202436389,bqbiol:isVersionOf,DOI,DOI:10.1146/annurev.cellbio.21.020604.150721,urn:miriam:doi:10.1146%2Fannurev.cellbio.21.020604.150721,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/202436389/biomodel.sbml
+202436389,bqbiol:isVersionOf,GO,GO:0043087,urn:miriam:obo.go:GO%3A0043087,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/202436389/biomodel.sbml
+202436389,bqbiol:isVersionOf,PubMed,PubMed:16212495,urn:miriam:pubmed:16212495,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/202436389/biomodel.sbml
+202436389,bqbiol:isVersionOf,reactome,reactome:R-HSA-194315.4,urn:miriam:reactome:R-HSA-194315.4,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/202436389/biomodel.sbml
+202436389,bqmodel:isDescribedBy,DOI,DOI:10.1186/s12918-015-0143-5,urn:miriam:doi:10.1186%2Fs12918-015-0143-5,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/202436389/biomodel.sbml
+202436389,bqmodel:isDescribedBy,PubMed,PubMed:25628036,urn:miriam:pubmed:25628036,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/202436389/biomodel.sbml
+205506027,bqbiol:hasProperty,doid,doid:DOID:162,http://identifiers.org/doid/DOID:162,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+205506027,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:10116,http://identifiers.org/taxonomy/10116,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+205506027,bqbiol:isVersionOf,GO,GO:0007173,http://identifiers.org/go/GO:0007173,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+205506027,bqbiol:occursIn,bto,bto:BTO:0001009,http://identifiers.org/bto/BTO:0001009,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+205506027,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000623,http://identifiers.org/biomodels.db/BIOMD0000000623,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+205506027,bqmodel:is,biomodels.db,biomodels.db:MODEL1611280000,http://identifiers.org/biomodels.db/MODEL1611280000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+205506027,bqmodel:isDerivedFrom,biomodels.db,biomodels.db:BIOMD0000000033,http://identifiers.org/biomodels.db/BIOMD0000000033,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+205506027,bqmodel:isDescribedBy,PubMed,PubMed:19804630,http://identifiers.org/pubmed/19804630,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/205506027/biomodel.sbml
+210773418,bqbiol:isDescribedBy,DOI,DOI:10.1186/s12918-015-0143-5,urn:miriam:doi:10.1186%2Fs12918-015-0143-5,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/210773418/biomodel.sbml
+210773418,bqbiol:isDescribedBy,PubMed,PubMed:25628036,urn:miriam:pubmed:25628036,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/210773418/biomodel.sbml
+210773418,bqbiol:isVersionOf,DOI,DOI:10.1146/annurev.cellbio.21.020604.150721,urn:miriam:doi:10.1146%2Fannurev.cellbio.21.020604.150721,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/210773418/biomodel.sbml
+210773418,bqbiol:isVersionOf,GO,GO:0043087,urn:miriam:obo.go:GO%3A0043087,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/210773418/biomodel.sbml
+210773418,bqbiol:isVersionOf,PubMed,PubMed:16212495,urn:miriam:pubmed:16212495,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/210773418/biomodel.sbml
+210773418,bqbiol:isVersionOf,reactome,reactome:R-HSA-194315.4,urn:miriam:reactome:R-HSA-194315.4,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/210773418/biomodel.sbml
+211119506,bqbiol:hasProperty,doid,doid:DOID:162,http://identifiers.org/doid/DOID:162,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:10116,http://identifiers.org/taxonomy/10116,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqbiol:isDescribedBy,PubMed,PubMed:19804630,http://identifiers.org/pubmed/19804630,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqbiol:isVersionOf,GO,GO:0007173,http://identifiers.org/go/GO:0007173,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqbiol:occursIn,bto,bto:BTO:0001009,http://identifiers.org/bto/BTO:0001009,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000623,http://identifiers.org/biomodels.db/BIOMD0000000623,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqmodel:is,biomodels.db,biomodels.db:MODEL1611280000,http://identifiers.org/biomodels.db/MODEL1611280000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqmodel:is,reactome,reactome:R-HSA-5673000,urn:miriam:reactome:R-HSA-5673000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211119506,bqmodel:isDerivedFrom,biomodels.db,biomodels.db:BIOMD0000000033,http://identifiers.org/biomodels.db/BIOMD0000000033,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211119506/biomodel.sbml
+211284864,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211284864/biomodel.sbml
+211284864,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:131567,http://identifiers.org/taxonomy/131567,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211284864/biomodel.sbml
+211284864,bqbiol:isVersionOf,GO,GO:0051098,http://identifiers.org/go/GO:0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211284864/biomodel.sbml
+211284864,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000310,http://identifiers.org/biomodels.db/BIOMD0000000310,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211284864/biomodel.sbml
+211284864,bqmodel:is,biomodels.db,biomodels.db:MODEL1102100002,http://identifiers.org/biomodels.db/MODEL1102100002,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211284864/biomodel.sbml
+211284864,bqmodel:isDescribedBy,DOI,DOI:10.1016/S0955-0674(03)00017-6,urn:miriam:doi:10.1016%2FS0955-0674%2803%2900017-6,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211284864/biomodel.sbml
+211284864,bqmodel:isDescribedBy,PubMed,PubMed:12648679,http://identifiers.org/pubmed/12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211284864/biomodel.sbml
+211645908,bqbiol:isDescribedBy,DOI,DOI:10.1186/s12918-015-0143-5,urn:miriam:doi:10.1186%2Fs12918-015-0143-5,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211645908/biomodel.sbml
+211645908,bqbiol:isDescribedBy,PubMed,PubMed:25628036,urn:miriam:pubmed:25628036,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211645908/biomodel.sbml
+211645908,bqbiol:isVersionOf,DOI,DOI:10.1146/annurev.cellbio.21.020604.150721,urn:miriam:doi:10.1146%2Fannurev.cellbio.21.020604.150721,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211645908/biomodel.sbml
+211645908,bqbiol:isVersionOf,GO,GO:0043087,urn:miriam:obo.go:GO%3A0043087,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211645908/biomodel.sbml
+211645908,bqbiol:isVersionOf,PubMed,PubMed:16212495,urn:miriam:pubmed:16212495,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211645908/biomodel.sbml
+211645908,bqbiol:isVersionOf,reactome,reactome:R-HSA-194315.4,urn:miriam:reactome:R-HSA-194315.4,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211645908/biomodel.sbml
+211707418,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:9606,http://identifiers.org/taxonomy/9606,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqbiol:isVersionOf,GO,GO:0043087,urn:miriam:obo.go:GO%3A0043087,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000174,http://identifiers.org/biomodels.db/BIOMD0000000174,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqmodel:is,biomodels.db,biomodels.db:MODEL5937037510,http://identifiers.org/biomodels.db/MODEL5937037510,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqmodel:isDerivedFrom,PubMed,PubMed:10591225,http://identifiers.org/pubmed/10591225,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqmodel:isDerivedFrom,PubMed,PubMed:16890441,http://identifiers.org/pubmed/16890441,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqmodel:isDescribedBy,DOI,DOI:10.1038/msb.2008.45+,urn:miriam:doi:10.1038%2Fmsb.2008.45+,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211707418,bqmodel:isDescribedBy,PubMed,PubMed:18628746,http://identifiers.org/pubmed/18628746,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211707418/biomodel.sbml
+211728382,bqbiol:hasPart,GO,GO:0007243,http://identifiers.org/go/GO:0007243,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728382,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728382,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:131567,http://identifiers.org/taxonomy/131567,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728382,bqbiol:isVersionOf,GO,GO:0051098,http://identifiers.org/go/GO:0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728382,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000308,http://identifiers.org/biomodels.db/BIOMD0000000308,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728382,bqmodel:is,biomodels.db,biomodels.db:MODEL1102100004,http://identifiers.org/biomodels.db/MODEL1102100004,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728382,bqmodel:isDescribedBy,DOI,DOI:10.1016/S0955-0674(03)00017-6,urn:miriam:doi:10.1016%2FS0955-0674%2803%2900017-6,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728382,bqmodel:isDescribedBy,PubMed,PubMed:12648679,http://identifiers.org/pubmed/12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728382/biomodel.sbml
+211728462,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,http://identifiers.org/mamo/MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728462/biomodel.sbml
+211728462,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:131567,http://identifiers.org/taxonomy/131567,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728462/biomodel.sbml
+211728462,bqbiol:isVersionOf,GO,GO:0051098,http://identifiers.org/go/GO:0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728462/biomodel.sbml
+211728462,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000311,http://identifiers.org/biomodels.db/BIOMD0000000311,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728462/biomodel.sbml
+211728462,bqmodel:is,biomodels.db,biomodels.db:MODEL1102100001,http://identifiers.org/biomodels.db/MODEL1102100001,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728462/biomodel.sbml
+211728462,bqmodel:isDescribedBy,DOI,DOI:10.1016/S0955-0674(03)00017-6,urn:miriam:doi:10.1016%2FS0955-0674%2803%2900017-6,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728462/biomodel.sbml
+211728462,bqmodel:isDescribedBy,PubMed,PubMed:12648679,http://identifiers.org/pubmed/12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728462/biomodel.sbml
+211728761,bqbiol:hasProperty,doid,doid:DOID:162,http://identifiers.org/doid/DOID:162,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728761,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:10116,http://identifiers.org/taxonomy/10116,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728761,bqbiol:isVersionOf,GO,GO:0007173,http://identifiers.org/go/GO:0007173,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728761,bqbiol:occursIn,bto,bto:BTO:0001009,http://identifiers.org/bto/BTO:0001009,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728761,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000623,http://identifiers.org/biomodels.db/BIOMD0000000623,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728761,bqmodel:is,biomodels.db,biomodels.db:MODEL1611280000,http://identifiers.org/biomodels.db/MODEL1611280000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728761,bqmodel:isDerivedFrom,biomodels.db,biomodels.db:BIOMD0000000033,http://identifiers.org/biomodels.db/BIOMD0000000033,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728761,bqmodel:isDescribedBy,PubMed,PubMed:19804630,http://identifiers.org/pubmed/19804630,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728761/biomodel.sbml
+211728988,bqbiol:hasProperty,doid,doid:DOID:162,http://identifiers.org/doid/DOID:162,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211728988,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:10116,http://identifiers.org/taxonomy/10116,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211728988,bqbiol:isDescribedBy,PubMed,PubMed:19804630,http://identifiers.org/pubmed/19804630,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211728988,bqbiol:isVersionOf,GO,GO:0007173,http://identifiers.org/go/GO:0007173,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211728988,bqbiol:occursIn,bto,bto:BTO:0001009,http://identifiers.org/bto/BTO:0001009,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211728988,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000623,http://identifiers.org/biomodels.db/BIOMD0000000623,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211728988,bqmodel:is,biomodels.db,biomodels.db:MODEL1611280000,http://identifiers.org/biomodels.db/MODEL1611280000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211728988,bqmodel:isDerivedFrom,biomodels.db,biomodels.db:BIOMD0000000033,http://identifiers.org/biomodels.db/BIOMD0000000033,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211728988/biomodel.sbml
+211729099,bqbiol:hasProperty,doid,doid:DOID:162,http://identifiers.org/doid/DOID:162,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:10116,http://identifiers.org/taxonomy/10116,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqbiol:isDescribedBy,PubMed,PubMed:19804630,http://identifiers.org/pubmed/19804630,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqbiol:isVersionOf,GO,GO:0000165,urn:miriam:obo.go:GO%3A0000165,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqbiol:isVersionOf,GO,GO:0007173,http://identifiers.org/go/GO:0007173,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqbiol:occursIn,bto,bto:BTO:0001009,http://identifiers.org/bto/BTO:0001009,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000623,http://identifiers.org/biomodels.db/BIOMD0000000623,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqmodel:is,biomodels.db,biomodels.db:MODEL1611280000,http://identifiers.org/biomodels.db/MODEL1611280000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729099,bqmodel:isDerivedFrom,biomodels.db,biomodels.db:BIOMD0000000033,http://identifiers.org/biomodels.db/BIOMD0000000033,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729099/biomodel.sbml
+211729343,bqbiol:hasProperty,doid,doid:DOID:162,http://identifiers.org/doid/DOID:162,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+211729343,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:10116,http://identifiers.org/taxonomy/10116,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+211729343,bqbiol:isVersionOf,GO,GO:0007173,http://identifiers.org/go/GO:0007173,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+211729343,bqbiol:occursIn,bto,bto:BTO:0001009,http://identifiers.org/bto/BTO:0001009,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+211729343,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000623,http://identifiers.org/biomodels.db/BIOMD0000000623,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+211729343,bqmodel:is,biomodels.db,biomodels.db:MODEL1611280000,http://identifiers.org/biomodels.db/MODEL1611280000,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+211729343,bqmodel:isDerivedFrom,biomodels.db,biomodels.db:BIOMD0000000033,http://identifiers.org/biomodels.db/BIOMD0000000033,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+211729343,bqmodel:isDescribedBy,PubMed,PubMed:19804630,http://identifiers.org/pubmed/19804630,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/211729343/biomodel.sbml
+212135418,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,urn:miriam:mamo:MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135418/biomodel.sbml
+212135418,bqbiol:isVersionOf,GO,GO:0051098,urn:miriam:obo.go:GO%3A0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135418/biomodel.sbml
+212135418,bqmodel:isDescribedBy,DOI,DOI:10.1016/S0955-0674(03)00017-6,urn:miriam:doi:10.1016%2FS0955-0674%2803%2900017-6,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135418/biomodel.sbml
+212135418,bqmodel:isDescribedBy,PubMed,PubMed:12648679,urn:miriam:pubmed:12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135418/biomodel.sbml
+212135465,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,urn:miriam:mamo:MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135465/biomodel.sbml
+212135465,bqbiol:isVersionOf,GO,GO:0051098,urn:miriam:obo.go:GO%3A0051098,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135465/biomodel.sbml
+212135465,bqmodel:isDescribedBy,DOI,DOI:10.1016/S0955-0674(03)00017-6,urn:miriam:doi:10.1016%2FS0955-0674%2803%2900017-6,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135465/biomodel.sbml
+212135465,bqmodel:isDescribedBy,PubMed,PubMed:12648679,urn:miriam:pubmed:12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135465/biomodel.sbml
+212135759,bqbiol:hasProperty,mamo,mamo:MAMO_0000046,urn:miriam:mamo:MAMO_0000046,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135759/biomodel.sbml
+212135759,bqbiol:isVersionOf,GO,GO:0042325,urn:miriam:obo.go:GO%3A0042325,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135759/biomodel.sbml
+212135759,bqmodel:isDescribedBy,DOI,DOI:10.1016/s0955-0674(03)00017-6+,urn:miriam:doi:10.1016%2Fs0955-0674%2803%2900017-6+,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135759/biomodel.sbml
+212135759,bqmodel:isDescribedBy,PubMed,PubMed:12648679,urn:miriam:pubmed:12648679,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/212135759/biomodel.sbml
+222213505,bqbiol:hasPart,GO,GO:0019722,http://identifiers.org/go/GO:0019722,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqbiol:hasPart,GO,GO:0048016,http://identifiers.org/go/GO:0048016,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqbiol:hasTaxon,NCBI Taxonomy,NCBI Taxonomy:10116,http://identifiers.org/taxonomy/10116,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqbiol:occursIn,bto,bto:BTO:0000028,http://identifiers.org/bto/BTO:0000028,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqmodel:is,biomodels.db,biomodels.db:BIOMD0000000058,http://identifiers.org/biomodels.db/BIOMD0000000058,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqmodel:is,biomodels.db,biomodels.db:MODEL9107330008,http://identifiers.org/biomodels.db/MODEL9107330008,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqmodel:is,kegg.pathway,kegg.pathway:map04020,http://identifiers.org/kegg.pathway/map04020,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqmodel:isDerivedFrom,biomodels.db,biomodels.db:MODEL9200487367,http://identifiers.org/biomodels.db/MODEL9200487367,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml
+222213505,bqmodel:isDescribedBy,PubMed,PubMed:12779457,http://identifiers.org/pubmed/12779457,https://vcell-dev.cam.uchc.edu/api/v0/biomodel/222213505/biomodel.sbml

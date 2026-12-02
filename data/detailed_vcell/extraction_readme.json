@@ -1,0 +1,26 @@
+{
+  "Status": "INCOMPLETE (see Model Audit and Model Inventory)",
+  "Extraction time UTC": "2026-12-02T18:59:12+00:00",
+  "Source": "https://vcell-dev.cam.uchc.edu/api/v0",
+  "Selection": "Union of publication-linked models with data, education models, and models owned by CMC, CompCell, or ModelBrick.",
+  "Models selected": 317,
+  "Models attempted": 317,
+  "Status counts": {
+    "ERROR": 81,
+    "PARTIAL": 1,
+    "ok": 235
+  },
+  "Models with publication links": 258,
+  "Directly annotated elements": 209,
+  "Annotation links": 342,
+  "Model-level RDF references": 183,
+  "Scope": "Public models returned by the requested VCell API filters; overlapping collections are deduplicated.",
+  "What counts": "Direct SBML RDF resource links under biological/model/DC qualifiers; SBO terms alone are recorded separately.",
+  "Output directory": "/Users/reeshapatel/software1/Model_Parameters_Analysis/data/detailed_vcell",
+  "Workbook": "detailed_vcell_model_elements_full.xlsx",
+  "Model audit": "model_audit.csv and model_audit.json record each selected model's outcome.",
+  "SBML cache": "/Users/reeshapatel/software1/Model_Parameters_Analysis/data/detailed_vcell/sbml_cache",
+  "Subset requested": false,
+  "Models retried in this run": 83,
+  "Retry scope": "Only prior Model Audit ERROR rows with connection-related errors."
+}
