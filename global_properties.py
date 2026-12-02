@@ -27,7 +27,7 @@ DATABASE_ALIASES = {
     "VCell": "VCDB",
 }
 
-NEUTRAL_COLOR = "#333333"
+NEUTRAL_COLOR = "#7C7B7B"
 
 
 def database_color(database: str, *, light: bool = False) -> str:
