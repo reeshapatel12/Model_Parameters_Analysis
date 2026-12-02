@@ -8,10 +8,11 @@ This directory contains source inventories, intermediate tables, analysis summar
 - [`curated/`](curated/README.md): curated BioModels tables, with separate guides for [`annotations/`](curated/annotations/README.md), [`config/`](curated/config/README.md), [`processed/`](curated/processed/README.md), [`raw/`](curated/raw/README.md), and [`statistics/`](curated/statistics/README.md).
 - [`detailed_cellml/`](detailed_cellml/README.md): detailed CellML annotations, values, units, and audit data.
 - [`detailed_curated/`](detailed_curated/README.md): detailed curated BioModels element and reaction data.
+- [`detailed_vcell/`](detailed_vcell/README.md): detailed VCell SBML annotations, elements, reactions, and linked publications.
 - [`figures/`](figures/README.md): generated annual model and annotation charts.
 - [`jws/`](jws/README.md): JWS inventory, annotation, parameter, and kinetics outputs.
 - [`level1/`](level1/README.md): database inventory counts and model-year distributions.
-- [`level2/`](level2/README.md): per-model metadata and annual model-level annotation coverage.
+- [`level2/`](level2/README.md): per-model metadata, annual model-level annotation coverage, and VCell statistics by saved-date year.
 - [`physiome/`](physiome/README.md): CellML/Physiome data, with guides for [`config/`](physiome/config/README.md), [`processed/`](physiome/processed/README.md), [`raw/`](physiome/raw/README.md), and [`statistics/`](physiome/statistics/README.md).
 - [`vcell/`](vcell/README.md): VCell data, with guides for [`config/`](vcell/config/README.md), [`processed/`](vcell/processed/README.md), [`raw/`](vcell/raw/README.md), and [`statistics/`](vcell/statistics/README.md).
 

@@ -20,10 +20,10 @@ CellML (Physiome),model_level_annotations,1451,2,0.14,1056,0.19,CellML model-lev
 CellML (Physiome),author,1451,104,7.17,1056,9.85,CellML source XML dc:creator metadata,Presence of the requested source-specific author field.
 CellML (Physiome),model_type_metadata,1451,0,0.0,1451,0.0,Physiome model metadata model_type/modeling_approach,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
 CellML (Physiome),type_ODE_or_PDE,1451,0,0.0,1451,0.0,Physiome model metadata model_type/modeling_approach,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
-VCDB (VCell),model_year,214,214,100.0,214,100.0,VCell saved_date in UTC,Model year from the available database date; exact basis is retained per model.
-VCDB (VCell),publication_year,214,158,73.83,214,73.83,"VCell publication, DOI, and PubMed fields",Publication year is reported separately from model upload/creation year.
-VCDB (VCell),publication,214,158,73.83,214,73.83,"VCell publication, DOI, and PubMed fields","At least one publication identifier, title, journal, or citation is present."
-VCDB (VCell),model_level_annotations,214,119,55.61,214,55.61,VCell model metadata annotation field,Only annotations attached to the model itself are counted.
-VCDB (VCell),author,214,158,73.83,214,73.83,VCell model metadata authors field,Presence of the requested source-specific author field.
-VCDB (VCell),model_type_metadata,214,0,0.0,214,0.0,VCell model metadata model_type,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
-VCDB (VCell),type_ODE_or_PDE,214,0,0.0,214,0.0,VCell model metadata model_type,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
+VCDB (VCell),model_year,317,302,95.27,317,95.27,"VCell savedDate converted to UTC; saved timestamp is a date proxy, not a verified original creation date",VCell savedDate is converted to UTC and used as a repository saved-date proxy; it is not guaranteed to be the original model creation date.
+VCDB (VCell),publication_year,317,258,81.39,317,81.39,VCell linked_publications.csv,Publication year is reported separately from model upload/creation year.
+VCDB (VCell),publication,317,258,81.39,317,81.39,VCell linked_publications.csv,"At least one publication identifier, title, journal, or citation is present."
+VCDB (VCell),model_level_annotations,317,31,9.78,236,13.14,Direct model-level RDF references in extracted SBML,Assessed only for models whose SBML was successfully extracted; VCell free-text annotation is reported separately.
+VCDB (VCell),author,317,258,81.39,317,81.39,Authors on linked VCell publications; not verified model creators,Names are linked publication authors; they are not verified VCell model creators.
+VCDB (VCell),model_type_metadata,317,236,74.45,236,100.0,Extracted SBML: Spatial diffusion/advection coefficient => PDE; reaction/rate-rule model without those coefficients => ODE,"Derived from parsed SBML structure, not a VCell-provided type field."
+VCDB (VCell),type_ODE_or_PDE,317,236,74.45,236,100.0,Extracted SBML: Spatial diffusion/advection coefficient => PDE; reaction/rate-rule model without those coefficients => ODE,PDE requires an SBML Spatial diffusion/advection coefficient; ODE requires a reaction or rate rule without such a coefficient. Models without extracted SBML are unassessed.

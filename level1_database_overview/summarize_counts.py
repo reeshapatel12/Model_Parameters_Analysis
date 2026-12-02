@@ -21,6 +21,9 @@ OUTPUT_FIELDS = [
     "annotation_source",
     "models_with_units",
     "models_with_units_pct",
+    "models_assessed_for_units",
+    "models_with_units_pct_of_assessed_models",
+    "unit_assessment_coverage_pct",
     "unit_source",
     "models_with_dcterms_created",
     "models_with_source_view_file_date",
@@ -101,7 +104,17 @@ def main():
         for row in read(DATA / "analysis/annotation_coverage/models_with_annotations_by_database.csv")
     }
     curated = read(DATA / "curated/raw/models_metadata.csv")
-    vcell = read(DATA / "vcell/raw/models_metadata.csv")
+    vcell_dir = DATA / "detailed_vcell"
+    vcell = read(vcell_dir / "model_metadata.csv")
+    vcell_audit = read(vcell_dir / "model_audit.csv")
+    vcell_assessed_ids = {
+        row.get("Model ID", "").strip()
+        for row in vcell_audit
+        if row.get("Status") in {"ok", "PARTIAL"} and row.get("Model ID", "").strip()
+    }
+    vcell_annotated_ids = unique_ids(
+        read(vcell_dir / "annotated_elements.csv"), "Model"
+    )
     physiome = read(DATA / "physiome/raw/models_metadata.csv")
     cellml_source_path = DATA / "physiome/raw/cellml_source_metadata.csv"
     cellml_source_metadata = (
@@ -142,13 +155,21 @@ def main():
             "metadata": vcell,
             "model_key": "model_id",
             "author_key": "authors",
-            "author_source": "data/vcell/raw/models_metadata.csv authors",
-            "parameters": read(DATA / "vcell/raw/parameters_raw.csv"),
-            "parameter_model_key": "model_id",
-            "unit_key": "units",
-            "unit_source": "data/vcell/raw/parameters_raw.csv",
-            "annotation_key": None,
-            "annotation_source": "data/vcell/raw/models_metadata.csv annotation field",
+            "author_source": (
+                "Authors on linked VCell publications; not verified model creators"
+            ),
+            "parameters": read(vcell_dir / "parameters.csv"),
+            "parameter_model_key": "Model",
+            "unit_key": "Units",
+            "unit_source": (
+                "data/detailed_vcell/parameters.csv; assessed SBML models only"
+            ),
+            "annotation_model_ids": vcell_annotated_ids,
+            "annotation_assessed_ids": vcell_assessed_ids,
+            "unit_assessed_ids": vcell_assessed_ids,
+            "annotation_source": (
+                "Directly annotated SBML elements in data/detailed_vcell/annotated_elements.csv"
+            ),
         },
         {
             "database": "BMDB curated",
@@ -199,9 +220,9 @@ def main():
         )
 
         if source["database"] == "VCDB (VCell)":
-            annotation_count = sum(bool(row.get("annotation", "").strip()) for row in metadata)
-            annotation_denominator = total_models
-            annotation_assessed = total_models
+            annotation_count = len(source["annotation_model_ids"] & model_ids)
+            annotation_assessed = len(source["annotation_assessed_ids"] & model_ids)
+            annotation_denominator = annotation_assessed
         else:
             annotation_summary = annotation_summaries.get(source["annotation_key"], {})
             annotation_count = (
@@ -222,6 +243,10 @@ def main():
                 and has_explicit_unit(row.get("units", ""))
             }
         unit_count = len(unit_models & model_ids)
+        unit_assessment_count = (
+            len(source["unit_assessed_ids"] & model_ids)
+            if "unit_assessed_ids" in source else ""
+        )
 
         origin = {
             "BMDB curated": "curated",
@@ -234,7 +259,10 @@ def main():
         )
         if source["database"] == "VCDB (VCell)":
             latest_date = latest_vcell_saved_date(metadata)
-            latest_date_basis = "saved_date (UTC)" if latest_date else ""
+            latest_date_basis = (
+                "VCell savedDate (UTC; saved-date proxy, not verified creation date)"
+                if latest_date else ""
+            )
         elif source["database"] == "JWS" and jws_online:
             latest_date = max(
                 (row.get("model_created_date", "") for row in jws_online
@@ -302,6 +330,13 @@ def main():
             "annotation_source": source["annotation_source"],
             "models_with_units": unit_count,
             "models_with_units_pct": percentage(unit_count, total_models),
+            "models_assessed_for_units": unit_assessment_count,
+            "models_with_units_pct_of_assessed_models": percentage(
+                unit_count, unit_assessment_count
+            ),
+            "unit_assessment_coverage_pct": percentage(
+                unit_assessment_count, total_models
+            ),
             "unit_source": source["unit_source"],
             "models_with_dcterms_created": date_coverage,
             "models_with_source_view_file_date": source_view_date_coverage,
@@ -334,6 +369,9 @@ def main():
             "annotation_source": "not extracted for this origin",
             "models_with_units": "",
             "models_with_units_pct": "",
+            "models_assessed_for_units": "",
+            "models_with_units_pct_of_assessed_models": "",
+            "unit_assessment_coverage_pct": "",
             "unit_source": "not extracted for this origin",
             "models_with_dcterms_created": "",
             "last_dcterms_created": "",
