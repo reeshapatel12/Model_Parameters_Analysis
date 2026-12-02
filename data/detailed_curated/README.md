@@ -54,6 +54,18 @@ The workbook is [`detailed_curated_model_elements_full.xlsx`](detailed_curated_m
 - `Error`: download or extraction error, if any.
 - `SBML source URL`, `Model page URL`: source and repository links.
 
+### `model_structure_counts.csv`
+
+Generated separately by [`extract_curated_structure_counts.py`](../../curated_biomodels/detailed/extract_curated_structure_counts.py) to add curated BioModels species counts without rewriting the existing detailed-curated exports. Run it from the repository root with `python curated_biomodels/detailed/extract_curated_structure_counts.py`.
+
+- `Model`: BioModels identifier.
+- `Total species`, `Total reactions`: counts summed across the parsed SBML documents in the model's OMEX archive.
+- `Download status`: `ok` for complete counts, `PARTIAL` when some archive documents could not be parsed, `NO_SBML` when no SBML document was found, or `CELLML` when the archive contains CellML instead.
+- `SBML files parsed`: archive members included in the counts.
+- `Error`: archive or parser errors, when present.
+
+Use only `ok` rows for complete curated BioModels structure averages. `PARTIAL` rows may contain counts from only some documents.
+
 ### `model_references.csv`
 
 - `Model`: BioModels identifier.
