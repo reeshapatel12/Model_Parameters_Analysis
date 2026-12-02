@@ -72,7 +72,7 @@ python level1_database_overview/summarize_counts.py
 
 The catalog step records BioModels curated, uncurated, and automatically generated records with site submission/modification dates. The creation-date step discovers the current BioModels SBML release archive, streams it once, and extracts curated-model `dcterms:created` values. It also retains each model's site submission date as a separate field so XML creation metadata is not confused with when BioModels first received the model. The summary scripts can run on saved inputs without making network requests.
 
-Outputs are written under `data/level1/`. `database_counts.csv` reports available model, author, annotation, and explicit-unit counts/percentages plus latest-date fields with their date basis. `year_distributions.csv` groups BioModels by curation origin and date basis (`dcterms:created` versus site submission date); it also includes VCell `saved_date` years in UTC. Coverage rows show dated versus total records. Blank values mean the repository does not currently have the required metadata or element extraction for that measure; they should not be read as zero. Unit placeholders such as “not explicitly declared” do not count as declared units. JWS and CellML upload/creation dates are not inferred where the current inventories do not provide them.
+Outputs are written under `data/level1/`. `database_counts.csv` reports available model, author, annotation, and explicit-unit counts/percentages plus latest-date fields with their date basis. VCell summaries use the detailed extraction in `data/detailed_vcell/`; annotation and unit metrics include assessed-model counts and coverage so SBML download failures are not treated as negative results. VCell `savedDate` is converted to a UTC saved-date proxy, not asserted to be the original creation date. `year_distributions.csv` groups BioModels by curation origin and date basis (`dcterms:created` versus site submission date) and includes VCell saved-date years. Blank values mean the repository does not currently have the required metadata or element extraction for that measure; they should not be read as zero. Unit placeholders such as “not explicitly declared” do not count as declared units. JWS and CellML upload/creation dates are not inferred where the current inventories do not provide them.
 
 ## Level 2 model metadata
 
@@ -85,7 +85,7 @@ python level1_database_overview/summarize_counts.py
 python level2_model_metadata/summarize_metadata.py
 ```
 
-The Level 2 script writes `data/level2/model_metadata_by_model.csv`, `metadata_coverage.csv`, and `model_level_annotations_by_year.csv`. Coverage separates model upload/creation year from publication year, and reports publication, model-level annotation, author, and explicit model-type coverage. It classifies ODE/PDE only from explicit type metadata; other type labels and missing values are not inferred. Author sources are source-specific, including BioModels `bibo:authorList`, rather than treating submitters as authors. CellML `dc:creator` values come from the model's source XML and can represent cited publication authors rather than repository submitters. CellML model annotations are joined by source file (not only by exposure/workspace) to avoid assigning one file's annotation to sibling models. Percentages include both total-inventory and assessed denominators where annotation audits cover only part of an inventory. If a source inventory does not expose a field, its count and percentages are blank and `models_assessed` is zero rather than treating unavailable data as a measured zero.
+The Level 2 script writes `data/level2/model_metadata_by_model.csv`, `metadata_coverage.csv`, `model_level_annotations_by_year.csv`, and `vcell_statistics_by_year.csv`. Coverage separates model saved/creation dates from publication years and reports publication, model-level annotation, author, and type coverage. VCell ODE/PDE types are derived from successfully extracted SBML: Spatial diffusion/advection coefficients indicate PDE, while reaction/rate-rule models without those coefficients indicate ODE. Models without SBML are unassessed. VCell `savedDate` is a saved-date proxy, not a confirmed original creation date; linked publication authors are not verified model creators. The annual VCell statistics include model and publication counts, authors, annotation text and direct RDF annotations, explicit units, and ODE/PDE counts, with assessed denominators and coverage. Other databases use their source-specific type labels; missing classifications are not inferred. Author sources are source-specific, including BioModels `bibo:authorList`, rather than treating submitters as authors. CellML `dc:creator` values come from the model's source XML and can represent cited publication authors rather than repository submitters. CellML model annotations are joined by source file (not only by exposure/workspace) to avoid assigning one file's annotation to sibling models. Percentages include both total-inventory and assessed denominators where annotation audits cover only part of an inventory. If a source inventory does not expose a field, its count and percentages are blank and `models_assessed` is zero rather than treating unavailable data as a measured zero.
 
 ## Cross-database publication overlap
 
@@ -144,6 +144,14 @@ python vcell_models/normalize_vcell_params.py
 ```
 
 VCell outputs are isolated under `data/vcell/`: raw parameter and model metadata tables, unit statistics and failed model records under `statistics/`, defaults under `config/`, and normalized parameters under `processed/`. The parameter table contains publication context when the publication endpoint links that model to a publication; broader identifiable fields are kept in `models_metadata.csv`. The extractor detects repeated API pages to avoid looping if the endpoint ignores its `startRow` pagination parameter.
+
+For detailed SBML annotations, reaction kinetics, model references, parameter details, complete element inventories, linked publications, and per-model audit records, run:
+
+```sh
+python vcell_models/detailed/extract_vcell_detailed.py
+```
+
+This writes the detailed workbook and matching CSV/JSON files under `data/detailed_vcell/`. It uses the same five VCell sources as the parameter extractor, deduplicates models selected through multiple sources, and records models that could not be downloaded or parsed. See [`data/detailed_vcell/README.md`](data/detailed_vcell/README.md) for table descriptions and options.
 
 ## Physiome Model Repository
 

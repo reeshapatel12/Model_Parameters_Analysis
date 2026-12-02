@@ -126,20 +126,39 @@ def load_annotation_years(include_jws=True):
 
     annual = defaultdict(lambda: Counter())
     seen_models = set()
+    assessed_models = Counter()
+    dated_models = Counter()
+    dated_assessed_models = Counter()
     for row in records:
         database = row.get("database", "")
         if database not in annotation_series:
-            continue
-
-        year_field = ANNOTATION_YEAR_FIELDS.get(database, "model_year")
-        year = parse_year(row.get(year_field))
-        if year is None:
             continue
 
         model_key = (database, row.get("model_id", ""))
         if model_key in seen_models:
             raise ValueError(f"Duplicate model in annual annotation data: {model_key}")
         seen_models.add(model_key)
+
+        assessment_value = row.get(
+            "model_level_annotation_assessed", ""
+        ).strip().casefold()
+        if assessment_value and assessment_value not in {"true", "false"}:
+            raise ValueError(
+                f"Invalid annotation assessment for {model_key}: "
+                f"{assessment_value!r}"
+            )
+        assessed = assessment_value != "false"
+        if assessed:
+            assessed_models[database] += 1
+
+        year_field = ANNOTATION_YEAR_FIELDS.get(database, "model_year")
+        year = parse_year(row.get(year_field))
+        if year is None:
+            continue
+        dated_models[database] += 1
+        if not assessed:
+            continue
+        dated_assessed_models[database] += 1
 
         annotation_value = row.get("has_model_level_annotation", "").strip().casefold()
         if annotation_value not in {"true", "false"}:
@@ -155,24 +174,39 @@ def load_annotation_years(include_jws=True):
             value for (_, measure), value in annual[database].items()
             if measure == "assessed"
         )
-        if database == "JWS":
-            expected = next(
-                (
-                    int(row["models_with_field"])
-                    for row in coverage_rows
-                    if row.get("database") == "JWS"
-                    and row.get("metadata_field") == "publication_year"
-                ),
-                None,
-            )
-        else:
-            expected = assessed_by_database.get(database)
-        if expected is None:
+        expected_assessed = assessed_by_database.get(database)
+        if expected_assessed is None:
             raise ValueError(f"No annotation-check coverage row found for {database}")
-        if annual_count != expected:
+        if assessed_models[database] != expected_assessed:
             raise ValueError(
-                f"{database} has {annual_count} dated annotation records but "
-                f"coverage reports {expected}; refusing to plot an incomplete annual rate."
+                f"{database} has {assessed_models[database]} per-model annotation "
+                f"assessments but coverage reports {expected_assessed}."
+            )
+        expected_dated_field = (
+            "publication_year" if database == "JWS" else "model_year"
+        )
+        expected_dated = next(
+            (
+                int(row["models_with_field"])
+                for row in coverage_rows
+                if row.get("database") == database
+                and row.get("metadata_field") == expected_dated_field
+            ),
+            None,
+        )
+        if expected_dated is None:
+            raise ValueError(
+                f"No {expected_dated_field} coverage row found for {database}"
+            )
+        if dated_models[database] != expected_dated:
+            raise ValueError(
+                f"{database} has {dated_models[database]} records with a usable "
+                f"year but coverage reports {expected_dated}."
+            )
+        if annual_count != dated_assessed_models[database]:
+            raise ValueError(
+                f"{database} has {annual_count} annual annotation results but "
+                f"{dated_assessed_models[database]} dated assessed models."
             )
 
     return annual

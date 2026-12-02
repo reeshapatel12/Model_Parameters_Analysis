@@ -6,6 +6,8 @@ import xml.etree.ElementTree as ET
 
 from jws_config import RDF_RESOURCE, QUALIFIER_NAMESPACES as QNS
 
+RDF_ABOUT = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}about"
+
 def local(tag):
     return tag.rsplit('}', 1)[-1]
 
@@ -29,6 +31,10 @@ def descendants_under(el, list_name, tag_name):
 
 def cv_id(url):
     """Return standardized collection and accession without assuming annotation equivalence."""
+    if url.startswith('urn:miriam:'):
+        collection, separator, accession = url[len('urn:miriam:'):].partition(':')
+        if separator:
+            url = f'https://identifiers.org/{collection}/{accession}'
     p = urlparse(unquote(url))
     path = p.path.lstrip('/')
     if p.netloc.lower().endswith('identifiers.org'):
@@ -63,7 +69,7 @@ def rdf_links(el):
         prefix = ('bqbiol' if namespace(node.tag) == QNS[0] else
                   'bqmodel' if namespace(node.tag) == QNS[1] else 'dc')
         for item in node.iter():
-            uri = item.attrib.get(RDF_RESOURCE, '')
+            uri = item.attrib.get(RDF_RESOURCE) or item.attrib.get(RDF_ABOUT, '')
             if uri and uri.startswith(('https://', 'http://', 'urn:')):
                 links.add((prefix + ':' + qualifier, uri))
     return sorted(links)
