@@ -57,8 +57,9 @@ CSV_FIELDS = [
 ]
 MODEL_METADATA_FIELDS = [
     "model_id", "source_database", "model_collection", "curated", "model_name",
-    "organism", "authors", "publication_id", "publication_title", "cell_type",
-    "tissue", "disease", "pathway", "modeling_approach", "model_type",
+    "organism", "authors", "publication_id", "publication_title",
+    "publication_year", "publication_year_source", "cell_type", "tissue",
+    "disease", "pathway", "modeling_approach", "model_type",
     "model_format", "workspace_id", "revision_id", "source_file", "exposure_id",
     "repository_url", "encoded_by", "description", "citation",
 ]
@@ -112,6 +113,24 @@ def _first_meta(soup: BeautifulSoup, patterns: tuple[str, ...]) -> str | None:
             return value
     return None
 
+
+def publication_year_from_description(description: str) -> str | None:
+    lowered = description.casefold()
+    markers = (
+        "original publication reference is cited below:",
+        "original publication:",
+    )
+    for marker in markers:
+        start = lowered.find(marker)
+        if start < 0:
+            continue
+        citation = description[start + len(marker):]
+        match = re.search(r"\b(?:18|19|20)\d{2}\b", citation)
+        if match:
+            return match.group(0)
+    return None
+
+
 def _metadata_from_page(exposure_id: str, target: dict[str, Any]) -> dict[str, Any]:
     url = urljoin(BASE_URL, f"/e/{exposure_id}/view")
     soup = BeautifulSoup(get_page(url), "html.parser")
@@ -138,6 +157,7 @@ def _metadata_from_page(exposure_id: str, target: dict[str, Any]) -> dict[str, A
         publication_id = "; ".join(filter(None, [publication_id, f"PMID:{pmid_match.group(1)}"])) or None
     encoded_match = re.search(r"Encoded in CellML by\s+([^\n.]{2,160})", description, re.I)
     encoded_by = _norm_text(encoded_match.group(1)) if encoded_match else None
+    publication_year = publication_year_from_description(description)
     return {
         "model_id": f"PMR:exposure:{exposure_id}",
         "source_database": "Physiome Model Repository",
@@ -148,6 +168,12 @@ def _metadata_from_page(exposure_id: str, target: dict[str, Any]) -> dict[str, A
         "authors": _first_meta(soup, ("author", "creator")),
         "publication_id": publication_id,
         "publication_title": _first_meta(soup, ("citation_title",)),
+        "publication_year": publication_year,
+        "publication_year_source": (
+            "PMR exposure original-publication citation"
+            if publication_year
+            else None
+        ),
         "cell_type": None, "tissue": None, "disease": None, "pathway": None,
         "modeling_approach": None, "model_type": None,
         "model_format": "CellML/FieldML",

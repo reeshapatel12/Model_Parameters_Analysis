@@ -6,6 +6,24 @@ import summarize_metadata as metadata
 
 
 class Level2SummaryTests(unittest.TestCase):
+    def test_cellml_publication_year_prefers_structured_source_annotation(self):
+        self.assertEqual(
+            metadata.cellml_publication_year(
+                {"publication_year": "2000"},
+                {"publication_year": "2012"},
+            ),
+            "2012",
+        )
+
+    def test_cellml_publication_year_falls_back_to_exposure_citation(self):
+        self.assertEqual(
+            metadata.cellml_publication_year(
+                {"publication_year": "2012"},
+                {"publication_year": ""},
+            ),
+            "2012",
+        )
+
     def test_biomodels_model_year_does_not_fall_back_to_site_submission(self):
         year, basis = metadata.biomodels_model_year({
             "dcterms_created": "",

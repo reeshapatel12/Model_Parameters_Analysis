@@ -273,6 +273,13 @@ def model_row(
     }
 
 
+def cellml_publication_year(row, source_metadata):
+    return (
+        source_metadata.get("publication_year", "")
+        or row.get("publication_year", "")
+    )
+
+
 def write_csv(path, fieldnames, rows):
     with path.open("w", newline="", encoding="utf-8") as file:
         writer = csv.DictWriter(
@@ -454,17 +461,19 @@ def build_records():
         publication_ids = row.get("publication_id", "")
         publication_title = row.get("publication_title", "")
         source_file_date = source_metadata.get("source_view_file_date", "")
+        publication_year = cellml_publication_year(row, source_metadata)
         model_year = year_from_date(source_file_date)
         author_list = source_metadata.get("authors", "") or row.get("authors", "")
         model_record = model_row(
             "CellML (Physiome)", model_id,
             year=model_year,
             year_basis="PMR source-view file date" if model_year else "",
-            publication_year=row.get("publication_year", ""),
+            publication_year=publication_year,
             publication_ids=publication_ids,
             publication_title=publication_title,
             has_publication=any(is_present(row.get(key, "")) for key in
-                                ("publication_id", "publication_title", "citation")),
+                                ("publication_id", "publication_title", "citation"))
+                              or is_present(publication_year),
             author_list=author_list,
             author_source="CellML source XML dc:creator metadata",
             annotation_terms=annotation_terms,
@@ -676,7 +685,10 @@ def build_records():
                 if not assessed
             },
             "author_source": "CellML source XML dc:creator metadata",
-            "publication_source": "Physiome model metadata publication_id/title",
+            "publication_source": (
+                "PMR source XML bqs:JournalArticle/dcterms:issued; "
+                "exposure original-publication citation when absent"
+            ),
             "year_source": "PMR source-view file date (workspace revision)",
             "type_source": "Physiome model metadata model_type/modeling_approach",
             "annotation_source": "CellML model-level annotation records",

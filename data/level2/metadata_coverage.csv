@@ -14,7 +14,7 @@ BMDB curated,author,1096,299,27.28,1096,27.28,bibo:authorList extracted from mod
 BMDB curated,model_type_metadata,1096,1095,99.91,1096,99.91,BioModels model_type/modeling_approach metadata,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
 BMDB curated,type_ODE_or_PDE,1096,1017,92.79,1096,92.79,BioModels model_type/modeling_approach metadata,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
 CellML (Physiome),model_year,1451,1056,72.78,1056,100.0,PMR source-view file date (workspace revision),Model year from the available database date; exact basis is retained per model.
-CellML (Physiome),publication_year,1451,0,0.0,1451,0.0,Physiome model metadata publication_id/title,Publication year is reported separately from model upload/creation year.
+CellML (Physiome),publication_year,1451,377,25.98,1451,25.98,PMR source XML bqs:JournalArticle/dcterms:issued; exposure original-publication citation when absent,Publication year is reported separately from model upload/creation year.
 CellML (Physiome),publication,1451,389,26.81,1451,26.81,Physiome model metadata publication_id/title,"At least one publication identifier, title, journal, or citation is present."
 CellML (Physiome),model_level_annotations,1451,2,0.14,1056,0.19,CellML model-level annotation records,Only annotations attached to the model itself are counted.
 CellML (Physiome),author,1451,104,7.17,1056,9.85,CellML source XML dc:creator metadata,Presence of the requested source-specific author field.

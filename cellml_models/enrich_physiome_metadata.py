@@ -1,8 +1,9 @@
-"""Extract author metadata and source-view dates for CellML model files."""
+"""Extract author, publication-year, and source-view metadata for CellML files."""
 from __future__ import annotations
 
 import csv
 import logging
+import re
 import threading
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -34,6 +35,11 @@ OUTPUT_FIELDS = [
     "author_status",
     "author_source_url",
     "author_error",
+    "publication_date",
+    "publication_year",
+    "publication_year_source",
+    "publication_status",
+    "publication_error",
     "source_view_file_date",
     "date_source",
     "date_status",
@@ -43,6 +49,7 @@ OUTPUT_FIELDS = [
 
 DC = "{http://purl.org/dc/elements/1.1/}"
 DCTERMS = "{http://purl.org/dc/terms/}"
+BQS = "{http://www.cellml.org/bqs/1.0#}"
 RDF = "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}"
 VCARD = "{http://www.w3.org/2001/vcard-rdf/3.0#}"
 
@@ -164,6 +171,26 @@ def extract_authors(xml_bytes: bytes) -> list[str]:
     return authors
 
 
+def extract_publication_date(xml_bytes: bytes) -> tuple[str, str]:
+    root = ET.fromstring(xml_bytes)
+    for article in root.iter(BQS + "JournalArticle"):
+        for issued in article.iter(DCTERMS + "issued"):
+            date_node = issued.find(DCTERMS + "W3CDTF")
+            value = " ".join(
+                " ".join(
+                    date_node.itertext()
+                    if date_node is not None
+                    else issued.itertext()
+                ).split()
+            )
+            match = re.fullmatch(
+                r"(\d{4})(?:-\d{2}(?:-\d{2})?)?(?:T.*)?", value
+            )
+            if match:
+                return value, match.group(1)
+    return "", ""
+
+
 def raw_file_url(row: dict[str, str]) -> str:
     path = quote(row["_relative_source_file"], safe="/")
     return (
@@ -172,18 +199,27 @@ def raw_file_url(row: dict[str, str]) -> str:
     )
 
 
-def fetch_authors(row: dict[str, str]) -> dict[str, str]:
+def fetch_source_metadata(row: dict[str, str]) -> dict[str, str]:
     url = raw_file_url(row)
+    publication_source = "CellML source XML bqs:JournalArticle/dcterms:issued"
     try:
         response = session().get(url, timeout=TIMEOUT)
         response.raise_for_status()
         authors = extract_authors(response.content)
+        publication_date, publication_year = extract_publication_date(response.content)
         return {
             "authors": "; ".join(authors),
             "author_source": "CellML source XML dc:creator metadata",
             "author_status": "found" if authors else "no_authors",
             "author_source_url": url,
             "author_error": "",
+            "publication_date": publication_date,
+            "publication_year": publication_year,
+            "publication_year_source": publication_source,
+            "publication_status": (
+                "found" if publication_year else "no_publication_date"
+            ),
+            "publication_error": "",
         }
     except (requests.RequestException, ET.ParseError) as exc:
         log.warning("Could not read CellML source %s: %s", row["model_id"], exc)
@@ -193,6 +229,11 @@ def fetch_authors(row: dict[str, str]) -> dict[str, str]:
             "author_status": "error",
             "author_source_url": url,
             "author_error": str(exc),
+            "publication_date": "",
+            "publication_year": "",
+            "publication_year_source": publication_source,
+            "publication_status": "error",
+            "publication_error": str(exc),
         }
 
 
@@ -217,7 +258,7 @@ def main() -> None:
     existing = read_csv(OUTPUT) if OUTPUT.exists() else []
     records = {row["model_id"]: row for row in existing if row.get("model_id")}
     listing_groups = defaultdict(list)
-    author_models = []
+    source_models = []
 
     for model in models:
         relative_path = relative_source_path(model)
@@ -234,8 +275,12 @@ def main() -> None:
         if record.get("date_status") not in {"found", "not_found"}:
             parent = PurePosixPath(relative_path).parent.as_posix()
             listing_groups[(model["workspace_id"], model["revision_id"], parent)].append(model)
-        if record.get("author_status") not in {"found", "no_authors"}:
-            author_models.append(model)
+        if (
+            record.get("author_status") not in {"found", "no_authors"}
+            or record.get("publication_status")
+            not in {"found", "no_publication_date"}
+        ):
+            source_models.append(model)
 
     if listing_groups:
         with ThreadPoolExecutor(max_workers=WORKERS) as executor:
@@ -253,24 +298,44 @@ def main() -> None:
         write_progress(records)
 
     with ThreadPoolExecutor(max_workers=WORKERS) as executor:
-        futures = {executor.submit(fetch_authors, model): model["model_id"]
-                   for model in author_models}
+        futures = {
+            executor.submit(fetch_source_metadata, model): model["model_id"]
+            for model in source_models
+        }
         for index, future in enumerate(as_completed(futures), start=1):
-            records[futures[future]].update(future.result())
+            record = records[futures[future]]
+            values = future.result()
+            if (
+                values["author_status"] == "error"
+                and record.get("author_status") in {"found", "no_authors"}
+            ):
+                values = {
+                    key: value for key, value in values.items()
+                    if not key.startswith("author") and key != "authors"
+                }
+            record.update(values)
             if index % 50 == 0:
                 write_progress(records)
-                log.info("Read author metadata for %d/%d CellML files",
+                log.info("Read source metadata for %d/%d CellML files",
                          index, len(futures))
     write_progress(records)
 
     dated = sum(bool(row.get("source_view_file_date")) for row in records.values())
     with_authors = sum(bool(row.get("authors")) for row in records.values())
+    with_publication_year = sum(
+        bool(row.get("publication_year")) for row in records.values()
+    )
     date_errors = sum(row.get("date_status") == "error" for row in records.values())
-    author_errors = sum(row.get("author_status") == "error" for row in records.values())
+    source_errors = sum(
+        row.get("publication_status") == "error" for row in records.values()
+    )
     log.info("Wrote %d CellML file records to %s", len(records), OUTPUT)
     log.info("Source-view dates: %d found; listing errors: %d", dated, date_errors)
-    log.info("CellML source authors: %d files with authors; source errors: %d",
-             with_authors, author_errors)
+    log.info(
+        "CellML source authors: %d files; publication years: %d; "
+        "source errors: %d",
+        with_authors, with_publication_year, source_errors,
+    )
 
 
 if __name__ == "__main__":
