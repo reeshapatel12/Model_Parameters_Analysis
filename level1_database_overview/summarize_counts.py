@@ -99,11 +99,19 @@ def percentage(numerator, denominator):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    annotation_summaries = {
-        row["database"]: row
-        for row in read(DATA / "analysis/annotation_coverage/models_with_annotations_by_database.csv")
-    }
     curated = read(DATA / "curated/raw/models_metadata.csv")
+    curated_audit = read(DATA / "detailed_curated/model_inventory.csv")
+    curated_annotation_ids = {
+        row["Model"].strip()
+        for row in curated_audit
+        if row.get("Model", "").strip()
+        and int(row.get("Directly annotated elements") or 0) > 0
+    }
+    curated_assessed_ids = {
+        row["Model"].strip()
+        for row in curated_audit
+        if row.get("Model", "").strip() and row.get("Download status") == "ok"
+    }
     vcell_dir = DATA / "detailed_vcell"
     vcell = read(vcell_dir / "model_metadata.csv")
     vcell_audit = read(vcell_dir / "model_audit.csv")
@@ -125,6 +133,31 @@ def main():
         if row.get("author_status") in {"found", "no_authors"}
     ]
     jws = read(DATA / "jws/model_inventory.csv")
+    jws_annotation_ids = {
+        row["Model"].strip()
+        for row in jws
+        if row.get("Model", "").strip()
+        and int(row.get("Directly annotated elements") or 0) > 0
+    }
+    jws_assessed_ids = {
+        row["Model"].strip()
+        for row in jws
+        if row.get("Model", "").strip() and row.get("Download status") == "ok"
+    }
+    cellml_audit = read(DATA / "detailed_cellml/cellml_model_audit.csv")
+    cellml_elements = read(DATA / "detailed_cellml/cellml_element_inventory.csv")
+    cellml_annotation_ids = {
+        row["Model ID"].strip()
+        for row in cellml_elements
+        if row.get("Model ID", "").strip()
+        and row.get("Is directly annotated", "").casefold() == "true"
+        and row.get("Element type", "").casefold() in {"component", "variable"}
+    }
+    cellml_assessed_ids = {
+        row["Model ID"].strip()
+        for row in cellml_audit
+        if row.get("Model ID", "").strip() and row.get("Status") == "parsed"
+    }
     jws_online_path = DATA / "jws/online_model_metadata.csv"
     jws_online = read(jws_online_path) if jws_online_path.exists() else []
     site_inventory_path = OUT / "biomodels_site_inventory.csv"
@@ -147,7 +180,9 @@ def main():
             "parameter_model_key": "Model",
             "unit_key": "Units",
             "unit_source": "data/jws/parameters.csv",
-            "annotation_key": "JWS",
+            "annotation_model_ids": jws_annotation_ids,
+            "annotation_assessed_ids": jws_assessed_ids,
+            "unit_assessed_ids": jws_assessed_ids,
             "annotation_source": "directly annotated JWS model elements",
         },
         {
@@ -181,7 +216,9 @@ def main():
             "parameter_model_key": "model_id",
             "unit_key": "units",
             "unit_source": "data/curated/raw/parameters_raw.csv",
-            "annotation_key": "Curated BioModels",
+            "annotation_model_ids": curated_annotation_ids,
+            "annotation_assessed_ids": curated_assessed_ids,
+            "unit_assessed_ids": curated_assessed_ids,
             "annotation_source": "directly annotated curated BioModels elements",
         },
         {
@@ -199,8 +236,13 @@ def main():
             "parameter_model_key": "model_id",
             "unit_key": "units",
             "unit_source": "data/physiome/raw/parameters_raw.csv",
-            "annotation_key": "CellML",
-            "annotation_source": "CellML detailed audit; models with annotation links",
+            "annotation_model_ids": cellml_annotation_ids,
+            "annotation_assessed_ids": cellml_assessed_ids,
+            "unit_assessed_ids": cellml_assessed_ids,
+            "annotation_source": (
+                "Directly annotated CellML components and variables in "
+                "data/detailed_cellml/cellml_element_inventory.csv"
+            ),
         },
     ]
 
@@ -219,21 +261,11 @@ def main():
             source["parameters"], source["parameter_model_key"], source["unit_key"]
         )
 
-        if source["database"] == "VCDB (VCell)":
-            annotation_count = len(source["annotation_model_ids"] & model_ids)
-            annotation_assessed = len(source["annotation_assessed_ids"] & model_ids)
-            annotation_denominator = annotation_assessed
-        else:
-            annotation_summary = annotation_summaries.get(source["annotation_key"], {})
-            annotation_count = (
-                int(annotation_summary["models_with_annotations"])
-                if annotation_summary else ""
-            )
-            annotation_denominator = (
-                int(annotation_summary["models_extracted"])
-                if annotation_summary else ""
-            )
-            annotation_assessed = annotation_denominator
+        annotation_models = source["annotation_model_ids"] & model_ids
+        assessed_annotation_models = source["annotation_assessed_ids"] & model_ids
+        annotation_count = len(annotation_models)
+        annotation_assessed = len(assessed_annotation_models | annotation_models)
+        annotation_denominator = annotation_assessed
 
         if source["database"].startswith("CellML"):
             unit_models = {
@@ -244,7 +276,7 @@ def main():
             }
         unit_count = len(unit_models & model_ids)
         unit_assessment_count = (
-            len(source["unit_assessed_ids"] & model_ids)
+            len((source["unit_assessed_ids"] | unit_models) & model_ids)
             if "unit_assessed_ids" in source else ""
         )
 

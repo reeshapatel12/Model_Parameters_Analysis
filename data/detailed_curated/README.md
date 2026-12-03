@@ -56,15 +56,16 @@ The workbook is [`detailed_curated_model_elements_full.xlsx`](detailed_curated_m
 
 ### `model_structure_counts.csv`
 
-Generated separately by [`extract_curated_structure_counts.py`](../../curated_biomodels/detailed/extract_curated_structure_counts.py) to add curated BioModels species counts without rewriting the existing detailed-curated exports. Run it from the repository root with `python curated_biomodels/detailed/extract_curated_structure_counts.py`.
+Generated separately by [`extract_curated_structure_counts.py`](../../curated_biomodels/detailed/extract_curated_structure_counts.py) to add curated BioModels structure counts without rewriting the existing detailed-curated exports. Run it from the repository root with `python curated_biomodels/detailed/extract_curated_structure_counts.py`.
 
 - `Model`: BioModels identifier.
-- `Total species`, `Total reactions`: counts summed across the parsed SBML documents in the model's OMEX archive.
-- `Download status`: `ok` for complete counts, `PARTIAL` when some archive documents could not be parsed, `NO_SBML` when no SBML document was found, or `CELLML` when the archive contains CellML instead.
+- `Total species`, `Total reactions`, `Total compartments`: counts summed across the parsed SBML documents in the model's OMEX archive.
+- `Download status`: structure-count extraction result; `ok` for complete counts, `PARTIAL` when some archive documents could not be parsed, `NO_SBML` when no SBML document was found, or `CELLML` when the archive contains CellML instead.
+- `Compartment status`: whether compartment counts were completely extracted. A failed compartment retry preserves previously extracted species/reaction counts and leaves this field as `ERROR`.
 - `SBML files parsed`: archive members included in the counts.
 - `Error`: archive or parser errors, when present.
 
-Use only `ok` rows for complete curated BioModels structure averages. `PARTIAL` rows may contain counts from only some documents.
+Use only `ok` rows with a numeric compartment count for complete curated BioModels structure and annotation-coverage statistics. `PARTIAL` rows may contain counts from only some documents.
 
 ### `model_references.csv`
 

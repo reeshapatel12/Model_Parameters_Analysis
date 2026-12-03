@@ -26,7 +26,9 @@ FIELDS = [
     "Model",
     "Total species",
     "Total reactions",
+    "Total compartments",
     "Download status",
+    "Compartment status",
     "SBML files parsed",
     "Error",
 ]
@@ -52,7 +54,11 @@ def count_model_documents(
     metadata: dict,
     documents: list[tuple[str, bytes]],
 ) -> tuple[dict[str, int], list[str], list[str]]:
-    totals = Counter({"Total species": 0, "Total reactions": 0})
+    totals = Counter({
+        "Total species": 0,
+        "Total reactions": 0,
+        "Total compartments": 0,
+    })
     parsed_files = []
     errors = []
     for member, xml_bytes in documents:
@@ -66,6 +72,7 @@ def count_model_documents(
             )
             totals["Total species"] += stats["Total species"]
             totals["Total reactions"] += stats["Total reactions"]
+            totals["Total compartments"] += stats["Total compartments"]
             parsed_files.append(member)
         except Exception as exc:
             errors.append(f"{member}: {type(exc).__name__}: {str(exc)[:300]}")
@@ -77,7 +84,9 @@ def extract_model_counts(session, model_id: str, metadata: dict, delay: float) -
         "Model": model_id,
         "Total species": "",
         "Total reactions": "",
+        "Total compartments": "",
         "Download status": "ERROR",
+        "Compartment status": "ERROR",
         "SBML files parsed": "",
         "Error": "",
     }
@@ -86,6 +95,7 @@ def extract_model_counts(session, model_id: str, metadata: dict, delay: float) -
         documents, errors = sbml_documents(archive)
         if not documents:
             result["Download status"] = "CELLML" if cellml_documents(archive) else "NO_SBML"
+            result["Compartment status"] = result["Download status"]
             result["Error"] = "; ".join(errors)
             return result
 
@@ -98,7 +108,9 @@ def extract_model_counts(session, model_id: str, metadata: dict, delay: float) -
         if parsed_files:
             result["Total species"] = str(totals["Total species"])
             result["Total reactions"] = str(totals["Total reactions"])
+            result["Total compartments"] = str(totals["Total compartments"])
             result["Download status"] = "PARTIAL" if errors else "ok"
+            result["Compartment status"] = result["Download status"]
         result["Error"] = "; ".join(errors)
     except Exception as exc:
         result["Error"] = f"{type(exc).__name__}: {str(exc)[:400]}"
@@ -127,21 +139,48 @@ def main() -> int:
 
     for model_id, metadata in models:
         previous = results.get(model_id)
-        if previous and previous["Download status"] == "ok":
+        if (
+            previous
+            and previous["Download status"] == "ok"
+            and all(
+                (previous.get(field) or "").isdigit()
+                for field in ("Total species", "Total reactions", "Total compartments")
+            )
+        ):
             continue
         if inventory_status[model_id] in {"NO_SBML", "CELLML"}:
             results[model_id] = {
                 "Model": model_id,
                 "Total species": "",
                 "Total reactions": "",
+                "Total compartments": "",
                 "Download status": inventory_status[model_id],
+                "Compartment status": "not assessed",
                 "SBML files parsed": "",
                 "Error": "",
             }
         else:
-            results[model_id] = extract_model_counts(
+            extracted = extract_model_counts(
                 session, model_id, metadata, args.delay
             )
+            previous_has_structure_counts = (
+                previous
+                and previous.get("Download status") in {"ok", "PARTIAL"}
+                and all(
+                    (previous.get(field) or "").isdigit()
+                    for field in ("Total species", "Total reactions")
+                )
+            )
+            if extracted["Download status"] == "ERROR" and previous_has_structure_counts:
+                extracted["Total species"] = previous["Total species"]
+                extracted["Total reactions"] = previous["Total reactions"]
+                extracted["Download status"] = previous["Download status"]
+                extracted["SBML files parsed"] = previous.get("SBML files parsed", "")
+                extracted["Error"] = (
+                    "Compartment extraction failed; previous species and reaction "
+                    f"counts retained. {extracted['Error']}"
+                )
+            results[model_id] = extracted
             processed += 1
             if processed % 25 == 0:
                 write_counts(results)
