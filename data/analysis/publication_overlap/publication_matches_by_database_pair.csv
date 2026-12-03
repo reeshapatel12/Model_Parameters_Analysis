@@ -1,4 +1,4 @@
 database_a,database_b,shared_identifier_pairs,exact_title_and_year_pairs,title_review_pairs,near_title_review_pairs,models_in_any_pair
 BMDB curated,JWS,0,740,1,0,685
-BMDB curated,VCDB (VCell),0,22,0,0,27
-JWS,VCDB (VCell),1,5,0,0,8
+BMDB curated,VCDB (VCell),0,27,0,0,34
+JWS,VCDB (VCell),6,6,0,0,10

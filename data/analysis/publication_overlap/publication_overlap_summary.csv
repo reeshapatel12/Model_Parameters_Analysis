@@ -1,6 +1,6 @@
 metric,value,definition
-models_analyzed,3437,Model records in data/level2/model_metadata_by_model.csv; BMDB scope is curated models only.
-models_with_publication_metadata,2168,"Models with a publication title, year, or recognized DOI/PMID/PMCID."
+models_analyzed,3540,Model records in data/level2/model_metadata_by_model.csv; BMDB scope is curated models only.
+models_with_publication_metadata,2268,"Models with a publication title, year, or recognized DOI/PMID/PMCID."
 models_with_publication_metadata::BMDB curated,1096,"Models with title, year, or recognized identifier out of 1096 analyzed records."
 models_with_publication_title::BMDB curated,1096,models with a publication title out of 1096 analyzed records.
 models_with_recognized_publication_identifier::BMDB curated,0,"models with a recognized DOI, PMID, or PMCID out of 1096 analyzed records."
@@ -16,19 +16,19 @@ models_with_publication_title::JWS,524,models with a publication title out of 67
 models_with_recognized_publication_identifier::JWS,520,"models with a recognized DOI, PMID, or PMCID out of 676 analyzed records."
 models_with_publication_year::JWS,524,models with a publication year out of 676 analyzed records.
 pct_with_any_publication_metadata::JWS,77.66,"Percentage of analyzed records with a title, year, or recognized identifier."
-models_with_publication_metadata::VCDB (VCell),158,"Models with title, year, or recognized identifier out of 214 analyzed records."
-models_with_publication_title::VCDB (VCell),158,models with a publication title out of 214 analyzed records.
-models_with_recognized_publication_identifier::VCDB (VCell),158,"models with a recognized DOI, PMID, or PMCID out of 214 analyzed records."
-models_with_publication_year::VCDB (VCell),158,models with a publication year out of 214 analyzed records.
-pct_with_any_publication_metadata::VCDB (VCell),73.83,"Percentage of analyzed records with a title, year, or recognized identifier."
-cross_database_model_pairs_sharing_identifier,1,"Unique cross-database model pairs sharing at least one normalized DOI, PMID, or PMCID."
-models_in_shared_identifier_pairs,2,Unique database/model records participating in a shared-identifier pair.
-shared_identifier_groups,1,Distinct normalized identifier keys linked to models in at least two databases; DOI/PMID/PMCID keys are not merged without a shared identifier.
-shared_doi_groups,1,Shared DOI identifier keys present in at least two databases.
-shared_pmid_groups,0,Shared PMID identifier keys present in at least two databases.
+models_with_publication_metadata::VCDB (VCell),258,"Models with title, year, or recognized identifier out of 317 analyzed records."
+models_with_publication_title::VCDB (VCell),258,models with a publication title out of 317 analyzed records.
+models_with_recognized_publication_identifier::VCDB (VCell),258,"models with a recognized DOI, PMID, or PMCID out of 317 analyzed records."
+models_with_publication_year::VCDB (VCell),258,models with a publication year out of 317 analyzed records.
+pct_with_any_publication_metadata::VCDB (VCell),81.39,"Percentage of analyzed records with a title, year, or recognized identifier."
+cross_database_model_pairs_sharing_identifier,6,"Unique cross-database model pairs sharing at least one normalized DOI, PMID, or PMCID."
+models_in_shared_identifier_pairs,10,Unique database/model records participating in a shared-identifier pair.
+shared_identifier_groups,6,Distinct normalized identifier keys linked to models in at least two databases; DOI/PMID/PMCID keys are not merged without a shared identifier.
+shared_doi_groups,2,Shared DOI identifier keys present in at least two databases.
+shared_pmid_groups,4,Shared PMID identifier keys present in at least two databases.
 shared_pmcid_groups,0,Shared PMCID identifier keys present in at least two databases.
-exact_title_and_year_groups,250,"Distinct normalized publication titles with the same reported year in at least two databases; candidate groups, not confirmed identities."
-cross_database_model_pairs_exact_title_and_year,767,Unique model pairs with exact normalized publication titles and matching non-empty years.
+exact_title_and_year_groups,251,"Distinct normalized publication titles with the same reported year in at least two databases; candidate groups, not confirmed identities."
+cross_database_model_pairs_exact_title_and_year,773,Unique model pairs with exact normalized publication titles and matching non-empty years.
 exact_title_pairs_missing_or_conflicting_year,1,Pairs with identical normalized titles but a missing or conflicting year; manual review recommended.
 near_title_candidate_pairs,0,Pairs with high title-string similarity and compatible reported years; always require manual review.
-all_cross_database_candidate_pairs,768,"Unique model pairs with shared identifiers, exact title evidence, or near-title candidate evidence; not a count of unique publications."
+all_cross_database_candidate_pairs,774,"Unique model pairs with shared identifiers, exact title evidence, or near-title candidate evidence; not a count of unique publications."

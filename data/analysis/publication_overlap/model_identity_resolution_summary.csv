@@ -1,0 +1,25 @@
+metric,value,definition
+source_model_records,3540,All model records included in the comparison.
+publication_candidate_pairs,774,Cross-database pairs requiring identity review.
+review_decisions::different_models_same_publication,0,Rows in the persistent reviewer decision file marked different_models_same_publication.
+candidate_decisions::different_models_same_publication,0,Current publication candidate pairs marked different_models_same_publication.
+review_decisions::different_publications,0,Rows in the persistent reviewer decision file marked different_publications.
+candidate_decisions::different_publications,0,Current publication candidate pairs marked different_publications.
+review_decisions::probable_same_model,134,Rows in the persistent reviewer decision file marked probable_same_model.
+candidate_decisions::probable_same_model,134,Current publication candidate pairs marked probable_same_model.
+review_decisions::same_model,0,Rows in the persistent reviewer decision file marked same_model.
+candidate_decisions::same_model,0,Current publication candidate pairs marked same_model.
+review_decisions::uncertain,0,Rows in the persistent reviewer decision file marked uncertain.
+candidate_decisions::uncertain,0,Current publication candidate pairs marked uncertain.
+review_decisions::unreviewed,640,Rows in the persistent reviewer decision file marked unreviewed.
+candidate_decisions::unreviewed,640,Current publication candidate pairs marked unreviewed.
+confirmed_same_model_groups,0,Connected groups formed only from reviewer-confirmed same_model decisions.
+confirmed_duplicate_records,0,Source records in confirmed groups with more than one database/model record.
+confirmed_duplicate_reductions,0,Records removed from unique-model counts if each confirmed group is counted once.
+probable_same_model_groups,126,Groups provisionally merged by the automatic evidence rule; manual review is still required.
+probable_duplicate_reductions,132,Provisional record reduction if each probable group is treated as one model.
+probable_duplicate_records,258,Source records in provisionally merged groups requiring manual review.
+model_identity_groups,3408,Source records grouped by confirmed and probable identity; other unresolved candidates remain separate.
+groups_with_unresolved_candidates,582,"Groups containing at least one probable, unreviewed, or uncertain candidate requiring review."
+confirmed_groups_without_canonical_selection,0,Confirmed same-model groups awaiting an explicit canonical source record.
+probable_groups_without_canonical_selection,126,Probable groups remain unselected until manually confirmed as same_model.
