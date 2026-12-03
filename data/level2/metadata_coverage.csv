@@ -6,7 +6,7 @@ JWS,model_level_annotations,676,0,0.0,675,0.0,Direct model-level RDF in download
 JWS,author,676,524,77.51,675,77.63,JWS SBML model dcterms:creator; otherwise linked manuscript authors,"SBML model creators are used when present; otherwise the names are authors of the associated publication, not verified uploaders."
 JWS,model_type_metadata,676,247,36.54,676,36.54,JWS inventory Model type; no ODE/PDE labels,"Any non-placeholder model type metadata, including non-ODE/PDE categories."
 JWS,type_ODE_or_PDE,676,0,0.0,676,0.0,JWS inventory Model type; no ODE/PDE labels,Only explicit ODE/PDE labels are classified; no type is inferred from file format.
-BMDB curated,model_year,1096,1096,100.0,1096,100.0,"dcterms:created, then site submission date",Model year from the available database date; exact basis is retained per model.
+BMDB curated,model_year,1096,1057,96.44,1096,96.44,SBML model dcterms:created only; site submission date is not used as a model-year fallback,Models without dcterms:created in SBML are left undated; site submission dates are retained separately.
 BMDB curated,publication_year,1096,1096,100.0,1096,100.0,BioModels publication title/journal metadata,Publication year is reported separately from model upload/creation year.
 BMDB curated,publication,1096,1096,100.0,1096,100.0,BioModels publication title/journal metadata,"At least one publication identifier, title, journal, or citation is present."
 BMDB curated,model_level_annotations,1096,1046,95.44,1096,95.44,Model-level GO/taxonomy/MAMO table,Only annotations attached to the model itself are counted.

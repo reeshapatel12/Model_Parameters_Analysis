@@ -66,8 +66,29 @@ def current_archive_url(session):
 
 def created_from_xml(content):
     root = ET.fromstring(content)
-    for element in root.iter():
-        if element.tag.rsplit("}", 1)[-1] != "created":
+    model = next(
+        (element for element in root if element.tag.rsplit("}", 1)[-1] == "model"),
+        None,
+    )
+    if model is None:
+        return ""
+    annotation = next(
+        (element for element in model if element.tag.rsplit("}", 1)[-1] == "annotation"),
+        None,
+    )
+    if annotation is None:
+        return ""
+
+    date_namespaces = {
+        "http://purl.org/dc/terms/",
+        "http://purl.org/dc/elements/1.1/",
+    }
+    for element in annotation.iter():
+        if element.tag.startswith("{"):
+            namespace, local_name = element.tag[1:].split("}", 1)
+        else:
+            namespace, local_name = "", element.tag
+        if namespace not in date_namespaces or local_name != "created":
             continue
         for child in element.iter():
             if child is element:

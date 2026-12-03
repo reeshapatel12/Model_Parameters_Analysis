@@ -5,7 +5,25 @@ from pathlib import Path
 import summarize_metadata as metadata
 
 
-class VCellLevelSummaryTests(unittest.TestCase):
+class Level2SummaryTests(unittest.TestCase):
+    def test_biomodels_model_year_does_not_fall_back_to_site_submission(self):
+        year, basis = metadata.biomodels_model_year({
+            "dcterms_created": "",
+            "site_submission_date": "2022-05-10T00:00:00Z",
+        })
+
+        self.assertEqual(year, "")
+        self.assertEqual(basis, "")
+
+    def test_biomodels_model_year_uses_dcterms_created(self):
+        year, basis = metadata.biomodels_model_year({
+            "dcterms_created": "2005-02-02T14:56:11Z",
+            "site_submission_date": "2005-09-13T00:00:00Z",
+        })
+
+        self.assertEqual(year, "2005")
+        self.assertEqual(basis, "dcterms:created")
+
     def test_sbml_type_uses_spatial_diffusion_as_pde_evidence(self):
         samples = {
             "ode": (

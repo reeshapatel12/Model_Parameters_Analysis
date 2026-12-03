@@ -1,13 +1,4 @@
 database,year_basis,year,models,models_assessed,models_with_model_level_annotations,annotated_pct,annotated_pct_of_all_models,assessment_coverage_pct
-BMDB curated,BioModels site submissionDate,2006,2,2,2,100.0,100.0,100.0
-BMDB curated,BioModels site submissionDate,2009,1,1,1,100.0,100.0,100.0
-BMDB curated,BioModels site submissionDate,2015,4,4,1,25.0,25.0,100.0
-BMDB curated,BioModels site submissionDate,2016,3,3,2,66.67,66.67,100.0
-BMDB curated,BioModels site submissionDate,2017,1,1,0,0.0,0.0,100.0
-BMDB curated,BioModels site submissionDate,2018,2,2,2,100.0,100.0,100.0
-BMDB curated,BioModels site submissionDate,2022,5,5,4,80.0,80.0,100.0
-BMDB curated,BioModels site submissionDate,2023,11,11,1,9.09,9.09,100.0
-BMDB curated,BioModels site submissionDate,2024,10,10,0,0.0,0.0,100.0
 BMDB curated,dcterms:created,2005,46,46,46,100.0,100.0,100.0
 BMDB curated,dcterms:created,2006,50,50,50,100.0,100.0,100.0
 BMDB curated,dcterms:created,2007,61,61,61,100.0,100.0,100.0

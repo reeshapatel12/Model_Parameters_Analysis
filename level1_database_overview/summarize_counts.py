@@ -312,6 +312,13 @@ def main():
                 "PMR source-view file date (workspace revision)"
                 if latest_date else ""
             )
+        elif source["database"] == "BMDB curated":
+            latest_date = max(
+                (row.get("dcterms_created", "") for row in created_dates
+                 if row.get("dcterms_created", "")),
+                default="",
+            )
+            latest_date_basis = "SBML model dcterms:created" if latest_date else ""
         elif latest_submission:
             latest_date = latest_submission
             latest_date_basis = "BioModels site submissionDate"

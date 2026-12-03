@@ -145,6 +145,11 @@ def year_from_date(value):
     return match.group(1) if match else ""
 
 
+def biomodels_model_year(date_row):
+    year = year_from_date(date_row.get("dcterms_created", ""))
+    return year, "dcterms:created" if year else ""
+
+
 def vcell_saved_year(value):
     try:
         timestamp = int(value)
@@ -320,10 +325,8 @@ def build_records():
     cellml_annotations = read(DATA / "detailed_cellml/cellml_annotations_values.csv")
     jws_references = read(DATA / "jws/model_references.csv")
     date_rows = read(DATA / "level1/bmdb_curated_created_dates.csv", optional=True)
-    site_rows = read(DATA / "level1/biomodels_site_inventory.csv", optional=True)
 
     dates_by_id = {row["model_id"]: row for row in date_rows if row.get("model_id")}
-    site_by_id = {row["model_id"]: row for row in site_rows if row.get("model_id")}
     bmdb_annotation_by_id = {}
     for row in bmdb_annotations:
         terms = [row.get(key, "").strip() for key in ("go", "taxonomy", "mamo")]
@@ -416,15 +419,7 @@ def build_records():
     for row in curated:
         model_id = row.get("model_id", "").strip()
         date_row = dates_by_id.get(model_id, {})
-        site_row = site_by_id.get(model_id, {})
-        created = date_row.get("dcterms_created", "")
-        submission = date_row.get("site_submission_date", "") or site_row.get("site_submission_date", "")
-        year = year_from_date(created) or year_from_date(submission)
-        year_basis = (
-            "dcterms:created" if year_from_date(created)
-            else "BioModels site submissionDate" if year_from_date(submission)
-            else ""
-        )
+        year, year_basis = biomodels_model_year(date_row)
         publication_title = row.get("publication_title", "")
         publication_ids = row.get("publication_id", "")
         if publication_ids.strip() == model_id:
@@ -653,9 +648,18 @@ def build_records():
             "annotation_assessed": len(curated),
             "author_source": "bibo:authorList extracted from model notes",
             "publication_source": "BioModels publication title/journal metadata",
-            "year_source": "dcterms:created, then site submission date",
+            "year_source": (
+                "SBML model dcterms:created only; site submission date is not "
+                "used as a model-year fallback"
+            ),
             "type_source": "BioModels model_type/modeling_approach metadata",
             "annotation_source": "Model-level GO/taxonomy/MAMO table",
+            "field_notes": {
+                "model_year": (
+                    "Models without dcterms:created in the SBML are left "
+                    "undated; site submission dates are retained separately."
+                ),
+            },
         },
         "CellML (Physiome)": {
             "model_count": len(cellml),
