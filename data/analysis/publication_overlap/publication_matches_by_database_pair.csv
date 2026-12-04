@@ -1,4 +1,7 @@
-database_a,database_b,shared_identifier_pairs,exact_title_and_year_pairs,title_review_pairs,near_title_review_pairs,models_in_any_pair
-BMDB curated,JWS,0,740,1,0,685
-BMDB curated,VCDB (VCell),0,27,0,0,34
-JWS,VCDB (VCell),6,6,0,0,10
+database_a,database_b,total_candidate_pairs,shared_identifier_pairs,exact_title_and_year_pairs,title_review_pairs,description_title_mention_pairs,model_name_token_overlap_pairs,reaction_signature_overlap_pairs,near_title_review_pairs,models_in_any_pair
+BMDB curated,CellML (Physiome),1279,0,41,3,139,1228,0,1,624
+BMDB curated,JWS,7468,196,740,1,612,1232,6712,0,1297
+BMDB curated,VCDB (VCell),882,0,27,0,6,590,297,0,472
+CellML (Physiome),JWS,338,81,32,0,106,301,0,0,159
+CellML (Physiome),VCDB (VCell),154,10,2,0,8,150,0,0,156
+JWS,VCDB (VCell),198,6,6,0,0,11,188,0,110

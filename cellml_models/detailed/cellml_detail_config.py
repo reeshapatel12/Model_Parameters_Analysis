@@ -9,10 +9,11 @@ BASE_URL = "https://models.physiomeproject.org"
 WORKBOOK_NAME = "cellml_annotated_models_with_values_units_full.xlsx"
 
 ANNOTATION_HEADERS = [
-    "CellML model", "Annotated model element", "Element type", "Database",
-    "Database ID", "Annotation link", "Annotation relation", "Numerical value",
-    "CellML units", "Value status", "Biological interpretation",
-    "Value resolution / caution", "Annotation source", "Numerical value evidence",
+    "Model ID", "CellML model", "Annotated model element", "Element type",
+    "Database", "Database ID", "Annotation link", "Annotation relation",
+    "Numerical value", "CellML units", "Value status",
+    "Biological interpretation", "Value resolution / caution",
+    "Annotation source", "Numerical value evidence",
 ]
 QUANTIFIED_HEADERS = [
     "CellML model", "Element", "Numerical value", "CellML units",

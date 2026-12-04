@@ -1,0 +1,4204 @@
+{
+  "total_publications": 1024,
+  "cross_database_publications": 245,
+  "publication_details": [
+    {
+      "title": "A quantitative comparison of Calvin-Benson cycle models.",
+      "model_count": 23,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000383",
+        "BioModels (Curated):BIOMD0000000384",
+        "BioModels (Curated):BIOMD0000000385",
+        "BioModels (Curated):BIOMD0000000386",
+        "BioModels (Curated):BIOMD0000000387",
+        "BioModels (Curated):BIOMD0000000388",
+        "BioModels (Curated):BIOMD0000000389",
+        "BioModels (Curated):BIOMD0000000390",
+        "BioModels (Curated):BIOMD0000000391",
+        "BioModels (Curated):BIOMD0000000392",
+        "BioModels (Curated):BIOMD0000000393",
+        "JWS Online:arnold1",
+        "JWS Online:arnold10",
+        "JWS Online:arnold10-2",
+        "JWS Online:arnold11",
+        "JWS Online:arnold2",
+        "JWS Online:arnold3",
+        "JWS Online:arnold4",
+        "JWS Online:arnold5",
+        "JWS Online:arnold6",
+        "JWS Online:arnold7",
+        "JWS Online:arnold8",
+        "JWS Online:arnold9"
+      ],
+      "authors": [
+        "Anne A"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Sniffers, buzzers, toggles and blinkers: dynamics of regulatory and signaling pathways in the cell.",
+      "model_count": 14,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000306",
+        "BioModels (Curated):BIOMD0000000307",
+        "BioModels (Curated):BIOMD0000000308",
+        "BioModels (Curated):BIOMD0000000309",
+        "BioModels (Curated):BIOMD0000000310",
+        "BioModels (Curated):BIOMD0000000311",
+        "BioModels (Curated):BIOMD0000000312",
+        "JWS Online:tyson10",
+        "JWS Online:tyson11",
+        "JWS Online:tyson12",
+        "JWS Online:tyson13",
+        "JWS Online:tyson14",
+        "JWS Online:tyson8",
+        "JWS Online:tyson9"
+      ],
+      "authors": [
+        "John J T"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Asymmetric positive feedback loops reliably control biological responses.",
+      "model_count": 10,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000417",
+        "BioModels (Curated):BIOMD0000000418",
+        "BioModels (Curated):BIOMD0000000419",
+        "BioModels (Curated):BIOMD0000000420",
+        "BioModels (Curated):BIOMD0000000421",
+        "JWS Online:ratushny1",
+        "JWS Online:ratushny2",
+        "JWS Online:ratushny3",
+        "JWS Online:ratushny4",
+        "JWS Online:ratushny5"
+      ],
+      "authors": [
+        "Alexander V R"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Oscillations in MAPK cascade triggered by two distinct designs of coupled positive and negative feed",
+      "model_count": 10,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000440",
+        "BioModels (Curated):BIOMD0000000441",
+        "BioModels (Curated):BIOMD0000000442",
+        "BioModels (Curated):BIOMD0000000443",
+        "BioModels (Curated):BIOMD0000000444",
+        "JWS Online:sarma5",
+        "JWS Online:sarma6",
+        "JWS Online:sarma7",
+        "JWS Online:sarma8",
+        "JWS Online:sarma9"
+      ],
+      "authors": [
+        "Uddipan S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Handling uncertainty in dynamic models: the pentose phosphate pathway in Trypanosoma brucei.",
+      "model_count": 10,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000510",
+        "BioModels (Curated):BIOMD0000000511",
+        "BioModels (Curated):BIOMD0000000513",
+        "BioModels (Curated):BIOMD0000000514",
+        "BioModels (Curated):BIOMD0000000515",
+        "BioModels (Curated):BIOMD0000000516",
+        "JWS Online:kerkhovena",
+        "JWS Online:kerkhovenaa",
+        "JWS Online:kerkhovenc",
+        "JWS Online:kerkhovencc"
+      ],
+      "authors": [
+        "Eduard J K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "In silico modeling of shear-stress-induced nitric oxide production in endothelial cells through syst",
+      "model_count": 9,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000464",
+        "BioModels (Curated):BIOMD0000000465",
+        "BioModels (Curated):BIOMD0000000466",
+        "BioModels (Curated):BIOMD0000000467",
+        "BioModels (Curated):BIOMD0000000468",
+        "JWS Online:koo1",
+        "JWS Online:koo2",
+        "JWS Online:koo3",
+        "JWS Online:koo4"
+      ],
+      "authors": [
+        "Andrew K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Toward a detailed computational model for the mammalian circadian clock.",
+      "model_count": 8,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000073",
+        "BioModels (Curated):BIOMD0000000074",
+        "BioModels (Curated):BIOMD0000000078",
+        "BioModels (Curated):BIOMD0000000083",
+        "JWS Online:leloup2",
+        "JWS Online:leloup3",
+        "JWS Online:leloup4",
+        "JWS Online:leloup5"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Oscillations and variability in the p53 system.",
+      "model_count": 8,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000154",
+        "BioModels (Curated):BIOMD0000000155",
+        "BioModels (Curated):BIOMD0000000156",
+        "BioModels (Curated):BIOMD0000000157",
+        "BioModels (Curated):BIOMD0000000158",
+        "BioModels (Curated):BIOMD0000000159",
+        "JWS Online:zatorskyc",
+        "JWS Online:zatorskye"
+      ],
+      "authors": [
+        "Naama G"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Different designs of kinase-phosphatase interactions and phosphatase sequestration shapes the robust",
+      "model_count": 8,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000430",
+        "BioModels (Curated):BIOMD0000000431",
+        "BioModels (Curated):BIOMD0000000432",
+        "BioModels (Curated):BIOMD0000000433",
+        "JWS Online:sarma1",
+        "JWS Online:sarma2",
+        "JWS Online:sarma3",
+        "JWS Online:sarma4"
+      ],
+      "authors": [
+        "Uddipan S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Adaptively biased sequential importance sampling for rare events in reaction networks with compariso",
+      "model_count": 8,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000484",
+        "BioModels (Curated):BIOMD0000000485",
+        "BioModels (Curated):BIOMD0000000486",
+        "BioModels (Curated):BIOMD0000000487",
+        "JWS Online:cao1",
+        "JWS Online:cao2",
+        "JWS Online:cao3",
+        "JWS Online:cao4"
+      ],
+      "authors": [
+        "Youfang C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Intra- and interdimeric caspase-8 self-cleavage controls strength and timing of CD95-induced apoptos",
+      "model_count": 8,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000523",
+        "BioModels (Curated):BIOMD0000000524",
+        "BioModels (Curated):BIOMD0000000525",
+        "BioModels (Curated):BIOMD0000000526",
+        "JWS Online:kallenberger1",
+        "JWS Online:kallenberger2",
+        "JWS Online:kallenberger3",
+        "JWS Online:kallenberger4"
+      ],
+      "authors": [
+        "Stefan M K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Complex intracellular calcium oscillations. A theoretical exploration of possible mechanisms.",
+      "model_count": 6,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000043",
+        "BioModels (Curated):BIOMD0000000044",
+        "BioModels (Curated):BIOMD0000000045",
+        "JWS Online:borghans1",
+        "JWS Online:borghans2",
+        "JWS Online:borghans3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A novel computational model of the circadian clock in Arabidopsis that incorporates PRR7 and PRR9.",
+      "model_count": 6,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000095",
+        "BioModels (Curated):BIOMD0000000096",
+        "BioModels (Curated):BIOMD0000000097",
+        "JWS Online:zeilinger1",
+        "JWS Online:zeilinger2",
+        "JWS Online:zeilinger3"
+      ],
+      "authors": [
+        "Melanie N Z"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Systems analysis of iron metabolism: the network of iron pools and fluxes.",
+      "model_count": 6,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000259",
+        "BioModels (Curated):BIOMD0000000260",
+        "BioModels (Curated):BIOMD0000000261",
+        "JWS Online:tiago1",
+        "JWS Online:tiago2",
+        "JWS Online:tiago3"
+      ],
+      "authors": [
+        "Tiago J S L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A revisit to the one form kinetic model of prothrombinase.",
+      "model_count": 6,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000357",
+        "BioModels (Curated):BIOMD0000000363",
+        "BioModels (Curated):BIOMD0000000364",
+        "JWS Online:lee2",
+        "JWS Online:lee3",
+        "JWS Online:lee4"
+      ],
+      "authors": [
+        "Chang J"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Tissue factor pathway inhibitor: a possible mechanism of action.",
+      "model_count": 6,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000359",
+        "BioModels (Curated):BIOMD0000000360",
+        "BioModels (Curated):BIOMD0000000361",
+        "JWS Online:panteleev1",
+        "JWS Online:panteleev2",
+        "JWS Online:panteleev3"
+      ],
+      "authors": [
+        "Mikhail A P"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Metabolic Control Analysis: Rereading Reder",
+      "model_count": 6,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000454",
+        "BioModels (Curated):BIOMD0000000455",
+        "BioModels (Curated):BIOMD0000000456",
+        "JWS Online:smallbone20",
+        "JWS Online:smallbone21",
+        "JWS Online:smallbone22"
+      ],
+      "authors": [
+        "Kieran S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Proteolysis of beta-galactosidase following SigmaB activation in Bacillus subtilis.",
+      "model_count": 6,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000459",
+        "BioModels (Curated):BIOMD0000000460",
+        "BioModels (Curated):BIOMD0000000461",
+        "JWS Online:liebal1",
+        "JWS Online:liebal2",
+        "JWS Online:liebal3"
+      ],
+      "authors": [
+        "Ulf W L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Model of influenza A virus infection: dynamics of viral antagonism and innate immune response.",
+      "model_count": 5,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000528",
+        "BioModels (Curated):BIOMD0000000529",
+        "BioModels (Curated):BIOMD0000000889",
+        "JWS Online:fribourg1",
+        "JWS Online:fribourg2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A minimal cascade model for the mitotic oscillator involving cyclin and cdc2 kinase.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000003",
+        "BioModels (Curated):BIOMD0000000004",
+        "JWS Online:goldbeter2",
+        "JWS Online:goldbeter3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Modeling the cell division cycle: cdc2 and cyclin interactions.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000005",
+        "BioModels (Curated):BIOMD0000000006",
+        "JWS Online:tyson2",
+        "JWS Online:tyson3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Scaffold proteins may biphasically affect the levels of mitogen-activated protein kinase signaling a",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000011",
+        "BioModels (Curated):BIOMD0000000014",
+        "JWS Online:levchenko1",
+        "JWS Online:levchenko2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Control mechanism of JAK/STAT signal transduction pathway.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000093",
+        "BioModels (Curated):BIOMD0000000094",
+        "JWS Online:yamada1",
+        "JWS Online:yamada2"
+      ],
+      "authors": [
+        "Satoshi Y"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mathematical modeling identifies inhibitors of apoptosis as mediators of positive feedback and bista",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000102",
+        "BioModels (Curated):BIOMD0000000103",
+        "JWS Online:legewie1",
+        "JWS Online:legewie2"
+      ],
+      "authors": [
+        "Stefan L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Hormone-induced calcium oscillations in liver cells can be explained by a simple one pool model.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000114",
+        "BioModels (Curated):BIOMD0000000115",
+        "JWS Online:somogyi1",
+        "JWS Online:somogyi2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "NFAT and NFkappaB activation in T lymphocytes: a model of differential activation of gene expression",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000122",
+        "BioModels (Curated):BIOMD0000000123",
+        "JWS Online:fisher1",
+        "JWS Online:fisher2"
+      ],
+      "authors": [
+        "Wayne G F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The IkappaB-NF-kappaB signaling module: temporal control and selective gene activation.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000139",
+        "BioModels (Curated):BIOMD0000000140",
+        "JWS Online:hoffmann1",
+        "JWS Online:hoffmann2"
+      ],
+      "authors": [
+        "Alexander H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "DARPP-32 is a robust integrator of dopamine and glutamate signals.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000152",
+        "BioModels (Curated):BIOMD0000000153",
+        "JWS Online:fernandez1",
+        "JWS Online:fernandez2"
+      ],
+      "authors": [
+        "Eric F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Increased glycolytic flux as an outcome of whole-genome duplication in yeast.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000176",
+        "BioModels (Curated):BIOMD0000000177",
+        "JWS Online:conant1",
+        "JWS Online:conant2"
+      ],
+      "authors": [
+        "Gavin C C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Onset dynamics of type A botulinum neurotoxin-induced paralysis.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000178",
+        "BioModels (Curated):BIOMD0000000267",
+        "JWS Online:lebeda1",
+        "JWS Online:lebeda2"
+      ],
+      "authors": [
+        "Frank J L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Interlinked mutual inhibitory positive feedbacks induce robust cellular memory effects.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000179",
+        "BioModels (Curated):BIOMD0000000180",
+        "JWS Online:kim3",
+        "JWS Online:kim4"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "In-silico modeling of the mitotic spindle assembly checkpoint.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000186",
+        "BioModels (Curated):BIOMD0000000187",
+        "JWS Online:ibrahim1",
+        "JWS Online:ibrahim2"
+      ],
+      "authors": [
+        "Bashar I"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Regulation of the eukaryotic cell cycle: molecular antagonism, hysteresis, and irreversible transiti",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000195",
+        "JWS Online:tyson4",
+        "JWS Online:tyson5",
+        "JWS Online:tyson7"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Isoform switching facilitates period control in the Neurospora crassa circadian clock.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000214",
+        "BioModels (Curated):BIOMD0000000295",
+        "JWS Online:akman1",
+        "JWS Online:akman2"
+      ],
+      "authors": [
+        "Ozgur E A"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Ligand-specific c-Fos expression emerges from the spatiotemporal control of ErbB network dynamics.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000250",
+        "BioModels (Curated):BIOMD0000000251",
+        "JWS Online:nakakuki1",
+        "JWS Online:nakakuki2"
+      ],
+      "authors": [
+        "Takashi N"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Decoupling of receptor and downstream signals in the Akt pathway by its low-pass filter characterist",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000262",
+        "BioModels (Curated):BIOMD0000000263",
+        "BioModels (Curated):BIOMD0000000264",
+        "JWS Online:fujita"
+      ],
+      "authors": [
+        "Kazuhiro A F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Covering a broad dynamic range: information processing at the erythropoietin receptor.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000271",
+        "BioModels (Curated):BIOMD0000000272",
+        "JWS Online:becker1",
+        "JWS Online:becker2"
+      ],
+      "authors": [
+        "Verena B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Self-tolerance and autoimmunity in a regulatory T cell model.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000289",
+        "BioModels (Curated):BIOMD0000000290",
+        "JWS Online:alexander1",
+        "JWS Online:alexander2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Dynamic mathematical modeling of IL13-induced signaling in Hodgkin and primary mediastinal B-cell ly",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000313",
+        "BioModels (Curated):BIOMD0000000314",
+        "JWS Online:raia1",
+        "JWS Online:raia2"
+      ],
+      "authors": [
+        "Valentina R"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Modelling thrombin generation in human ovarian follicular fluid.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000332",
+        "BioModels (Curated):BIOMD0000000333",
+        "JWS Online:bungay1",
+        "JWS Online:bungay2"
+      ],
+      "authors": [
+        "Sharene D B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Division of labor by dual feedback regulators controls JAK2/STAT5 signaling over broad ligand range.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000347",
+        "BioModels (Curated):BIOMD0000000861",
+        "JWS Online:bachmann",
+        "JWS Online:bachmann2"
+      ],
+      "authors": [
+        "Julie B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The auxin signalling network translates dynamic input into robust patterning at the shoot apex.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000351",
+        "BioModels (Curated):BIOMD0000000352",
+        "JWS Online:vernoux1",
+        "JWS Online:vernoux2"
+      ],
+      "authors": [
+        "Teva V"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Root gravitropism is regulated by a transient lateral auxin gradient controlled by a tipping-point m",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000413",
+        "BioModels (Curated):BIOMD0000000414",
+        "JWS Online:band1",
+        "JWS Online:band2"
+      ],
+      "authors": [
+        "Leah R B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Modeling of the MAPK machinery activation in response to various abiotic and biotic stresses in plan",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000491",
+        "BioModels (Curated):BIOMD0000000492",
+        "JWS Online:pathak1",
+        "JWS Online:pathak2"
+      ],
+      "authors": [
+        "Rajesh K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Reconstruction of insulin signal flow from phosphoproteome and metabolome data.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000540",
+        "BioModels (Curated):BIOMD0000000541",
+        "JWS Online:yugi1",
+        "JWS Online:yugi2"
+      ],
+      "authors": [
+        "Katsuyuki Y"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Elucidating the crosstalk mechanism between IFN-gamma and IL-6 via mathematical modelling.",
+      "model_count": 4,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000543",
+        "BioModels (Curated):BIOMD0000000544",
+        "JWS Online:qi1",
+        "JWS Online:qi2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A kinetic mechanism for nicotinic acetylcholine receptors based on multiple allosteric transitions.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000001",
+        "BioModels (Curated):BIOMD0000000002",
+        "JWS Online:edelstein1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Computational modeling of the dynamics of the MAP kinase cascade activated by surface and internaliz",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000019",
+        "JWS Online:schoeberl",
+        "JWS Online:schoeberl1"
+      ],
+      "authors": [
+        "Birgit S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamic modeling of the central carbon metabolism of Escherichia coli.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000051",
+        "JWS Online:chassagnole2",
+        "JWS Online:chassagnole4"
+      ],
+      "authors": [
+        "Christophe C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Control of the threonine-synthesis pathway in Escherichia coli: a theoretical and experimental appro",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000066",
+        "JWS Online:chassagnole1",
+        "JWS Online:chassagnole3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A molecular network that produces spontaneous oscillations in excitable cells of Dictyostelium.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000099",
+        "JWS Online:laub",
+        "JWS Online:laub1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Modeling and analysis of calcium signaling events leading to long-term depression in cerebellar Purk",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "VCell",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000162",
+        "VCell:12522025",
+        "VCell:17326658"
+      ],
+      "authors": [
+        "Nicholas H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "STAT module can function as a biphasic amplitude filter.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000167",
+        "JWS Online:mayya",
+        "JWS Online:mayya1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A modelling approach to quantify dynamic crosstalk between the pheromone and the starvation pathway ",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000237",
+        "JWS Online:schaber",
+        "JWS Online:schaber1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "How yeast cells synchronize their glycolytic oscillations: a perturbation analytic treatment.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000254",
+        "JWS Online:bier1",
+        "JWS Online:bier2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Restriction point control of the mammalian cell cycle via the cyclin E/Cdk2:p27 complex.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000265",
+        "JWS Online:conradie",
+        "JWS Online:conradie2"
+      ],
+      "authors": [
+        "Riaan C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Network motifs in the transcriptional regulation network of Escherichia coli.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000316",
+        "BioModels (Curated):BIOMD0000000317",
+        "JWS Online:shenorr1"
+      ],
+      "authors": [
+        "Shai S S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Synthetic in vitro transcriptional oscillators.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000322",
+        "BioModels (Curated):BIOMD0000000323",
+        "JWS Online:kim5"
+      ],
+      "authors": [
+        "Jongmin K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Downregulation of PP2A(Cdc55) phosphatase by separase initiates mitotic exit in budding yeast.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000409",
+        "BioModels (Curated):BIOMD0000000953",
+        "JWS Online:queralt1"
+      ],
+      "authors": [
+        "Ethel Q"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Investigating interventions in Alzheimer's disease with computer simulation models.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000488",
+        "BioModels (Curated):BIOMD0000000634",
+        "JWS Online:proctor1"
+      ],
+      "authors": [
+        "Carole J P"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The choline-leakage hypothesis for the loss of acetylcholine in Alzheimer's disease.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000553",
+        "JWS Online:ehrenstein1",
+        "JWS Online:ehrenstein2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Fighting a virus with a virus: a dynamic model for HIV-1 therapy.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000707",
+        "JWS Online:revilla1",
+        "JWS Online:revilla2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Dynamics of HIV infection of CD4+ T cells.",
+      "model_count": 3,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000874",
+        "JWS Online:perelson2",
+        "JWS Online:perelson3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A theory for controlling cell cycle dynamics using a reversibly binding inhibitor.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000008",
+        "JWS Online:gardner1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Negative feedback and ultrasensitivity can bring about oscillations in the mitogen-activated protein",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000010",
+        "JWS Online:kholodenko2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A synthetic oscillatory network of transcriptional regulators.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000012",
+        "JWS Online:elowitz1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Mathematical models of purine metabolism in man.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000015",
+        "JWS Online:curto1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A model for circadian oscillations in the Drosophila period protein (PER).",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000016",
+        "JWS Online:goldbeter5"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Metabolic engineering of lactic acid bacteria, the combined approach: kinetic modelling, metabolic c",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000017",
+        "JWS Online:hoefnagel1"
+      ],
+      "authors": [
+        "Marcel H N H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A quantitative description of membrane current and its application to conduction and excitation in n",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000020",
+        "JWS Online:hodgkin"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Chaos and birhythmicity in a model for circadian oscillations of the PER and TIM proteins in drosoph",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000021",
+        "JWS Online:leloup1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Robust oscillations within the interlocked feedback model of Drosophila circadian rhythm.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000022",
+        "JWS Online:ueda1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Analysis of sucrose accumulation in the sugar cane culm on the basis of in vitro kinetic data.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000023",
+        "JWS Online:rohwer1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A mathematical model for the intracellular circadian rhythm generator.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000024",
+        "JWS Online:scheper1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Modelling the dynamics of the yeast pheromone pathway.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000032",
+        "JWS Online:kofahl1"
+      ],
+      "authors": [
+        "Bente K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mechanisms of noise-resistance in genetic oscillators.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000035",
+        "JWS Online:vilar1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A simple model of circadian rhythms based on dimerization and proteolysis of PER and TIM.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000036",
+        "JWS Online:tyson6"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Theory of time-resolved somatic complementation and its use to explore the sporulation control netwo",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000037",
+        "JWS Online:marwan1"
+      ],
+      "authors": [
+        "Wolfgang M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Understanding glucose transport by the bacterial phosphoenolpyruvate:glycose phosphotransferase syst",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000038",
+        "JWS Online:rohwer2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Complex calcium oscillations and the role of mitochondria and cytosolic proteins.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000039",
+        "JWS Online:marhl"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Creatine kinase in energy metabolic signaling in muscle",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000041",
+        "JWS Online:kongas1"
+      ],
+      "authors": [
+        "Kongas O"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Sustained oscillations in glycolysis: an experimental and theoretical study of chaotic and complex p",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000042",
+        "JWS Online:nielsen"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Mechanism of protection of peroxidase activity by oscillatory dynamics.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000046",
+        "JWS Online:olsen"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A minimal generic model of bacteria-induced intracellular Ca2+ oscillations in epithelial cells.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000047",
+        "JWS Online:oxhamre"
+      ],
+      "authors": [
+        "Camilla O"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Kinetic modelling of Amadori N-(1-deoxy-D-fructos-1-yl)-glycine degradation pathways. Part II--kinet",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000050",
+        "JWS Online:martins1"
+      ],
+      "authors": [
+        "Sara I F S M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Kinetic modeling of reactions in heated monosaccharide-casein systems.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000052",
+        "JWS Online:brands1"
+      ],
+      "authors": [
+        "Carline M J B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A quantitative model of the generation of N(epsilon)-(carboxymethyl)lysine in the Maillard reaction ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000053",
+        "JWS Online:ferreira1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A possible role of adenylate metabolism in human erythrocytes: simple mathematical model.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000054",
+        "JWS Online:ataullahkhanov1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Extension of a genetic network model by iterative experimentation and mathematical analysis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000055",
+        "JWS Online:locke1"
+      ],
+      "authors": [
+        "James C W L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A bifurcation analysis of two coupled calcium oscillators.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000058",
+        "JWS Online:bindschadler1"
+      ],
+      "authors": [
+        "Michael B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Modeling of Ca2+ flux in pancreatic beta-cells: role of the plasma membrane and intracellular stores",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000059",
+        "JWS Online:fridlyand1"
+      ],
+      "authors": [
+        "Leonid E F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Ryanodine receptor adaptation and Ca2+(-)induced Ca2+ release-dependent Ca2+ oscillations.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000060",
+        "JWS Online:keizer1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Dynamic model of Escherichia coli tryptophan operon shows an optimal structural design.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000062",
+        "JWS Online:bhartiya1"
+      ],
+      "authors": [
+        "Sharad B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Can yeast glycolysis be understood in terms of in vitro kinetics of the constituent enzymes? Testing",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000064",
+        "JWS Online:teusink"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Feedback regulation in the lactose operon: a mathematical modeling study and comparison with experim",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000065",
+        "JWS Online:yildirim1"
+      ],
+      "authors": [
+        "Necmettin Y"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A synthetic gene-metabolic oscillator.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000067",
+        "JWS Online:fung1"
+      ],
+      "authors": [
+        "Eileen F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A kinetic model of the branch-point between the methionine and threonine biosynthesis pathways in Ar",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000068",
+        "JWS Online:curien1"
+      ],
+      "authors": [
+        "Gilles C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Bistable switching and excitable behaviour in the activation of Src at mitosis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000069",
+        "JWS Online:fuss1"
+      ],
+      "authors": [
+        "Hendrik F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The principle of flux minimization and its application to estimate stationary fluxes in metabolic ne",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000070",
+        "JWS Online:holzhutter"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Roles of triosephosphate isomerase and aerobic metabolism in Trypanosoma brucei.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000071",
+        "JWS Online:bakker1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Metabolic control analysis of glycerol synthesis in Saccharomyces cerevisiae.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000076",
+        "JWS Online:cronwright1"
+      ],
+      "authors": [
+        "Garth R C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A mathematical model quantifying GnRH-induced LH secretion from gonadotropes.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000077",
+        "JWS Online:blum1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A model for the dynamics of human weight cycling.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000079",
+        "JWS Online:goldbeter6"
+      ],
+      "authors": [
+        "Albert G"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Rapid kinetics of alpha 2-adrenergic inhibition of adenylate cyclase. Evidence for a distal rate-lim",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000080",
+        "JWS Online:thomsen2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Principles behind the multifarious control of signal transduction. ERK phosphorylation and kinase/ph",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000084",
+        "JWS Online:hornberg1"
+      ],
+      "authors": [
+        "Jorrit J H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Computational modeling reveals how interplay between components of a GTPase-cycle module regulates s",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000086",
+        "JWS Online:bornheimer1"
+      ],
+      "authors": [
+        "Scott J B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Ca2+ -independent phospholipase A2-dependent sustained Rho-kinase activation exhibits all-or-none re",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000088",
+        "JWS Online:maeda1"
+      ],
+      "authors": [
+        "Akio M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mathematical analysis of a mechanism for autonomous metabolic oscillations in continuous culture of ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000090",
+        "JWS Online:wolf1"
+      ],
+      "authors": [
+        "Jana W"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Kinetics of intra- and intermolecular zymogen activation with formation of an enzyme-zymogen complex",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000092",
+        "JWS Online:fuentes1"
+      ],
+      "authors": [
+        "Matilde E"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Minimal model for signal-induced Ca2+ oscillations and for their frequency encoding through protein ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000098",
+        "JWS Online:goldbeter4"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Signal processing in the TGF-beta superfamily ligand-receptor network.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000101",
+        "JWS Online:vilar2"
+      ],
+      "authors": [
+        "Jose M G V"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Prediction of temporal gene expression. Metabolic opimization by re-distribution of enzyme activitie",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000104",
+        "JWS Online:klipp1"
+      ],
+      "authors": [
+        "Edda K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamic simulations on the arachidonic acid metabolic network.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000106",
+        "JWS Online:yang"
+      ],
+      "authors": [
+        "Kun Y"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Numerical analysis of a comprehensive model of M-phase control in Xenopus oocyte extracts and intact",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000107",
+        "JWS Online:novak1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Alternative pathways as mechanism for the negative effects associated with overexpression of superox",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000108",
+        "JWS Online:kowald1"
+      ],
+      "authors": [
+        "Axel K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Systems theory of Smad signalling.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000112",
+        "JWS Online:clarke1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Protein phosphorylation driven by intracellular calcium oscillations: a kinetic analysis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000113",
+        "JWS Online:dupont2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Signal-induced Ca2+ oscillations: properties of a model based on Ca(2+)-induced Ca2+ release.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000117",
+        "JWS Online:dupont1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Feedback control of T-cell receptor activation.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000120",
+        "JWS Online:chan1"
+      ],
+      "authors": [
+        "Cliburn C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Cellular consequences of HERG mutations in the long QT syndrome: precursors to sudden cardiac death.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000121",
+        "JWS Online:clancy1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Diethyl pyrocarbonate, a histidine-modifying agent, directly stimulates activity of ATP-sensitive po",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000124",
+        "JWS Online:wu1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A theoretical framework for specificity in cell signaling.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000125",
+        "JWS Online:komarova2"
+      ],
+      "authors": [
+        "Natalia L K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Na(+) channel mutation that causes both Brugada and long-QT syndrome phenotypes: a simulation study ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000126",
+        "JWS Online:clancy2"
+      ],
+      "authors": [
+        "Colleen E C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Endothelin action on pituitary lactotrophs: one receptor, many GTP-binding proteins.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000128",
+        "JWS Online:bertram1"
+      ],
+      "authors": [
+        "Richard B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamical modeling of syncytial mitotic cycles in Drosophila embryos.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000144",
+        "JWS Online:calzone1"
+      ],
+      "authors": [
+        "Laurence C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A quantitative kinetic model for ATP-induced intracellular Ca2+ oscillations.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000145",
+        "JWS Online:wang"
+      ],
+      "authors": [
+        "Jinhui W"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A computational model on the modulation of mitogen-activated protein kinase (MAPK) and Akt pathways ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000146",
+        "JWS Online:hatakeyama1"
+      ],
+      "authors": [
+        "Mariko H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A homeostatic model of IkappaB metabolism to control constitutive NF-kappaB activity.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000147",
+        "JWS Online:odea1"
+      ],
+      "authors": [
+        "Ellen L O"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mathematical model predicts a critical role for osteoclast autocrine regulation in the control of bo",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000148",
+        "JWS Online:komarova1"
+      ],
+      "authors": [
+        "Svetlana V K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A hidden oncogenic positive feedback loop caused by crosstalk between Wnt and ERK pathways.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000149",
+        "JWS Online:kim2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Kinetic mechanism of activation of the Cdk2/cyclin A complex. Key role of the C-lobe of the Cdk.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000150",
+        "JWS Online:morris1"
+      ],
+      "authors": [
+        "May C M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Modelling of circadian rhythms in Drosophila incorporating the interlocked PER/TIM and VRI/PDP1 feed",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000160",
+        "JWS Online:xie1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Compartment-specific feedback loop and regulated trafficking can result in sustained activation of R",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "VCell",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000161",
+        "VCell:18894555"
+      ],
+      "authors": [
+        "Narat J E"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Constraint-based modeling and kinetic analysis of the Smad dependent TGF-beta signaling pathway.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000163",
+        "JWS Online:zi1"
+      ],
+      "authors": [
+        "Zhike Z"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A theoretical study on activation of transcription factor modulated by intracellular Ca2+ oscillatio",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000166",
+        "JWS Online:zhu1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A model of cell cycle behavior dominated by kinetics of a pathway stimulated by growth factors.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000168",
+        "JWS Online:obeyesekere1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "The kinetic origins of the restriction point in the mammalian cell cycle.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000169",
+        "JWS Online:aguda1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Modeling feedback loops of the Mammalian circadian oscillator.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000170",
+        "JWS Online:weimann1"
+      ],
+      "authors": [
+        "Sabine B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A model for circadian rhythms in Drosophila incorporating the formation of a complex between the PER",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000171",
+        "JWS Online:leloup6"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Schemes of flux control in a model of Saccharomyces cerevisiae glycolysis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000172",
+        "JWS Online:pritchard1"
+      ],
+      "authors": [
+        "Leighton P"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Membrane identity and GTPase cascades regulated by toggle and cut-out switches.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000174",
+        "JWS Online:delcontezerail1"
+      ],
+      "authors": [
+        "Perla D"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Cell shape and negative links in regulatory motifs together control spatial information flow in sign",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000182",
+        "JWS Online:neves1"
+      ],
+      "authors": [
+        "Susana R N"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A mathematical model of spontaneous calcium(II) oscillations in astrocytes.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000184",
+        "JWS Online:lavrentovich1"
+      ],
+      "authors": [
+        "Maxim L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "In silico analysis of arginine catabolism as a source of nitric oxide or polyamines in endothelial c",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000191",
+        "JWS Online:montanez1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Characterization of Ran-driven cargo transport and the RanGTPase system by kinetic measurements and ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000192",
+        "JWS Online:gorlich1"
+      ],
+      "authors": [
+        "Dirk G"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "In silico study of kinetochore control, amplification, and inhibition effects in MCC assembly.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000193",
+        "JWS Online:ibrahim3"
+      ],
+      "authors": [
+        "Bashar I"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mad2 binding is not sufficient for complete Cdc20 sequestering in mitotic transition control (an in ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000194",
+        "JWS Online:ibrahim4"
+      ],
+      "authors": [
+        "Bashar I"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Data-based mathematical modeling of vectorial transport across double-transfected polarized cells.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000197",
+        "JWS Online:bartholome1"
+      ],
+      "authors": [
+        "Kilian B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A kinetic simulation model that describes catalysis and regulation in nitric-oxide synthase.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000199",
+        "JWS Online:santolini1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Computer analysis of the binding reactions leading to a transmembrane receptor-linked multiprotein c",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000200",
+        "JWS Online:bray1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Modeling the segmentation clock as a network of coupled oscillations in the Notch, Wnt and FGF signa",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000201",
+        "JWS Online:goldbeter7"
+      ],
+      "authors": [
+        "Albert G"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamic simulation of the effect of calcium-release activated calcium channel on cytoplasmic Ca2+ os",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000202",
+        "JWS Online:chen3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Simulation of the regulation of EGFR endocytosis and EGFR-ERK signaling by endophilin-mediated RhoA-",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000205",
+        "JWS Online:ung1"
+      ],
+      "authors": [
+        "Choong Y"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Transduction of intracellular and intercellular dynamics in yeast glycolytic oscillations.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000206",
+        "JWS Online:wolf"
+      ],
+      "authors": [
+        "Jana W"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Alternating oscillations and chaos in a model of two coupled biochemical oscillators driving success",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000207",
+        "JWS Online:romond1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Experimental and in silico analyses of glycolytic flux control in bloodstream form Trypanosoma bruce",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000211",
+        "JWS Online:albert1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Understanding the regulation of aspartate metabolism using a model based on measured kinetic paramet",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000212",
+        "JWS Online:curien2"
+      ],
+      "authors": [
+        "Gilles C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Minimum criteria for DNA damage-induced phase advances in circadian rhythms.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000216",
+        "JWS Online:hong1"
+      ],
+      "authors": [
+        "Christian I H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The multifarious short-term regulation of ammonium assimilation of Escherichia coli: dissection usin",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000217",
+        "JWS Online:bruggeman1"
+      ],
+      "authors": [
+        "Frank J B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Systems-level interactions between insulin-EGF networks amplify mitogenic signaling.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000223",
+        "JWS Online:borisov1"
+      ],
+      "authors": [
+        "Nikolay B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Quantifying robustness of biochemical network models.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000229",
+        "JWS Online:ma"
+      ],
+      "authors": [
+        "Lan M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Sensitivity analysis of parameters controlling oscillatory signalling in the NF-kappaB pathway: the ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000230",
+        "JWS Online:ihekwaba1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Mitochondrial energetic metabolism: a simplified model of TCA cycle with ATP production.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000232",
+        "JWS Online:nazaret1"
+      ],
+      "authors": [
+        "Christine N"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The smallest chemical reaction system with bistability.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000233",
+        "JWS Online:wilhelm1"
+      ],
+      "authors": [
+        "Thomas W"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Monte Carlo analysis of an ODE Model of the Sea Urchin Endomesoderm Network.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000235",
+        "JWS Online:kuhn1"
+      ],
+      "authors": [
+        "Clemens K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A kinetic core model of the glucose-stimulated insulin secretion network of pancreatic beta cells.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000239",
+        "JWS Online:jiang1"
+      ],
+      "authors": [
+        "Nan J"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Transient heterogeneity in extracellular protease production by Bacillus subtilis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000240",
+        "JWS Online:veening1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Theoretical and experimental evidence for hysteresis in cell proliferation.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000242",
+        "JWS Online:bai1"
+      ],
+      "authors": [
+        "Shaochun B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamics within the CD95 death-inducing signaling complex decide life and death of cells.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000243",
+        "JWS Online:neumann1"
+      ],
+      "authors": [
+        "Leo N"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamic rerouting of the carbohydrate flux is key to counteracting oxidative stress.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000247",
+        "JWS Online:ralser1"
+      ],
+      "authors": [
+        "Markus R"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The danger of metabolic pathways with turbo design.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000253",
+        "JWS Online:teusink2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Systems analysis of effector caspase activation and its control by X-linked inhibitor of apoptosis p",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000256",
+        "JWS Online:rehm1"
+      ],
+      "authors": [
+        "Markus R"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A simple self-maintaining metabolic system: robustness, autocatalysis, bistability.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000257",
+        "JWS Online:piedrafita1"
+      ],
+      "authors": [
+        "Gabriel P"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Biochemical and genomic regulation of the trehalose cycle in yeast: review of observations and canon",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000266",
+        "JWS Online:voit1"
+      ],
+      "authors": [
+        "Eberhard O V"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A mathematical model of glutathione metabolism.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000268",
+        "JWS Online:reed"
+      ],
+      "authors": [
+        "Michael C R"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Modelling and experimental analysis of hormonal crosstalk in Arabidopsis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000269",
+        "JWS Online:liu1"
+      ],
+      "authors": [
+        "Junli L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Theoretical and experimental analysis links isoform-specific ERK signalling to cell fate decisions.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000270",
+        "JWS Online:schilling1"
+      ],
+      "authors": [
+        "Marcel S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Sharp developmental thresholds defined through bistability by antagonistic gradients of retinoic aci",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000275",
+        "JWS Online:goldbeter8"
+      ],
+      "authors": [
+        "Albert G"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Metabolic control mechanisms. 5. A solution for the equations representing interaction between glyco",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000281",
+        "JWS Online:chance1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "The mechanism of catalase action. II. Electric analog computer studies.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000282",
+        "JWS Online:chance2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "The kinetics of the enzyme-substrate compound of peroxidase. 1943.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000283",
+        "JWS Online:chance3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "METAMOD: software for steady-state modelling and control analysis of metabolic pathways on the BBC m",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000284",
+        "JWS Online:hofmeyr1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Experimental and computational analysis of polyglutamine-mediated cytotoxicity.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000285",
+        "JWS Online:tang1"
+      ],
+      "authors": [
+        "Matthew Y T"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Feedback between p21 and reactive oxygen production is necessary for cell senescence.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000287",
+        "JWS Online:passos1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "PI3K-dependent cross-talk interactions converge with Ras as quantifiable inputs integrated by Erk.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000288",
+        "JWS Online:wang3"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Photosynthetic oscillations and the interdependence of photophosphorylation and electron transport a",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000292",
+        "JWS Online:rovers1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A synthetic Escherichia coli predator-prey ecosystem.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000296",
+        "JWS Online:balagadde1"
+      ],
+      "authors": [
+        "Frederick K B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mathematical model of the morphogenesis checkpoint in budding yeast.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000297",
+        "JWS Online:ciliberto"
+      ],
+      "authors": [
+        "Andrea C"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Synthetic gene networks that count.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000301",
+        "JWS Online:friedland1"
+      ],
+      "authors": [
+        "Ari E F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A computational and experimental study of the regulatory mechanisms of the complement system.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000303",
+        "JWS Online:liu2"
+      ],
+      "authors": [
+        "Bing L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A simple kinetic model describes the processivity of myosin-v.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000305",
+        "JWS Online:kolmeisky1"
+      ],
+      "authors": [
+        "Anatoly B K"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Programming an in vitro DNA oscillator using a molecular networking strategy.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000315",
+        "JWS Online:montagne1"
+      ],
+      "authors": [
+        "Kevin M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A bistable Rb-E2F switch underlies the restriction point.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000318",
+        "JWS Online:yao1"
+      ],
+      "authors": [
+        "Guang Y"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Birhythmicity, chaos, and other patterns of temporal self-organization in a multiply regulated bioch",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000319",
+        "JWS Online:decroly1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Synthetic conversion of a graded receptor signal into a tunable, reversible switch.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000325",
+        "JWS Online:palini1"
+      ],
+      "authors": [
+        "Santhosh P"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A systems biology approach to dynamic modeling and inter-subject variability of statin pharmacokinet",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000328",
+        "JWS Online:bucher1"
+      ],
+      "authors": [
+        "Joachim B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Switching from simple to complex oscillations in calcium signaling.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000329",
+        "JWS Online:kummer1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A mathematical model of lipid-mediated thrombin generation.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000334",
+        "JWS Online:bungay3"
+      ],
+      "authors": [
+        "Sharene D B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A model for the stoichiometric regulation of blood coagulation.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000335",
+        "JWS Online:hockin1"
+      ],
+      "authors": [
+        "Matthew F H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Cooperation and competition in the evolution of ATP-producing pathways.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000337",
+        "JWS Online:pfeiffer1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "The significance of circulating factor IXa in blood.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000362",
+        "JWS Online:butenas1"
+      ],
+      "authors": [
+        "Saulius B"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A model describing the inactivation of factor Va by APC: bond cleavage, fragment dissociation, and p",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000365",
+        "JWS Online:hockin2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Qualitative properties and stabilizability of a model for blood thrombin formation",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000366",
+        "JWS Online:orfao1"
+      ],
+      "authors": [
+        "Cunha O"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Meal simulation model of the glucose-insulin system.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000379",
+        "JWS Online:dallaman1"
+      ],
+      "authors": [
+        "Chiara D"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Building a kinetic model of trehalose biosynthesis in Saccharomyces cerevisiae.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000380",
+        "JWS Online:smallbone19"
+      ],
+      "authors": [
+        "Kieran S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Thermodynamically consistent model calibration in chemical kinetics.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000399",
+        "JWS Online:jenkinson1"
+      ],
+      "authors": [
+        "Garrett J"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Computer simulation of the phosphorylation cascade controlling bacterial chemotaxis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000404",
+        "JWS Online:bray2"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Overexpression limits of fission yeast cell-cycle regulators in vivo and in silico.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000406",
+        "JWS Online:moriya1"
+      ],
+      "authors": [
+        "Hisao M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Heterogeneity reduces sensitivity of cell death for TNF-stimuli.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000407",
+        "JWS Online:schliemann1"
+      ],
+      "authors": [
+        "Monica S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamics and feedback loops in the transforming growth factor \u03b2 signaling pathway.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000410",
+        "JWS Online:wegner1"
+      ],
+      "authors": [
+        "Katja W"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Reduction of off-flavor generation in soybean homogenates: a mathematical model.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000415",
+        "JWS Online:mellor1"
+      ],
+      "authors": [
+        "Nathan M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The influence of cytokinin-auxin cross-regulation on cell-fate determination in Arabidopsis thaliana",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000416",
+        "JWS Online:muraro1"
+      ],
+      "authors": [
+        "Daniele M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mathematical modeling elucidates the role of transcriptional feedback in gibberellin signaling.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000422",
+        "JWS Online:middleton1"
+      ],
+      "authors": [
+        "Alistair M M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Mechanistic explanations for counter-intuitive phosphorylation dynamics of the insulin receptor and ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000423",
+        "JWS Online:nyman3"
+      ],
+      "authors": [
+        "Elin N"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Systems biology reveals new strategies for personalizing cancer medicine and confirms the role of PT",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000424",
+        "JWS Online:faratian1"
+      ],
+      "authors": [
+        "Dana F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The inoculum effect and band-pass bacterial response to periodic antibiotic treatment.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000425",
+        "JWS Online:tan1"
+      ],
+      "authors": [
+        "Cheemeng T"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Computational modeling of the metabolic States regulated by the kinase akt.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000426",
+        "JWS Online:mosca1"
+      ],
+      "authors": [
+        "Ettore M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A whole-body mathematical model of cholesterol metabolism and its age-associated dysregulation.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000434",
+        "JWS Online:mcauley1"
+      ],
+      "authors": [
+        "Mark T M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "On the role of lateral stabilization during early patterning in the pancreas.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000435",
+        "JWS Online:deback1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Characterization of a quorum sensing device for synthetic biology design: Experimental and modeling ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000438",
+        "JWS Online:saeidi1"
+      ],
+      "authors": [
+        "Nazanin S",
+        "Chueh L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Kinetic modeling of metabolic pathways: application to serine biosynthesis.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000458",
+        "JWS Online:smallbone23"
+      ],
+      "authors": [
+        "Kieran S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Modeling the intracellular dynamics of influenza virus replication to understand the control of vira",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000463",
+        "JWS Online:heldt1"
+      ],
+      "authors": [
+        "Frank S H"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "In vivo and in silico analysis of PCNA ubiquitylation in the activation of the Post Replication Repa",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000475",
+        "JWS Online:amara1"
+      ],
+      "authors": [
+        "Flavio A"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Immune signal transduction in leishmaniasis from natural to artificial systems: role of feedback loo",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000477",
+        "JWS Online:mol1"
+      ],
+      "authors": [
+        "Milsee M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A computational model of lipopolysaccharide-induced nuclear factor kappa B activation: a key signall",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000489",
+        "JWS Online:sharp1"
+      ],
+      "authors": [
+        "Gemma C S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Systems pharmacology models can be used to understand complex pharmacokinetic-pharmacodynamic behavi",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000490",
+        "JWS Online:demin1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "A mathematical model of the human menstrual cycle for the administration of GnRH analogues.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000494",
+        "JWS Online:roblitz1"
+      ],
+      "authors": [
+        "Susanna R"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Kinetic modelling of phospholipid synthesis in Plasmodium knowlesi unravels crucial steps and relati",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000495",
+        "JWS Online:sen1-2"
+      ],
+      "authors": [
+        "Partho S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A systems pharmacology perspective on the clinical development of Fatty Acid amide hydrolase inhibit",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000512",
+        "JWS Online:benson1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "Core genetic module: the mixed feedback loop.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000539",
+        "JWS Online:francois1"
+      ],
+      "authors": [
+        "Paul F"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Quantifying the early immune response and adaptive immune response kinetics in mice infected with in",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000546",
+        "JWS Online:miao2"
+      ],
+      "authors": [
+        "Hongyu M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Feedback motif for the pathogenesis of Parkinson's disease.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000558",
+        "JWS Online:cloutier1"
+      ],
+      "authors": [],
+      "repositories": []
+    },
+    {
+      "title": "In silico modeling of the effects of alpha-synuclein oligomerization on dopaminergic neuronal homeos",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000559",
+        "JWS Online:ouzounoglou1"
+      ],
+      "authors": [
+        "Eleftherios O"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "The zigzag model of plant-microbe interactions: is it time to move on?",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000563",
+        "JWS Online:pritchart1"
+      ],
+      "authors": [
+        "Leighton P"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Network balance via CRY signalling controls the Arabidopsis circadian clock over ambient temperature",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000564",
+        "JWS Online:gould1"
+      ],
+      "authors": [
+        "Peter D G"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A kinetic model for curcumin production in Escherichia coli.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000565",
+        "JWS Online:machado1"
+      ],
+      "authors": [
+        "Daniel M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Computer-aided rational design of the phosphotransferase system for enhanced glucose uptake in Esche",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000571",
+        "JWS Online:nishio1"
+      ],
+      "authors": [
+        "Yousuke N"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "HEPNet: A Knowledge Base Model of Human Energy Pool Network for Predicting the Energy Availability S",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000579",
+        "JWS Online:sengupta1"
+      ],
+      "authors": [
+        "Abhishek S"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "A dynamic network model of mTOR signaling reveals TSC-independent mTORC2 regulation.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000581",
+        "JWS Online:dallepezze1"
+      ],
+      "authors": [
+        "Piero D"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Dynamic modelling of pathways to cellular senescence reveals strategies for targeted interventions.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000582",
+        "JWS Online:dallepezze2"
+      ],
+      "authors": [
+        "Piero D"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Systems Modeling of Interactions between Mucosal Immunity and the Gut Microbiome during Clostridium ",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000583",
+        "JWS Online:leber1"
+      ],
+      "authors": [
+        "Andrew L"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Regulatory dynamics of network architecture and function in tristable genetic circuit of Leishmania:",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000584",
+        "JWS Online:mandlik1"
+      ],
+      "authors": [
+        "Vineetha M"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Infection dynamics in HIV-specific CD4 T cells: does a CD4 T cell boost benefit the host or the viru",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000663",
+        "JWS Online:wodarz3"
+      ],
+      "authors": [
+        "Dominik W"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Advice from a systems-biology model of the corona epidemics.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000000988",
+        "JWS Online:westerhoff1"
+      ],
+      "authors": [
+        "Hans V W"
+      ],
+      "repositories": []
+    },
+    {
+      "title": "Analysis of a generic model of eukaryotic cell-cycle regulation.",
+      "model_count": 2,
+      "database_count": 2,
+      "databases": [
+        "JWS Online",
+        "BioModels (Curated)"
+      ],
+      "model_list": [
+        "BioModels (Curated):BIOMD0000001044",
+        "JWS Online:attila"
+      ],
+      "authors": [
+        "Attila C"
+      ],
+      "repositories": []
+    }
+  ]
+}

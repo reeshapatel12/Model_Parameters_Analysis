@@ -5,11 +5,21 @@ from collections import Counter
 from pathlib import Path
 
 from identify_cross_database_publication_matches import (
+    add_description_title_matches,
+    add_identifier_matches,
+    add_model_name_token_matches,
+    add_reaction_signature_matches,
     automatic_model_identity_assessment,
     build_identity_groups,
+    extract_description_reference,
+    extract_publication_identifiers,
     ensure_identity_decisions,
     make_identity_summary,
+    make_database_pair_summary,
     multiset_jaccard_pct,
+    normalize_title,
+    normalize_year,
+    publication_title_from_description_reference,
 )
 
 
@@ -83,8 +93,8 @@ class IdentityReviewTests(unittest.TestCase):
             {"methods": {"exact_title_and_year"}},
         )
 
-        self.assertEqual(assessment, "")
-        self.assertEqual(rationale, "")
+        self.assertEqual(assessment, "potentially_similar")
+        self.assertIn("not proof", rationale)
 
         record_b = automatic_evidence_record()
         record_b["model_structure_evidence"] = (
@@ -96,13 +106,183 @@ class IdentityReviewTests(unittest.TestCase):
             record_b,
             {"methods": {"exact_title_and_year"}},
         )
-        self.assertEqual(assessment, "")
+        self.assertEqual(assessment, "potentially_similar")
 
         record_b = automatic_evidence_record()
         assessment, _ = automatic_model_identity_assessment(
             record_a, record_b, {"methods": set()}
         )
         self.assertEqual(assessment, "")
+
+    def test_description_citation_supplies_title_year_and_identifiers(self):
+        description = (
+            "Original paper reference is cited below: "
+            "'Quantification of Short Term Signaling by the Epidermal Growth Factor "
+            "Receptor', Boris N. Kholodenko, 1999. Journal of Biological Chemistry. "
+            "DOI: 10.1000/example. PMID: 12345678"
+        )
+        reference = extract_description_reference(description)
+
+        self.assertIn("Kholodenko", reference)
+        self.assertEqual(
+            publication_title_from_description_reference(reference),
+            "Quantification of Short Term Signaling by the Epidermal Growth Factor Receptor",
+        )
+        self.assertEqual(normalize_year(reference), "1999")
+        self.assertEqual(
+            extract_publication_identifiers(description),
+            {("DOI", "10.1000/example"), ("PMID", "12345678")},
+        )
+        self.assertEqual(
+            publication_title_from_description_reference(
+                "Reconstruction of the action potential of ventricular myocardial fibres, "
+                "Beeler, G.W. and Reuter, H. 1977, Journal of Physiology"
+            ),
+            "Reconstruction of the action potential of ventricular myocardial fibres",
+        )
+        self.assertEqual(
+            publication_title_from_description_reference(
+                "Two compartment model of diazepam biotransformation in an organotypical "
+                "culture of primary human hepatocytes, Ali Acikgoz et al, 2009, "
+                "Toxicology and applied pharmacology"
+            ),
+            "Two compartment model of diazepam biotransformation in an organotypical "
+            "culture of primary human hepatocytes",
+        )
+
+    def test_description_title_mention_adds_review_candidate(self):
+        title = "A sufficiently long publication title about signaling"
+        records = [
+            {
+                "database": "BMDB curated",
+                "model_id": "b1",
+                "publication_title": title,
+                "normalized_title": normalize_title(title),
+                "description_text": "",
+            },
+            {
+                "database": "CellML (Physiome)",
+                "model_id": "c1",
+                "publication_title": "",
+                "normalized_title": "",
+                "description_text": normalize_title(
+                    f"Model description cites {title}."
+                ),
+            },
+        ]
+        evidence = {}
+
+        add_description_title_matches(records, evidence)
+
+        pair_evidence = next(iter(evidence.values()))
+        self.assertIn("description_title_mention", pair_evidence["methods"])
+        self.assertIn(title, next(iter(pair_evidence["description_title_evidence"])))
+
+    def test_description_identifiers_are_labeled_as_citation_evidence(self):
+        identifier = ("PMID", "12345678")
+        records = [
+            {
+                "database": "BMDB curated",
+                "identifiers": {identifier},
+                "description_identifiers": set(),
+            },
+            {
+                "database": "CellML (Physiome)",
+                "identifiers": {identifier},
+                "description_identifiers": {identifier},
+            },
+        ]
+        evidence = {}
+
+        add_identifier_matches(records, evidence)
+
+        methods = next(iter(evidence.values()))["methods"]
+        self.assertIn("shared_identifier", methods)
+        self.assertIn("description_reference_identifier", methods)
+
+    def test_name_and_reaction_overlaps_are_flagged_as_weak_candidates(self):
+        signature = (("a",), ("b",), ())
+        records = [
+            {
+                "database": "BMDB curated",
+                "model_id": "b1",
+                "model_name": "Kholodenko1",
+                "reaction_signatures": {"structure": Counter({signature: 1})},
+            },
+            {
+                "database": "JWS",
+                "model_id": "kholodenko2",
+                "model_name": "Kholodenko2",
+                "reaction_signatures": {"structure": Counter({signature: 1})},
+            },
+        ]
+        evidence = {}
+
+        add_model_name_token_matches(records, evidence)
+        add_reaction_signature_matches(records, evidence)
+
+        pair_evidence = next(iter(evidence.values()))
+        self.assertIn("shared_model_name_token", pair_evidence["methods"])
+        self.assertIn("shared_reaction_signature", pair_evidence["methods"])
+        assessment, rationale = automatic_model_identity_assessment(
+            automatic_evidence_record(),
+            automatic_evidence_record(),
+            pair_evidence,
+        )
+        self.assertEqual(assessment, "potentially_similar")
+        self.assertIn("not proof", rationale)
+
+    def test_potentially_similar_does_not_merge_identity_groups(self):
+        records = [model_record("A", "a1"), model_record("B", "b1")]
+        candidates = [
+            candidate(
+                "A",
+                "a1",
+                "B",
+                "b1",
+                automatic_identity_assessment="potentially_similar",
+                automatic_identity_rationale="weak evidence",
+            )
+        ]
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            decisions = ensure_identity_decisions(
+                candidates, Path(temporary_directory) / "decisions.csv"
+            )
+
+        groups = build_identity_groups(records, candidates, decisions)
+
+        self.assertEqual(decisions[0]["identity_decision"], "potentially_similar")
+        self.assertEqual(decisions[0]["reviewer"], "automatic")
+        self.assertEqual(len(groups), 2)
+        self.assertTrue(
+            all(
+                group["potentially_similar_candidate_pairs"] == 1
+                for group in groups
+            )
+        )
+
+    def test_database_pair_summary_includes_all_six_pairs(self):
+        rows = make_database_pair_summary([
+            candidate(
+                "BMDB curated",
+                "b1",
+                "CellML (Physiome)",
+                "c1",
+                match_methods="description_title_mention",
+            )
+        ])
+
+        self.assertEqual(len(rows), 6)
+        cellml_bmdb = next(
+            row for row in rows
+            if {row["database_a"], row["database_b"]}
+            == {"BMDB curated", "CellML (Physiome)"}
+        )
+        self.assertEqual(cellml_bmdb["total_candidate_pairs"], 1)
+        self.assertEqual(cellml_bmdb["description_title_mention_pairs"], 1)
+        self.assertTrue(
+            any(row["total_candidate_pairs"] == 0 for row in rows)
+        )
 
     def test_automatic_match_forms_provisional_group_and_summary(self):
         records = [model_record("A", "a1"), model_record("B", "b1")]

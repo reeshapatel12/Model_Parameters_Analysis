@@ -1,34 +1,47 @@
 metric,value,definition
 models_analyzed,3540,Model records in data/level2/model_metadata_by_model.csv; BMDB scope is curated models only.
-models_with_publication_metadata,2268,"Models with a publication title, year, or recognized DOI/PMID/PMCID."
+models_with_publication_metadata,2546,"Models with a publication title, year, or recognized DOI/PMID/PMCID."
 models_with_publication_metadata::BMDB curated,1096,"Models with title, year, or recognized identifier out of 1096 analyzed records."
 models_with_publication_title::BMDB curated,1096,models with a publication title out of 1096 analyzed records.
-models_with_recognized_publication_identifier::BMDB curated,0,"models with a recognized DOI, PMID, or PMCID out of 1096 analyzed records."
+models_with_recognized_publication_identifier::BMDB curated,139,"models with a recognized DOI, PMID, or PMCID out of 1096 analyzed records."
 models_with_publication_year::BMDB curated,1096,models with a publication year out of 1096 analyzed records.
+models_with_description_citation_title::BMDB curated,0,models with a publication title parsed from a CellML description out of 1096 analyzed records.
+models_with_description_citation_year::BMDB curated,0,models with a publication year parsed from a CellML description out of 1096 analyzed records.
 pct_with_any_publication_metadata::BMDB curated,100.0,"Percentage of analyzed records with a title, year, or recognized identifier."
-models_with_publication_metadata::CellML (Physiome),389,"Models with title, year, or recognized identifier out of 1451 analyzed records."
-models_with_publication_title::CellML (Physiome),0,models with a publication title out of 1451 analyzed records.
-models_with_recognized_publication_identifier::CellML (Physiome),389,"models with a recognized DOI, PMID, or PMCID out of 1451 analyzed records."
-models_with_publication_year::CellML (Physiome),0,models with a publication year out of 1451 analyzed records.
-pct_with_any_publication_metadata::CellML (Physiome),26.81,"Percentage of analyzed records with a title, year, or recognized identifier."
+models_with_publication_metadata::CellML (Physiome),667,"Models with title, year, or recognized identifier out of 1451 analyzed records."
+models_with_publication_title::CellML (Physiome),227,models with a publication title out of 1451 analyzed records.
+models_with_recognized_publication_identifier::CellML (Physiome),658,"models with a recognized DOI, PMID, or PMCID out of 1451 analyzed records."
+models_with_publication_year::CellML (Physiome),630,models with a publication year out of 1451 analyzed records.
+models_with_description_citation_title::CellML (Physiome),227,models with a publication title parsed from a CellML description out of 1451 analyzed records.
+models_with_description_citation_year::CellML (Physiome),253,models with a publication year parsed from a CellML description out of 1451 analyzed records.
+pct_with_any_publication_metadata::CellML (Physiome),45.97,"Percentage of analyzed records with a title, year, or recognized identifier."
 models_with_publication_metadata::JWS,525,"Models with title, year, or recognized identifier out of 676 analyzed records."
 models_with_publication_title::JWS,524,models with a publication title out of 676 analyzed records.
 models_with_recognized_publication_identifier::JWS,520,"models with a recognized DOI, PMID, or PMCID out of 676 analyzed records."
 models_with_publication_year::JWS,524,models with a publication year out of 676 analyzed records.
+models_with_description_citation_title::JWS,0,models with a publication title parsed from a CellML description out of 676 analyzed records.
+models_with_description_citation_year::JWS,0,models with a publication year parsed from a CellML description out of 676 analyzed records.
 pct_with_any_publication_metadata::JWS,77.66,"Percentage of analyzed records with a title, year, or recognized identifier."
 models_with_publication_metadata::VCDB (VCell),258,"Models with title, year, or recognized identifier out of 317 analyzed records."
 models_with_publication_title::VCDB (VCell),258,models with a publication title out of 317 analyzed records.
 models_with_recognized_publication_identifier::VCDB (VCell),258,"models with a recognized DOI, PMID, or PMCID out of 317 analyzed records."
 models_with_publication_year::VCDB (VCell),258,models with a publication year out of 317 analyzed records.
+models_with_description_citation_title::VCDB (VCell),0,models with a publication title parsed from a CellML description out of 317 analyzed records.
+models_with_description_citation_year::VCDB (VCell),0,models with a publication year parsed from a CellML description out of 317 analyzed records.
 pct_with_any_publication_metadata::VCDB (VCell),81.39,"Percentage of analyzed records with a title, year, or recognized identifier."
-cross_database_model_pairs_sharing_identifier,6,"Unique cross-database model pairs sharing at least one normalized DOI, PMID, or PMCID."
-models_in_shared_identifier_pairs,10,Unique database/model records participating in a shared-identifier pair.
-shared_identifier_groups,6,Distinct normalized identifier keys linked to models in at least two databases; DOI/PMID/PMCID keys are not merged without a shared identifier.
-shared_doi_groups,2,Shared DOI identifier keys present in at least two databases.
-shared_pmid_groups,4,Shared PMID identifier keys present in at least two databases.
+cross_database_model_pairs_sharing_identifier,293,"Unique cross-database model pairs sharing at least one normalized DOI, PMID, or PMCID."
+models_in_shared_identifier_pairs,202,Unique database/model records participating in a shared-identifier pair.
+shared_identifier_groups,59,Distinct normalized identifier keys linked to models in at least two databases; DOI/PMID/PMCID keys are not merged without a shared identifier.
+models_with_identifiers_from_descriptions,797,"Models whose source descriptions contain a recognized DOI, PMID, or PMCID."
+shared_doi_groups,33,Shared DOI identifier keys present in at least two databases.
+shared_pmid_groups,26,Shared PMID identifier keys present in at least two databases.
 shared_pmcid_groups,0,Shared PMCID identifier keys present in at least two databases.
-exact_title_and_year_groups,251,"Distinct normalized publication titles with the same reported year in at least two databases; candidate groups, not confirmed identities."
-cross_database_model_pairs_exact_title_and_year,773,Unique model pairs with exact normalized publication titles and matching non-empty years.
-exact_title_pairs_missing_or_conflicting_year,1,Pairs with identical normalized titles but a missing or conflicting year; manual review recommended.
-near_title_candidate_pairs,0,Pairs with high title-string similarity and compatible reported years; always require manual review.
-all_cross_database_candidate_pairs,774,"Unique model pairs with shared identifiers, exact title evidence, or near-title candidate evidence; not a count of unique publications."
+exact_title_and_year_groups,256,"Distinct normalized publication titles with the same reported year in at least two databases; candidate groups, not confirmed identities."
+cross_database_model_pairs_exact_title_and_year,848,Unique model pairs with exact normalized publication titles and matching non-empty years.
+exact_title_pairs_missing_or_conflicting_year,4,Pairs with identical normalized titles but a missing or conflicting year; manual review recommended.
+near_title_candidate_pairs,1,Pairs with publication-title string similarity of at least 80%; year conflicts remain visible and require manual review.
+description_title_mention_pairs,871,Pairs where one model description contains the other record's normalized publication title.
+model_name_token_overlap_pairs,3512,Weak leads sharing at least one infrequent token from model names; inspect before drawing conclusions.
+reaction_signature_overlap_pairs,7197,Pairs sharing one or more exact normalized reaction-participant signatures; overlap alone does not establish identity.
+identical_raw_sbml_hash_pairs,0,Cross-database pairs with matching raw SBML SHA256 values.
+all_cross_database_candidate_pairs,10319,"Unique cross-database pairs found by publication identifiers/titles, description citations, reaction signatures, model-name tokens, or raw SBML hashes; not a count of unique publications or confirmed duplicates."

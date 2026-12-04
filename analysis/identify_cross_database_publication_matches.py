@@ -1,8 +1,7 @@
-"""Find cross-database models linked to the same publication.
+"""Find cross-database models with publication or model-name connections.
 
-Shared DOI/PMID/PMCID identifiers are the strongest match evidence. Exact or
-near publication-title matches are candidates for manual review, not confirmed
-duplicates. Model names and metadata are included to help review those matches.
+Publication and model-name matches are review candidates, not confirmed
+duplicates. Strong identity evidence is reported separately from weak leads.
 """
 
 import argparse
@@ -35,8 +34,11 @@ PAIR_FIELDS = [
     "model_id_a",
     "model_name_a",
     "publication_title_a",
+    "publication_title_source_a",
     "publication_year_a",
+    "publication_year_source_a",
     "publication_ids_a",
+    "publication_reference_text_a",
     "reference_evidence_a",
     "model_context_a",
     "model_structure_evidence_a",
@@ -45,8 +47,11 @@ PAIR_FIELDS = [
     "model_id_b",
     "model_name_b",
     "publication_title_b",
+    "publication_title_source_b",
     "publication_year_b",
+    "publication_year_source_b",
     "publication_ids_b",
+    "publication_reference_text_b",
     "reference_evidence_b",
     "model_context_b",
     "model_structure_evidence_b",
@@ -59,6 +64,9 @@ PAIR_FIELDS = [
     "automatic_identity_rationale",
     "match_methods",
     "shared_identifiers",
+    "description_title_evidence",
+    "shared_model_name_tokens",
+    "shared_reaction_signature_count",
     "publication_title_similarity_pct",
     "model_name_similarity_pct",
     "publication_evidence_strength",
@@ -91,12 +99,14 @@ IDENTITY_DECISION_FIELDS = [
 ]
 IDENTITY_DECISIONS = {
     "unreviewed",
+    "potentially_similar",
     "probable_same_model",
     "same_model",
     "different_models_same_publication",
     "different_publications",
     "uncertain",
 }
+AUTOMATIC_IDENTITY_DECISIONS = {"potentially_similar", "probable_same_model"}
 
 IDENTITY_REVIEW_FIELDS = PAIR_FIELDS + IDENTITY_DECISION_FIELDS[4:]
 
@@ -109,6 +119,7 @@ IDENTITY_GROUP_FIELDS = [
     "confirmed_same_model_pairs",
     "probable_same_model_pairs",
     "open_candidate_pairs",
+    "potentially_similar_candidate_pairs",
     "uncertain_candidate_pairs",
     "reviewed_distinct_candidate_pairs",
     "not_same_publication_candidate_pairs",
@@ -124,9 +135,13 @@ SUMMARY_FIELDS = ["metric", "value", "definition"]
 PAIR_SUMMARY_FIELDS = [
     "database_a",
     "database_b",
+    "total_candidate_pairs",
     "shared_identifier_pairs",
     "exact_title_and_year_pairs",
     "title_review_pairs",
+    "description_title_mention_pairs",
+    "model_name_token_overlap_pairs",
+    "reaction_signature_overlap_pairs",
     "near_title_review_pairs",
     "models_in_any_pair",
 ]
@@ -141,6 +156,33 @@ PMID_URL_PATTERN = re.compile(
 )
 PMCID_PATTERN = re.compile(r"\bPMC\d{4,12}\b", re.IGNORECASE)
 YEAR_PATTERN = re.compile(r"\b(?:18|19|20)\d{2}\b")
+DESCRIPTION_REFERENCE_PATTERN = re.compile(
+    r"(?:original\s+(?:paper|publication)\s+reference\s+is\s+cited\s+below\s*:|"
+    r"original\s+publication\s*:)",
+    re.IGNORECASE,
+)
+DESCRIPTION_SECTION_PATTERN = re.compile(
+    r"\b(?:kinetic\s+scheme|model\s+equations|model\s+code\s+files|"
+    r"model\s+status|model\s+structure|schematic(?:\s+diagram)?|"
+    r"diagram\s+depicting|image\s+depicting|references?)\b",
+    re.IGNORECASE,
+)
+MODEL_NAME_STOPWORDS = {
+    "model", "models", "human", "mouse", "rat", "cell", "cellml", "vcell",
+    "jws", "biomodel", "based", "the", "of", "an", "with", "without", "in",
+    "on", "for", "and", "by", "from", "to", "as", "study", "analysis",
+    "mathematical", "computational", "dynamic", "dynamics", "signaling",
+    "signalling", "mechanism", "mechanisms", "regulation", "regulatory",
+    "modeling", "modelling", "physiological", "physiology", "cardiac",
+    "activation", "system", "control", "oscillations", "single", "states",
+    "application", "induced", "version", "simple", "metabolic", "diabetic",
+    "effect", "effects", "response", "responses", "pathway", "pathways",
+    "simulation", "simulations", "quantitative", "quantification", "kinetic",
+    "kinetics", "cycle", "cycles", "cellular", "biochemical", "biological",
+    "electrical", "network", "networks",
+}
+MODEL_NAME_TOKEN_FREQUENCY_LIMIT = 50
+NEAR_TITLE_SIMILARITY_THRESHOLD = 0.8
 
 
 def read_csv(path):
@@ -161,6 +203,94 @@ def normalize_title(value):
 def normalize_year(value):
     match = YEAR_PATTERN.search(clean(value))
     return match.group(0) if match else ""
+
+
+def extract_description_reference(description):
+    description = clean(description)
+    if not description:
+        return ""
+    marker = DESCRIPTION_REFERENCE_PATTERN.search(description)
+    if marker:
+        reference = description[marker.end():]
+        section = DESCRIPTION_SECTION_PATTERN.search(reference)
+        if section:
+            reference = reference[:section.start()]
+        return clean(reference)[:1600]
+
+    identifier_matches = [
+        match
+        for pattern in (DOI_PATTERN, PMID_PATTERN, PMID_URL_PATTERN, PMCID_PATTERN)
+        for match in pattern.finditer(description)
+    ]
+    if not identifier_matches:
+        return ""
+    first = min(identifier_matches, key=lambda match: match.start())
+    return clean(description[max(0, first.start() - 180):first.end() + 260])
+
+
+def publication_title_from_description_reference(reference):
+    reference = clean(reference)
+    year = YEAR_PATTERN.search(reference)
+    if not year:
+        return ""
+    before_year = reference[:year.start()].strip()
+    quoted = re.search(r"""['"“](.+?)['"”]""", before_year)
+    if quoted:
+        title = quoted.group(1).strip(" ,.;:’'\"“”")
+        return title if len(normalize_title(title)) >= 20 else ""
+
+    def looks_like_author_name(value):
+        value = clean(value).strip(" .")
+        return bool(
+            re.fullmatch(r"(?:[A-Z]\.\s*){1,3}[A-Z][A-Za-z’'-]+", value)
+            or re.fullmatch(
+                r"[A-Z][A-Za-z’'-]+\s+[A-Z]\.?(?:\s+[A-Z]\.?)?\s+"
+                r"[A-Z][A-Za-z’'-]+",
+                value,
+            )
+            or re.fullmatch(
+                r"[A-Z][A-Za-z’'-]+\s+[A-Z]\.?(?:\s+[A-Z]\.?)?",
+                value,
+            )
+            or re.fullmatch(
+                r"[A-Z][A-Za-z’'-]+(?:\s+[A-Z][A-Za-z’'-]+){1,2}",
+                value,
+            )
+            or re.fullmatch(r"[A-Z][A-Za-z’'-]+", value)
+            or re.fullmatch(
+                r"[A-Z][A-Za-z’'-]+(?:\s+[A-Z]\.?)?\s+et\s+al\.?",
+                value,
+                re.IGNORECASE,
+            )
+            or re.fullmatch(
+                r"[A-Z][A-Za-z’'-]+(?:\s+[A-Z][A-Za-z’'-]+){0,2}\s+et\s+al\.?",
+                value,
+                re.IGNORECASE,
+            )
+        )
+
+    for boundary in re.finditer(r"[.,;]\s+", before_year):
+        title = before_year[:boundary.start()].strip(" ,.;:")
+        remainder = before_year[boundary.end():]
+        author_text = re.sub(r"\s+(?:and|&)\s+", ",", remainder)
+        author_segments = [
+            clean(segment).strip(" .")
+            for segment in author_text.split(",")
+            if looks_like_author_name(segment)
+        ]
+        has_author_initials = bool(re.search(r"\b[A-Z]\.", author_text))
+        has_et_al = bool(re.search(r"\bet\s+al\.?", author_text, re.IGNORECASE))
+        has_multiple_surnames = sum(
+            bool(re.fullmatch(r"[A-Z][A-Za-z’'-]+", segment))
+            for segment in author_segments
+        ) >= 2
+        if (
+            author_segments
+            and (has_author_initials or has_et_al or has_multiple_surnames)
+            and len(normalize_title(title)) >= 20
+        ):
+            return title.strip(" '\"“”")
+    return ""
 
 
 def extract_publication_identifiers(*values):
@@ -376,14 +506,39 @@ def build_model_records():
         seen_models.add(model_key)
 
         source_row = source_metadata.get(database, {}).get(model_id, {})
+        description = clean(source_row.get("description", ""))
+        description_reference = extract_description_reference(description)
+        description_title = publication_title_from_description_reference(
+            description_reference
+        )
         publication_title = clean(
             level2_row.get("publication_title", "")
             or source_row.get("publication_title", "")
+            or description_title
         )
+        if clean(level2_row.get("publication_title", "")):
+            publication_title_source = "Level 2 metadata"
+        elif clean(source_row.get("publication_title", "")):
+            publication_title_source = "source metadata"
+        elif description_title:
+            publication_title_source = "CellML description citation"
+        else:
+            publication_title_source = ""
         publication_year = normalize_year(
             level2_row.get("publication_year", "")
             or source_row.get("publication_year", "")
+            or description_reference
         )
+        if clean(level2_row.get("publication_year", "")):
+            publication_year_source = "Level 2 metadata"
+        elif clean(source_row.get("publication_year", "")):
+            publication_year_source = clean(
+                source_row.get("publication_year_source", "")
+            ) or "source metadata"
+        elif normalize_year(description_reference):
+            publication_year_source = "CellML description citation"
+        else:
+            publication_year_source = ""
         model_name = clean(source_row.get("model_name", "")) or model_id
 
         raw_publication_id = clean(source_row.get("publication_id", ""))
@@ -397,11 +552,19 @@ def build_model_records():
             source_row.get("publication_url", ""),
             source_row.get("citation", ""),
             source_row.get("manuscript_source_url", ""),
+            source_row.get("model_url", ""),
+            source_row.get("source_url", ""),
+            source_row.get("repository_url", ""),
         ]
-        identifiers = extract_publication_identifiers(*reference_values)
+        identifiers = extract_publication_identifiers(*reference_values, description)
+        description_identifiers = extract_publication_identifiers(description)
         publication_ids = "; ".join(
             f"{kind}:{value}" for kind, value in sorted(identifiers)
         )
+        if description_reference:
+            reference_values.append(
+                f"Description citation excerpt: {description_reference}"
+            )
         reference_evidence = "; ".join(
             dict.fromkeys(clean(value) for value in reference_values if clean(value))
         )
@@ -432,9 +595,14 @@ def build_model_records():
             "model_id": model_id,
             "model_name": model_name,
             "publication_title": publication_title,
+            "publication_title_source": publication_title_source,
             "normalized_title": normalize_title(publication_title),
             "publication_year": publication_year,
+            "publication_year_source": publication_year_source,
             "identifiers": identifiers,
+            "description_identifiers": description_identifiers,
+            "description_text": normalize_title(description),
+            "publication_reference_text": description_reference,
             "publication_ids": publication_ids,
             "reference_evidence": reference_evidence,
             "model_context": model_context,
@@ -463,7 +631,15 @@ def add_pair_evidence(pair_evidence, first, second, method, identifier=None):
         return
     pair = pair_key(first, second)
     entry = pair_evidence.setdefault(
-        pair, {"methods": set(), "identifiers": set(), "title_similarity": 0.0}
+        pair,
+        {
+            "methods": set(),
+            "identifiers": set(),
+            "description_title_evidence": set(),
+            "model_name_tokens": set(),
+            "reaction_signatures": set(),
+            "title_similarity": 0.0,
+        },
     )
     entry["methods"].add(method)
     if identifier:
@@ -491,6 +667,13 @@ def add_identifier_matches(records, pair_evidence):
                     "shared_identifier",
                     f"{kind}:{value}",
                 )
+                if (
+                    identifier in records[first]["description_identifiers"]
+                    or identifier in records[second]["description_identifiers"]
+                ):
+                    pair_evidence[pair_key(first, second)]["methods"].add(
+                        "description_reference_identifier"
+                    )
     return shared_groups
 
 
@@ -548,25 +731,112 @@ def add_near_title_candidates(records, pair_evidence):
                 continue
             first_year = first_record["publication_year"]
             second_year = second_record["publication_year"]
-            if first_year and second_year and first_year != second_year:
-                continue
             similarity = SequenceMatcher(
                 None,
                 first_record["normalized_title"],
                 second_record["normalized_title"],
                 autojunk=False,
             ).ratio()
-            if similarity < 0.94:
+            if similarity < NEAR_TITLE_SIMILARITY_THRESHOLD:
                 continue
             pair = pair_key(first, second)
             if pair in pair_evidence and "shared_identifier" in pair_evidence[pair]["methods"]:
                 continue
-            add_pair_evidence(pair_evidence, first, second, "near_title_candidate")
+            method = (
+                "near_title_year_conflict"
+                if first_year and second_year and first_year != second_year
+                else "near_title_candidate"
+            )
+            add_pair_evidence(pair_evidence, first, second, method)
             pair_evidence[pair]["title_similarity"] = max(
                 pair_evidence[pair]["title_similarity"], similarity
             )
             near_title_pairs.add(pair)
     return near_title_pairs
+
+
+def add_description_title_matches(records, pair_evidence):
+    titled_records = [
+        index for index, record in enumerate(records)
+        if len(record["normalized_title"]) >= 24
+        and len(record["normalized_title"].split()) >= 4
+    ]
+    for title_index in titled_records:
+        title_record = records[title_index]
+        title = title_record["normalized_title"]
+        for description_index, description_record in enumerate(records):
+            if title_record["database"] == description_record["database"]:
+                continue
+            if title not in description_record["description_text"]:
+                continue
+            add_pair_evidence(
+                pair_evidence,
+                title_index,
+                description_index,
+                "description_title_mention",
+            )
+            pair_evidence[pair_key(title_index, description_index)][
+                "description_title_evidence"
+            ].add(
+                f"{description_record['database']}:{description_record['model_id']} "
+                f"description mentions: {title_record['publication_title']}"
+            )
+
+
+def add_model_name_token_matches(records, pair_evidence):
+    by_token = defaultdict(list)
+    for index, record in enumerate(records):
+        tokens = {
+            token
+            for raw_token in normalize_title(record["model_name"]).split()
+            for token in (re.sub(r"\d+$", "", raw_token),)
+            if len(token) >= 6 and token not in MODEL_NAME_STOPWORDS
+        }
+        for token in tokens:
+            by_token[token].append(index)
+
+    for token, indices in by_token.items():
+        if len(indices) > MODEL_NAME_TOKEN_FREQUENCY_LIMIT:
+            continue
+        for first, second in combinations(indices, 2):
+            if records[first]["database"] == records[second]["database"]:
+                continue
+            add_pair_evidence(
+                pair_evidence, first, second, "shared_model_name_token"
+            )
+            pair_evidence[pair_key(first, second)]["model_name_tokens"].add(token)
+
+
+def add_reaction_signature_matches(records, pair_evidence):
+    by_signature = defaultdict(list)
+    for index, record in enumerate(records):
+        for signature, count in record["reaction_signatures"]["structure"].items():
+            if count:
+                by_signature[signature].append(index)
+
+    for signature, indices in by_signature.items():
+        for first, second in combinations(indices, 2):
+            if records[first]["database"] == records[second]["database"]:
+                continue
+            add_pair_evidence(
+                pair_evidence, first, second, "shared_reaction_signature"
+            )
+            pair_evidence[pair_key(first, second)]["reaction_signatures"].add(
+                signature
+            )
+
+
+def add_sbml_hash_matches(records, pair_evidence):
+    by_hash = defaultdict(list)
+    for index, record in enumerate(records):
+        if record["sbml_sha256"]:
+            by_hash[record["sbml_sha256"]].append(index)
+    for digest, indices in by_hash.items():
+        for first, second in combinations(indices, 2):
+            if records[first]["database"] != records[second]["database"]:
+                add_pair_evidence(
+                    pair_evidence, first, second, "shared_sbml_sha256"
+                )
 
 
 def text_similarity(first, second):
@@ -607,34 +877,53 @@ def automatic_model_identity_assessment(record_a, record_b, evidence):
     if record_a["sbml_sha256"] and record_a["sbml_sha256"] == record_b["sbml_sha256"]:
         return (
             "probable_same_model",
-            "Exact raw SBML SHA256 match; publication overlap candidate.",
+            "Exact raw SBML SHA256 match across distinct database records; "
+            "strong byte-level evidence, not manual confirmation.",
         )
 
-    if not methods.intersection({"shared_identifier", "exact_title_and_year"}):
+    if not methods:
         return "", ""
-    signature_groups = (
-        "structure",
-        "kinetic_formula",
-        "parameters",
-    )
-    if any(
-        multiset_jaccard_pct(
-            record_a["reaction_signatures"][field],
-            record_b["reaction_signatures"][field],
-        ) != 100.0
-        for field in signature_groups
-    ):
-        return "", ""
-    if not matching_structure_counts(
-        record_a["model_structure_evidence"],
-        record_b["model_structure_evidence"],
-    ):
-        return "", ""
-    return (
-        "probable_same_model",
-        "Exact publication identifier/title-year evidence, equal structure counts, "
-        "and 100% reaction participant, kinetic formula, and parameter overlap.",
-    )
+
+    publication_methods = {"shared_identifier", "exact_title_and_year"}
+    if methods.intersection(publication_methods):
+        signature_groups = ("structure", "kinetic_formula", "parameters")
+        if (
+            all(
+                multiset_jaccard_pct(
+                    record_a["reaction_signatures"][field],
+                    record_b["reaction_signatures"][field],
+                ) == 100.0
+                for field in signature_groups
+            )
+            and matching_structure_counts(
+                record_a["model_structure_evidence"],
+                record_b["model_structure_evidence"],
+            )
+        ):
+            return (
+                "probable_same_model",
+                "Exact publication identifier/title-year evidence, equal structure "
+                "counts, and 100% reaction participant, kinetic formula, and "
+                "parameter overlap.",
+            )
+
+    reasons = []
+    if "description_reference_identifier" in methods:
+        reasons.append("publication identifiers occur in a model description")
+    elif "shared_identifier" in methods:
+        reasons.append("a DOI, PMID, or PMCID is shared")
+    if "exact_title_and_year" in methods:
+        reasons.append("publication title and year match exactly")
+    elif "description_title_mention" in methods:
+        reasons.append("one model description mentions the other publication title")
+    elif "near_title_candidate" in methods or "near_title_year_conflict" in methods:
+        reasons.append("publication titles are similar but not identical")
+    if "shared_reaction_signature" in methods:
+        reasons.append("at least one normalized reaction-participant signature is shared")
+    if "shared_model_name_token" in methods:
+        reasons.append("model names share token(s): " + ", ".join(sorted(evidence["model_name_tokens"])))
+    rationale = "; ".join(reasons) or "cross-database candidate evidence requires review"
+    return "potentially_similar", rationale + "; this is not proof of model identity."
 
 
 def make_pair_rows(records, pair_evidence):
@@ -657,13 +946,68 @@ def make_pair_rows(records, pair_evidence):
 
         methods = sorted(evidence["methods"])
         strong_identifier_match = "shared_identifier" in evidence["methods"]
+        methods_set = evidence["methods"]
+        if "shared_sbml_sha256" in methods_set:
+            evidence_strength = "identical_sbml_hash"
+        elif strong_identifier_match:
+            evidence_strength = "shared_publication_identifier"
+        elif methods_set.intersection({
+            "exact_title_and_year",
+            "exact_title_year_missing",
+            "exact_title_year_conflict",
+            "description_title_mention",
+        }):
+            evidence_strength = "publication_title_evidence"
+        elif "shared_reaction_signature" in methods_set:
+            evidence_strength = "reaction_signature_overlap"
+        elif methods_set.intersection({"near_title_candidate", "near_title_year_conflict"}):
+            evidence_strength = "near_publication_title"
+        else:
+            evidence_strength = "weak_model_name_overlap"
+
+        review_notes = []
+        if strong_identifier_match:
+            review_notes.append(
+                "A DOI, PMID, or PMCID is shared; this supports publication identity, not model identity."
+            )
+        if "description_reference_identifier" in methods_set:
+            review_notes.append(
+                "At least one shared publication identifier was found in a model description; inspect the citation context."
+            )
+        if "description_title_mention" in methods_set:
+            review_notes.append(
+                "A publication title appears in a model description; this may indicate a shared paper, not identical models."
+            )
+        if methods_set.intersection({"near_title_candidate", "near_title_year_conflict"}):
+            review_notes.append(
+                f"Publication-title similarity is at least {NEAR_TITLE_SIMILARITY_THRESHOLD:.0%}; verify the citation and year."
+            )
+        if "shared_reaction_signature" in methods_set:
+            review_notes.append(
+                "At least one normalized reaction-participant signature is shared; this alone does not establish model identity."
+            )
+        if "shared_sbml_sha256" in methods_set:
+            review_notes.append(
+                "Raw SBML SHA256 values match exactly; this is strong byte-level evidence, not manual confirmation."
+            )
+        if "shared_model_name_token" in methods_set:
+            review_notes.append(
+                "Shared model-name tokens are weak leads; verify biological context and publication evidence."
+            )
+        if not review_notes:
+            review_notes.append(
+                "Title/year evidence is a review lead only; verify publication and model identity."
+            )
         rows.append({
             "database_a": record_a["database"],
             "model_id_a": record_a["model_id"],
             "model_name_a": record_a["model_name"],
             "publication_title_a": record_a["publication_title"],
+            "publication_title_source_a": record_a["publication_title_source"],
             "publication_year_a": record_a["publication_year"],
+            "publication_year_source_a": record_a["publication_year_source"],
             "publication_ids_a": record_a["publication_ids"],
+            "publication_reference_text_a": record_a["publication_reference_text"],
             "reference_evidence_a": record_a["reference_evidence"],
             "model_context_a": record_a["model_context"],
             "model_structure_evidence_a": record_a["model_structure_evidence"],
@@ -672,8 +1016,11 @@ def make_pair_rows(records, pair_evidence):
             "model_id_b": record_b["model_id"],
             "model_name_b": record_b["model_name"],
             "publication_title_b": record_b["publication_title"],
+            "publication_title_source_b": record_b["publication_title_source"],
             "publication_year_b": record_b["publication_year"],
+            "publication_year_source_b": record_b["publication_year_source"],
             "publication_ids_b": record_b["publication_ids"],
+            "publication_reference_text_b": record_b["publication_reference_text"],
             "reference_evidence_b": record_b["reference_evidence"],
             "model_context_b": record_b["model_context"],
             "model_structure_evidence_b": record_b["model_structure_evidence"],
@@ -692,6 +1039,13 @@ def make_pair_rows(records, pair_evidence):
             "automatic_identity_rationale": automatic_rationale,
             "match_methods": "; ".join(methods),
             "shared_identifiers": "; ".join(sorted(evidence["identifiers"])),
+            "description_title_evidence": "; ".join(
+                sorted(evidence["description_title_evidence"])
+            ),
+            "shared_model_name_tokens": "; ".join(
+                sorted(evidence["model_name_tokens"])
+            ),
+            "shared_reaction_signature_count": len(evidence["reaction_signatures"]),
             "publication_title_similarity_pct": (
                 round(evidence["title_similarity"] * 100, 1)
                 if evidence["title_similarity"]
@@ -702,14 +1056,8 @@ def make_pair_rows(records, pair_evidence):
             "model_name_similarity_pct": text_similarity(
                 record_a["model_name"], record_b["model_name"]
             ),
-            "publication_evidence_strength": (
-                "shared_identifier" if strong_identifier_match else "title_candidate"
-            ),
-            "review_note": (
-                "A DOI, PMID, or PMCID is shared; this supports publication identity, not model identity."
-                if strong_identifier_match
-                else "Title/year similarity is candidate evidence only; verify publication and model identity."
-            ),
+            "publication_evidence_strength": evidence_strength,
+            "review_note": " ".join(review_notes),
         })
     return rows
 
@@ -829,6 +1177,18 @@ def make_summary_rows(
                 lambda record: bool(record["publication_year"]),
                 "models with a publication year",
             ),
+            (
+                "models_with_description_citation_title",
+                lambda record: record["publication_title_source"]
+                == "CellML description citation",
+                "models with a publication title parsed from a CellML description",
+            ),
+            (
+                "models_with_description_citation_year",
+                lambda record: record["publication_year_source"]
+                == "CellML description citation",
+                "models with a publication year parsed from a CellML description",
+            ),
         ):
             count = sum(predicate(record) for record in source_records)
             add(
@@ -858,7 +1218,26 @@ def make_summary_rows(
     ]
     near_pair_rows = [
         row for row in pair_rows
-        if "near_title_candidate" in row["match_methods"].split("; ")
+        if set(row["match_methods"].split("; ")).intersection({
+            "near_title_candidate",
+            "near_title_year_conflict",
+        })
+    ]
+    description_title_rows = [
+        row for row in pair_rows
+        if "description_title_mention" in row["match_methods"].split("; ")
+    ]
+    model_name_rows = [
+        row for row in pair_rows
+        if "shared_model_name_token" in row["match_methods"].split("; ")
+    ]
+    reaction_signature_rows = [
+        row for row in pair_rows
+        if "shared_reaction_signature" in row["match_methods"].split("; ")
+    ]
+    identical_hash_rows = [
+        row for row in pair_rows
+        if "shared_sbml_sha256" in row["match_methods"].split("; ")
     ]
     models_in_id_matches = {
         (row[f"database_{side}"], row[f"model_id_{side}"])
@@ -879,6 +1258,11 @@ def make_summary_rows(
         "shared_identifier_groups",
         len(identifier_groups),
         "Distinct normalized identifier keys linked to models in at least two databases; DOI/PMID/PMCID keys are not merged without a shared identifier.",
+    )
+    add(
+        "models_with_identifiers_from_descriptions",
+        sum(bool(record["description_identifiers"]) for record in records),
+        "Models whose source descriptions contain a recognized DOI, PMID, or PMCID.",
     )
     for kind in ("DOI", "PMID", "PMCID"):
         count = sum(identifier_kind == kind for identifier_kind, _ in identifier_groups)
@@ -905,12 +1289,32 @@ def make_summary_rows(
     add(
         "near_title_candidate_pairs",
         len(near_pair_rows),
-        "Pairs with high title-string similarity and compatible reported years; always require manual review.",
+        "Pairs with publication-title string similarity of at least 80%; year conflicts remain visible and require manual review.",
+    )
+    add(
+        "description_title_mention_pairs",
+        len(description_title_rows),
+        "Pairs where one model description contains the other record's normalized publication title.",
+    )
+    add(
+        "model_name_token_overlap_pairs",
+        len(model_name_rows),
+        "Weak leads sharing at least one infrequent token from model names; inspect before drawing conclusions.",
+    )
+    add(
+        "reaction_signature_overlap_pairs",
+        len(reaction_signature_rows),
+        "Pairs sharing one or more exact normalized reaction-participant signatures; overlap alone does not establish identity.",
+    )
+    add(
+        "identical_raw_sbml_hash_pairs",
+        len(identical_hash_rows),
+        "Cross-database pairs with matching raw SBML SHA256 values.",
     )
     add(
         "all_cross_database_candidate_pairs",
         len(pair_rows),
-        "Unique model pairs with shared identifiers, exact title evidence, or near-title candidate evidence; not a count of unique publications.",
+        "Unique cross-database pairs found by publication identifiers/titles, description citations, reaction signatures, model-name tokens, or raw SBML hashes; not a count of unique publications or confirmed duplicates.",
     )
     return summary
 
@@ -921,8 +1325,15 @@ def make_database_pair_summary(pair_rows):
         key = tuple(sorted((row["database_a"], row["database_b"])))
         grouped[key].append(row)
 
+    databases = sorted({
+        *DATABASE_INPUTS.keys(),
+        *(database for row in pair_rows for database in (
+            row["database_a"], row["database_b"]
+        )),
+    })
     rows = []
-    for (database_a, database_b), pair_group in sorted(grouped.items()):
+    for database_a, database_b in combinations(databases, 2):
+        pair_group = grouped.get((database_a, database_b), [])
         direct = [
             row for row in pair_group
             if "shared_identifier" in row["match_methods"].split("; ")
@@ -940,7 +1351,22 @@ def make_database_pair_summary(pair_rows):
         ]
         near = [
             row for row in pair_group
-            if "near_title_candidate" in row["match_methods"].split("; ")
+            if set(row["match_methods"].split("; ")).intersection({
+                "near_title_candidate",
+                "near_title_year_conflict",
+            })
+        ]
+        description_title = [
+            row for row in pair_group
+            if "description_title_mention" in row["match_methods"].split("; ")
+        ]
+        model_name = [
+            row for row in pair_group
+            if "shared_model_name_token" in row["match_methods"].split("; ")
+        ]
+        reaction_signature = [
+            row for row in pair_group
+            if "shared_reaction_signature" in row["match_methods"].split("; ")
         ]
         models = {
             (row[f"database_{side}"], row[f"model_id_{side}"])
@@ -950,9 +1376,13 @@ def make_database_pair_summary(pair_rows):
         rows.append({
             "database_a": database_a,
             "database_b": database_b,
+            "total_candidate_pairs": len(pair_group),
             "shared_identifier_pairs": len(direct),
             "exact_title_and_year_pairs": len(exact),
             "title_review_pairs": len(title_review),
+            "description_title_mention_pairs": len(description_title),
+            "model_name_token_overlap_pairs": len(model_name),
+            "reaction_signature_overlap_pairs": len(reaction_signature),
             "near_title_review_pairs": len(near),
             "models_in_any_pair": len(models),
         })
@@ -1041,6 +1471,7 @@ def ensure_identity_decisions(candidate_rows, path):
         candidate_decision = (
             candidate.get("automatic_identity_assessment") or "unreviewed"
         )
+        is_automatic = candidate_decision in AUTOMATIC_IDENTITY_DECISIONS
         candidate_row = {
             "database_a": pair[0][0],
             "model_id_a": pair[0][1],
@@ -1048,10 +1479,10 @@ def ensure_identity_decisions(candidate_rows, path):
             "model_id_b": pair[1][1],
             "identity_decision": candidate_decision,
             "canonical_model_key": "",
-            "reviewer": "automatic" if candidate_decision == "probable_same_model" else "",
+            "reviewer": "automatic" if is_automatic else "",
             "review_notes": (
                 candidate.get("automatic_identity_rationale", "")
-                if candidate_decision == "probable_same_model"
+                if is_automatic
                 else ""
             ),
         }
@@ -1060,17 +1491,15 @@ def ensure_identity_decisions(candidate_rows, path):
             decisions_by_pair[pair] = candidate_row
         elif (
             existing["identity_decision"] == "unreviewed"
-            and candidate_decision == "probable_same_model"
+            and is_automatic
         ):
-            decisions_by_pair[pair] = {
-                **existing,
-                "identity_decision": "probable_same_model",
-                "reviewer": "automatic",
-                "review_notes": candidate_row["review_notes"],
-            }
-        elif existing["identity_decision"] == "probable_same_model" and existing["reviewer"] == "automatic":
-            if candidate_decision == "probable_same_model":
-                existing["review_notes"] = candidate_row["review_notes"]
+            decisions_by_pair[pair] = {**existing, **candidate_row}
+        elif (
+            existing["identity_decision"] in AUTOMATIC_IDENTITY_DECISIONS
+            and existing["reviewer"] == "automatic"
+        ):
+            if is_automatic:
+                decisions_by_pair[pair] = {**existing, **candidate_row}
             else:
                 decisions_by_pair[pair] = {
                     **existing,
@@ -1241,7 +1670,12 @@ def build_identity_groups(records, candidate_rows, decision_rows):
             identity_status = "probable_same_model"
         elif len(member_keys) > 1:
             identity_status = "confirmed_same_model"
-        elif counts["probable_same_model"] or counts["unreviewed"] or counts["uncertain"]:
+        elif (
+            counts["probable_same_model"]
+            or counts["potentially_similar"]
+            or counts["unreviewed"]
+            or counts["uncertain"]
+        ):
             identity_status = "review_pending"
         elif counts["different_models_same_publication"] or counts["different_publications"]:
             identity_status = "reviewed_nonduplicate"
@@ -1261,6 +1695,7 @@ def build_identity_groups(records, candidate_rows, decision_rows):
             "confirmed_same_model_pairs": confirmed_pair_counts[root],
             "probable_same_model_pairs": probable_pair_counts[root],
             "open_candidate_pairs": counts["unreviewed"],
+            "potentially_similar_candidate_pairs": counts["potentially_similar"],
             "uncertain_candidate_pairs": counts["uncertain"],
             "reviewed_distinct_candidate_pairs": counts["different_models_same_publication"],
             "not_same_publication_candidate_pairs": counts["different_publications"],
@@ -1356,6 +1791,7 @@ def make_identity_summary(records, candidate_rows, decision_rows, groups):
         sum(
             bool(
                 group["probable_same_model_pairs"]
+                or group["potentially_similar_candidate_pairs"]
                 or group["open_candidate_pairs"]
                 or group["uncertain_candidate_pairs"]
             )
@@ -1412,6 +1848,10 @@ def main():
     identifier_groups = add_identifier_matches(records, pair_evidence)
     title_year_groups = add_title_matches(records, pair_evidence)
     near_title_pairs = add_near_title_candidates(records, pair_evidence)
+    add_description_title_matches(records, pair_evidence)
+    add_model_name_token_matches(records, pair_evidence)
+    add_reaction_signature_matches(records, pair_evidence)
+    add_sbml_hash_matches(records, pair_evidence)
     pair_rows = make_pair_rows(records, pair_evidence)
     group_rows = make_group_rows(records, identifier_groups, title_year_groups)
     summary_rows = make_summary_rows(
@@ -1447,6 +1887,8 @@ def main():
         f"confirmed same-model; "
         f"{sum(row['identity_decision'] == 'probable_same_model' for row in decision_rows):,} "
         f"probable same-model; "
+        f"{sum(row['identity_decision'] == 'potentially_similar' for row in decision_rows):,} "
+        "potentially similar; "
         f"{sum(row['identity_decision'] == 'unreviewed' for row in decision_rows):,} "
         "unreviewed."
     )

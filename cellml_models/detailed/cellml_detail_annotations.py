@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import xml.etree.ElementTree as ET
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin
 
 from cellml_detail_config import BASE_URL
 from cellml_detail_values import local, resolve_variable_values
@@ -30,6 +30,8 @@ def _identifier(uri: str):
     if "identifiers.org/" in clean:
         tail = clean.split("identifiers.org/", 1)[1].strip("/")
         database, _, accession = tail.partition("/")
+        database = unquote(database)
+        accession = unquote(accession)
         database = {"uniprot": "UniProt", "chebi": "ChEBI", "obo.chebi": "ChEBI",
                     "taxonomy": "NCBI Taxonomy", "pubmed": "PubMed", "go": "GO",
                     "obo.go": "GO", "ec-code": "EC"}.get(database.lower(), database)
@@ -143,6 +145,7 @@ def extract_model(model: dict, xml_bytes: bytes):
         for relation, uri in sorted(set(rdf_records.get(element_id, []))):
             database, accession = _identifier(uri)
             annotations.append({
+                "Model ID": model.get("model_id", ""),
                 "CellML model": display_name, "Annotated model element": element_name,
                 "Element type": kind, "Database": database, "Database ID": accession,
                 "Annotation link": uri, "Annotation relation": relation,
