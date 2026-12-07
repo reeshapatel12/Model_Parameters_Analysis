@@ -5,6 +5,12 @@ What statistical distributions characterize the numerical parameters used in pub
 
 Pipeline scripts are grouped by source: `curated_biomodels/`, `uncurated_biomodels/`, `cellml_models/` (Physiome), and `vcell_models/`. Curated BioModels species scripts are in `curated_biomodels/species/`; model annotation scripts are in `curated_biomodels/annotations/`. Run commands from the project root as shown below.
 
+## Folder guides
+
+- [`data/README.md`](data/README.md) — Navigates the extracted datasets, reports, and figures under `data/`.
+- [`data/analysis/README.md`](data/analysis/README.md) — Describes cross-database analysis outputs and their producers.
+- [`data/analysis/publication_overlap/README.md`](data/analysis/publication_overlap/README.md) — Explains publication-match candidates, identity-review decisions, and the generated reports.
+
 ## JWS Online annotated elements
 
 `jws_models/jws_full_extraction.py` coordinates the JWS harvest. Catalog paging is in `jws_models/jws_catalog.py`, SBML table extraction is in `jws_models/jws_sbml.py`, low-level XML and annotation helpers are in `jws_models/jws_sbml_utils.py`, workbook columns and repository constants are in `jws_models/jws_config.py`, and CSV/XLSX writing is in `jws_models/jws_export.py`. Together they enumerate every page of the public JWS `/models/` catalog, download each listed model's SBML, and extract directly RDF-annotated model elements plus related links, reaction kinetics, parameters, model references, and inventory. The output workbook `data/jws/jws_annotated_model_elements_full.xlsx` follows the supplied workbook's sheet names, column order, and header styling. CSV tables and a per-page catalog audit are also written. The SBML files are cached under `data/jws/sbml_cache/` so later runs can reuse successful downloads. A complete run does not apply a model limit.
