@@ -19,9 +19,12 @@ By default, it writes its CSV reports here. `--output-dir` can select another di
 - [`../../jws/model_inventory.csv`](../../jws/model_inventory.csv) and [`../../detailed_vcell/model_inventory.csv`](../../detailed_vcell/model_inventory.csv) — Additional model counts, download status, and SBML checksums.
 - [`../../detailed_curated/model_structure_counts.csv`](../../detailed_curated/model_structure_counts.csv), [`../../detailed_curated/model_inventory.csv`](../../detailed_curated/model_inventory.csv), [`../../detailed_cellml/cellml_model_audit.csv`](../../detailed_cellml/cellml_model_audit.csv), and [`../../detailed_vcell/model_inventory.csv`](../../detailed_vcell/model_inventory.csv) — Model structure and extraction-status evidence.
 - [`../../detailed_curated/reaction_kinetics.csv`](../../detailed_curated/reaction_kinetics.csv), [`../../jws/reaction_kinetics.csv`](../../jws/reaction_kinetics.csv), and [`../../detailed_vcell/reaction_kinetics.csv`](../../detailed_vcell/reaction_kinetics.csv) — Reactants, products, modifiers, kinetic formulas, and rate-law parameters used for reaction-signature comparisons.
+- [`model_identity_review.csv`](./model_identity_review.csv) — Preprocessed candidate-pair evidence, including publication metadata, model contexts/structure, hash comparisons, similarity scores, and the matching script's rationale; input to the [`Similar_models` skill](../../../skills/Similar_models.md).
 - [`model_identity_decisions.csv`](./model_identity_decisions.csv) — Existing reviewer decisions; read as persistent input and updated with current candidate pairs on each run.
 
 The matching script uses publication identifiers (including DOI, PMID, and PMCID), titles and years, CellML description citations, model names, reaction signatures, model structure, and comparable raw SBML hashes where available. Hashes are only compared for JWS and VCell.
+
+For an AI-assisted review of every preprocessed candidate pair, follow [`skills/Similar_models.md`](../../../skills/Similar_models.md). It uses [`model_identity_review.csv`](./model_identity_review.csv) as its evidence input and writes a separate AI-attributed decision CSV and Markdown report; it does not change the human-maintained decisions. The current runtime identified the assistant as Copilot but did not expose its underlying model version, which is recorded as unavailable in the generated filenames and reviewer value.
 
 ## GitHub-readable samples for large input CSVs
 
@@ -73,6 +76,8 @@ These documented source CSVs are not rendered as tables in GitHub's file view. E
 - [`model_identity_review.csv`](./model_identity_review.csv) — Candidate pairs combined with the current reviewer/automatic decision and notes.
 - [`model_identity_groups.csv`](./model_identity_groups.csv) — Models grouped by confirmed or provisional identity, with canonical-record and unresolved-candidate status.
 - [`model_identity_resolution_summary.csv`](./model_identity_resolution_summary.csv) — Counts and definitions summarizing identity decisions and groups.
+- [`model_identity_decisions_Copilot_version_unavailable.csv`](./model_identity_decisions_Copilot_version_unavailable.csv) — AI-assisted identity decisions for the preprocessed candidate pairs, with the same eight columns as the human decision file. These assessments are not human-confirmed.
+- [`model_identity_decisions.md`](./model_identity_decisions.md) — Human-readable AI review with summaries for each unique model and a bulleted record of every pair decision.
 
 ## GitHub-readable samples for large output CSVs
 
@@ -83,6 +88,12 @@ GitHub does not render these large output CSV files as tables in its file view. 
 | database_a | model_id_a | database_b | model_id_b | identity_decision | canonical_model_key | reviewer | review_notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | JWS | gorlich1 | VCDB (VCell) | 9590643 | potentially_similar |  | automatic | model names share token(s): gorlich; this is not proof of model identity. |
+
+### [`model_identity_decisions_Copilot_version_unavailable.csv`](./model_identity_decisions_Copilot_version_unavailable.csv)
+
+| database_a | model_id_a | database_b | model_id_b | identity_decision | canonical_model_key | reviewer | review_notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BMDB curated | BIOMD0000000010 | JWS | kholodenko2 | probable_same_model |  | Copilot (version unavailable) | Independent publication evidence and strong model evidence agree: reaction-structure similarity 100.0%, kinetic-formula similarity 100.0%, and reaction-parameter similarity 100.0%. SBML hashes are not comparable; this remains a probable, not confirmed, identity. |
 
 ### [`model_identity_groups.csv`](./model_identity_groups.csv)
 
@@ -110,6 +121,8 @@ Edit `model_identity_decisions.csv` to review candidate pairs. Supported decisio
 
 - [`README.md`](./README.md) — Describes the analysis, its sources, outputs, and review workflow.
 - [`model_identity_decisions.csv`](./model_identity_decisions.csv) — Persistent reviewer decisions consumed and updated by the matching script.
+- [`model_identity_decisions_Copilot_version_unavailable.csv`](./model_identity_decisions_Copilot_version_unavailable.csv) — AI-attributed decisions for all preprocessed candidate pairs; separate from human review.
+- [`model_identity_decisions.md`](./model_identity_decisions.md) — Pair-by-pair AI decision details and unique-model summaries.
 - [`model_identity_groups.csv`](./model_identity_groups.csv) — Identity groups and canonical-selection status.
 - [`model_identity_resolution_summary.csv`](./model_identity_resolution_summary.csv) — Identity-resolution summary metrics.
 - [`model_identity_review.csv`](./model_identity_review.csv) — Candidate pair evidence with identity-review decisions.
