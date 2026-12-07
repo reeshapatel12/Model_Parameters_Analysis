@@ -23,6 +23,46 @@ By default, it writes its CSV reports here. `--output-dir` can select another di
 
 The matching script uses publication identifiers (including DOI, PMID, and PMCID), titles and years, CellML description citations, model names, reaction signatures, model structure, and comparable raw SBML hashes where available. Hashes are only compared for JWS and VCell.
 
+## GitHub-readable samples for large input CSVs
+
+The following documented source CSVs exceed GitHub's table-preview limit and are not rendered as tables in its file view. These excerpts are provided for quick inspection only; use each linked source CSV for the complete input data.
+
+### [`model_metadata_by_model.csv`](../../level2/model_metadata_by_model.csv)
+
+| database | model_id | publication_year | publication_title | publication_ids |
+|---|---|---:|---|---|
+| JWS | achcar1 | 2013 | Explicit consideration of topological and parameter uncertainty gives new insights into a well-established… | PMID:23865459; PMCID:PMC4768353; DOI:10.1111/febs.12436 |
+
+### [`models_metadata.csv`](../../curated/raw/models_metadata.csv) — curated BioModels
+
+| model_id | model_name | publication_title | publication_year | authors |
+|---|---|---|---:|---|
+| BIOMD0000000001 | Edelstein1996 - EPSP ACh event | A kinetic mechanism for nicotinic acetylcholine receptors based on multiple allosteric transitions. | 1996 | S J Edelstein; O Schaad; E Henry; D Bertrand; J P Changeux |
+
+### [`models_metadata.csv`](../../physiome/raw/models_metadata.csv) — Physiome
+
+| model_id | model_name | publication_year | publication_year_source |
+|---|---|---:|---|
+| PMR:exposure:27d | An analysis of deformation-dependent electromechanical coupling in the mouse heart | 2012 | PMR exposure original-publication citation |
+
+### [`reaction_kinetics.csv`](../../detailed_curated/reaction_kinetics.csv) — curated BioModels
+
+| Model | Reaction ID | Reactants | Products | Kinetic formula |
+|---|---|---|---|---|
+| BIOMD0000000001 | React0 | B (1) | BL (1) | (comp1 * ((kf_0 * B) - (kr_0 * BL))) |
+
+### [`reaction_kinetics.csv`](../../jws/reaction_kinetics.csv) — JWS
+
+| Model | Reaction ID | Reactants | Products | Kinetic formula |
+|---|---|---|---|---|
+| abudukelimu1 | R10_drug_washout | drug (1); washout (1) | washout (1) | (compartment * k1 * drug * washout) |
+
+### [`reaction_kinetics.csv`](../../detailed_vcell/reaction_kinetics.csv) — VCell
+
+| Model | Reaction ID | Reactants | Products | Kinetic formula |
+|---|---|---|---|---|
+| 101962320 | r_PAforGa | Gactin (1) | Gactin_PA (1) | piecewise((Gactin * K_PA * laser) if ((Gactin gt 0) and (t gt t_start) and …) |
+
 ## Outputs
 
 - [`publication_match_pairs.csv`](./publication_match_pairs.csv) — Candidate model pairs with matching methods, evidence, identity assessment, context, and structure comparisons. Candidates require interpretation and review.
@@ -34,9 +74,9 @@ The matching script uses publication identifiers (including DOI, PMID, and PMCID
 - [`model_identity_groups.csv`](./model_identity_groups.csv) — Models grouped by confirmed or provisional identity, with canonical-record and unresolved-candidate status.
 - [`model_identity_resolution_summary.csv`](./model_identity_resolution_summary.csv) — Counts and definitions summarizing identity decisions and groups.
 
-## GitHub-readable samples for large CSVs
+## GitHub-readable samples for large output CSVs
 
-GitHub does not render these large CSV files as tables in its file view. The following small excerpts show their structure; they are illustrative only. Use the linked CSVs above for the complete data.
+GitHub does not render these large output CSV files as tables in its file view. The following small excerpts show their structure; they are illustrative only. Use the linked CSVs above for the complete data.
 
 ### [`model_identity_decisions.csv`](./model_identity_decisions.csv)
 
