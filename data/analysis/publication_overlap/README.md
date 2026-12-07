@@ -34,6 +34,42 @@ The matching script uses publication identifiers (including DOI, PMID, and PMCID
 - [`model_identity_groups.csv`](./model_identity_groups.csv) — Models grouped by confirmed or provisional identity, with canonical-record and unresolved-candidate status.
 - [`model_identity_resolution_summary.csv`](./model_identity_resolution_summary.csv) — Counts and definitions summarizing identity decisions and groups.
 
+## GitHub-readable samples for large CSVs
+
+GitHub does not render these large CSV files as tables in its file view. The following small excerpts show their structure; they are illustrative only. Use the linked CSVs above for the complete data.
+
+### [`model_identity_decisions.csv`](./model_identity_decisions.csv)
+
+| database_a | model_id_a | database_b | model_id_b | identity_decision |
+|---|---|---|---|---|
+| BMDB curated | BIOMD0000000001 | JWS | edelstein1 | potentially_similar |
+| BMDB curated | BIOMD0000000002 | JWS | edelstein1 | potentially_similar |
+| BMDB curated | BIOMD0000000003 | CellML (Physiome) | PMR:35a:…/goldbeter_1990_1.1.cellml | potentially_similar |
+
+### [`model_identity_groups.csv`](./model_identity_groups.csv)
+
+| identity_group_id | identity_status | member_count | canonical_selection_status |
+|---|---|---:|---|
+| MODEL-00001 | review_pending | 1 | single_record |
+| MODEL-00002 | review_pending | 1 | single_record |
+| MODEL-00003 | review_pending | 1 | single_record |
+
+### [`model_identity_review.csv`](./model_identity_review.csv)
+
+| database_a | model_id_a | database_b | model_id_b | identity_decision |
+|---|---|---|---|---|
+| BMDB curated | BIOMD0000000244 | JWS | abudukelimu1 | potentially_similar |
+| BMDB curated | BIOMD0000000428 | JWS | achcar1 | potentially_similar |
+| BMDB curated | BIOMD0000000428 | JWS | achcar10 | potentially_similar |
+
+### [`publication_match_pairs.csv`](./publication_match_pairs.csv)
+
+| database_a | model_id_a | database_b | model_id_b | publication_evidence_strength | automatic_identity_assessment |
+|---|---|---|---|---|---|
+| BMDB curated | BIOMD0000000244 | JWS | abudukelimu1 | reaction_signature_overlap | potentially_similar |
+| BMDB curated | BIOMD0000000428 | JWS | achcar1 | weak_model_name_overlap | potentially_similar |
+| BMDB curated | BIOMD0000000428 | JWS | achcar10 | weak_model_name_overlap | potentially_similar |
+
 ## Reviewing decisions
 
 Edit `model_identity_decisions.csv` to review candidate pairs. Supported decisions are `unreviewed`, `potentially_similar`, `probable_same_model`, `same_model`, `different_models_same_publication`, `different_publications`, and `uncertain`. Set `canonical_model_key` only for `same_model`, using the format `<database>::<model_id>`. Manual decisions are retained on subsequent runs; generated reports are refreshed from the current input tables.
