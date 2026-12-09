@@ -138,6 +138,17 @@ def generate_markdown_table(grouped_matches: dict) -> str:
             reverse=True,
         )
         
+        # Build table header
+        header_cells = ["Primary Model"]
+        for target_db in databases:
+            if target_db == primary_db:
+                continue
+            header_cells.append(DISPLAY_NAMES.get(target_db, target_db))
+        
+        # Add header and separator
+        lines.append("| " + " | ".join(header_cells) + " |")
+        lines.append("| " + " | ".join(["---"] * len(header_cells)) + " |")
+        
         # Create rows
         for (_, model_id), matches_by_db in sorted_matches:
             # Build row: | primary model | database B matches | database C matches | ...
