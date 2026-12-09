@@ -73,20 +73,20 @@ with direct links to each model page and similarity scores.
 | BIOMD0000000432 | [sarma4](https://jjj.biochem.sun.ac.za/models/sarma4) (score: 95.0), [sarma3](https://jjj.biochem.sun.ac.za/models/sarma3) (score: 95.0), [sarma1](https://jjj.biochem.sun.ac.za/models/sarma1) (score: 95.0), [sarma2](https://jjj.biochem.sun.ac.za/models/sarma2) (score: 95.0) | — |
 | BIOMD0000000430 | [sarma2](https://jjj.biochem.sun.ac.za/models/sarma2) (score: 95.0), [sarma4](https://jjj.biochem.sun.ac.za/models/sarma4) (score: 95.0), [sarma3](https://jjj.biochem.sun.ac.za/models/sarma3) (score: 95.0), [sarma1](https://jjj.biochem.sun.ac.za/models/sarma1) (score: 95.0) | — |
 | BIOMD0000000361 | [panteleev1](https://jjj.biochem.sun.ac.za/models/panteleev1) (score: 95.0), [panteleev3](https://jjj.biochem.sun.ac.za/models/panteleev3) (score: 95.0), [panteleev2](https://jjj.biochem.sun.ac.za/models/panteleev2) (score: 95.0) | — |
-| BIOMD0000000935 | — | [171423593](https://vcell-dev.cam.uchc.edu/model/171423593) (score: 95.0), [171423478](https://vcell-dev.cam.uchc.edu/model/171423478) (score: 95.0), [171423486](https://vcell-dev.cam.uchc.edu/model/171423486) (score: 95.0) |
+| BIOMD0000000935 | — | [171423593](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423593) (score: 95.0), [171423478](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423478) (score: 95.0), [171423486](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423486) (score: 95.0) |
 | BIOMD0000000456 | [smallbone22](https://jjj.biochem.sun.ac.za/models/smallbone22) (score: 95.0), [smallbone20](https://jjj.biochem.sun.ac.za/models/smallbone20) (score: 95.0), [smallbone21](https://jjj.biochem.sun.ac.za/models/smallbone21) (score: 95.0) | — |
 | BIOMD0000000360 | [panteleev3](https://jjj.biochem.sun.ac.za/models/panteleev3) (score: 95.0), [panteleev2](https://jjj.biochem.sun.ac.za/models/panteleev2) (score: 95.0), [panteleev1](https://jjj.biochem.sun.ac.za/models/panteleev1) (score: 95.0) | — |
 | BIOMD0000000044 | [borghans2](https://jjj.biochem.sun.ac.za/models/borghans2) (score: 95.0), [borghans3](https://jjj.biochem.sun.ac.za/models/borghans3) (score: 95.0), [borghans1](https://jjj.biochem.sun.ac.za/models/borghans1) (score: 95.0) | — |
 | BIOMD0000000096 | [zeilinger2](https://jjj.biochem.sun.ac.za/models/zeilinger2) (score: 95.0), [zeilinger1](https://jjj.biochem.sun.ac.za/models/zeilinger1) (score: 95.0), [zeilinger3](https://jjj.biochem.sun.ac.za/models/zeilinger3) (score: 95.0) | — |
 | BIOMD0000000195 | [tyson7](https://jjj.biochem.sun.ac.za/models/tyson7) (score: 95.0), [tyson4](https://jjj.biochem.sun.ac.za/models/tyson4) (score: 95.0), [tyson5](https://jjj.biochem.sun.ac.za/models/tyson5) (score: 95.0) | — |
 | BIOMD0000000461 | [liebal3](https://jjj.biochem.sun.ac.za/models/liebal3) (score: 95.0), [liebal2](https://jjj.biochem.sun.ac.za/models/liebal2) (score: 95.0), [liebal1](https://jjj.biochem.sun.ac.za/models/liebal1) (score: 95.0) | — |
-| BIOMD0000000004 | [goldbeter2](https://jjj.biochem.sun.ac.za/models/goldbeter2) (score: 95.0), [goldbeter3](https://jjj.biochem.sun.ac.za/models/goldbeter3) (score: 95.0) | [84982814](https://vcell-dev.cam.uchc.edu/model/84982814) (score: 95.0) |
+| BIOMD0000000004 | [goldbeter2](https://jjj.biochem.sun.ac.za/models/goldbeter2) (score: 95.0), [goldbeter3](https://jjj.biochem.sun.ac.za/models/goldbeter3) (score: 95.0) | [84982814](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/84982814) (score: 95.0) |
 | BIOMD0000000043 | [borghans2](https://jjj.biochem.sun.ac.za/models/borghans2) (score: 95.0), [borghans1](https://jjj.biochem.sun.ac.za/models/borghans1) (score: 95.0), [borghans3](https://jjj.biochem.sun.ac.za/models/borghans3) (score: 95.0) | — |
 | BIOMD0000000455 | [smallbone22](https://jjj.biochem.sun.ac.za/models/smallbone22) (score: 95.0), [smallbone21](https://jjj.biochem.sun.ac.za/models/smallbone21) (score: 95.0), [smallbone20](https://jjj.biochem.sun.ac.za/models/smallbone20) (score: 95.0) | — |
-| BIOMD0000000167 | [mayya1](https://jjj.biochem.sun.ac.za/models/mayya1) (score: 95.0), [mayya](https://jjj.biochem.sun.ac.za/models/mayya) (score: 95.0) | [10829774](https://vcell-dev.cam.uchc.edu/model/10829774) (score: 95.0) |
-| BIOMD0000000936 | — | [171423478](https://vcell-dev.cam.uchc.edu/model/171423478) (score: 95.0), [171423486](https://vcell-dev.cam.uchc.edu/model/171423486) (score: 95.0), [171423593](https://vcell-dev.cam.uchc.edu/model/171423593) (score: 95.0) |
+| BIOMD0000000167 | [mayya1](https://jjj.biochem.sun.ac.za/models/mayya1) (score: 95.0), [mayya](https://jjj.biochem.sun.ac.za/models/mayya) (score: 95.0) | [10829774](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/10829774) (score: 95.0) |
+| BIOMD0000000936 | — | [171423478](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423478) (score: 95.0), [171423486](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423486) (score: 95.0), [171423593](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423593) (score: 95.0) |
 | BIOMD0000000097 | [zeilinger2](https://jjj.biochem.sun.ac.za/models/zeilinger2) (score: 95.0), [zeilinger1](https://jjj.biochem.sun.ac.za/models/zeilinger1) (score: 95.0), [zeilinger3](https://jjj.biochem.sun.ac.za/models/zeilinger3) (score: 95.0) | — |
-| BIOMD0000000937 | — | [171423593](https://vcell-dev.cam.uchc.edu/model/171423593) (score: 95.0), [171423478](https://vcell-dev.cam.uchc.edu/model/171423478) (score: 95.0), [171423486](https://vcell-dev.cam.uchc.edu/model/171423486) (score: 95.0) |
+| BIOMD0000000937 | — | [171423593](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423593) (score: 95.0), [171423478](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423478) (score: 95.0), [171423486](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/171423486) (score: 95.0) |
 | BIOMD0000000259 | [tiago3](https://jjj.biochem.sun.ac.za/models/tiago3) (score: 95.0), [tiago1](https://jjj.biochem.sun.ac.za/models/tiago1) (score: 95.0), [tiago2](https://jjj.biochem.sun.ac.za/models/tiago2) (score: 95.0) | — |
 | BIOMD0000000095 | [zeilinger1](https://jjj.biochem.sun.ac.za/models/zeilinger1) (score: 95.0), [zeilinger3](https://jjj.biochem.sun.ac.za/models/zeilinger3) (score: 95.0), [zeilinger2](https://jjj.biochem.sun.ac.za/models/zeilinger2) (score: 95.0) | — |
 | BIOMD0000000364 | [lee3](https://jjj.biochem.sun.ac.za/models/lee3) (score: 95.0), [lee2](https://jjj.biochem.sun.ac.za/models/lee2) (score: 95.0), [lee4](https://jjj.biochem.sun.ac.za/models/lee4) (score: 95.0) | — |
@@ -94,13 +94,13 @@ with direct links to each model page and similarity scores.
 | BIOMD0000000045 | [borghans2](https://jjj.biochem.sun.ac.za/models/borghans2) (score: 95.0), [borghans3](https://jjj.biochem.sun.ac.za/models/borghans3) (score: 95.0), [borghans1](https://jjj.biochem.sun.ac.za/models/borghans1) (score: 95.0) | — |
 | BIOMD0000000357 | [lee2](https://jjj.biochem.sun.ac.za/models/lee2) (score: 95.0), [lee4](https://jjj.biochem.sun.ac.za/models/lee4) (score: 95.0), [lee3](https://jjj.biochem.sun.ac.za/models/lee3) (score: 95.0) | — |
 | BIOMD0000000459 | [liebal3](https://jjj.biochem.sun.ac.za/models/liebal3) (score: 95.0), [liebal2](https://jjj.biochem.sun.ac.za/models/liebal2) (score: 95.0), [liebal1](https://jjj.biochem.sun.ac.za/models/liebal1) (score: 95.0) | — |
-| BIOMD0000000003 | [goldbeter2](https://jjj.biochem.sun.ac.za/models/goldbeter2) (score: 95.0), [goldbeter3](https://jjj.biochem.sun.ac.za/models/goldbeter3) (score: 95.0) | [84982814](https://vcell-dev.cam.uchc.edu/model/84982814) (score: 95.0) |
+| BIOMD0000000003 | [goldbeter2](https://jjj.biochem.sun.ac.za/models/goldbeter2) (score: 95.0), [goldbeter3](https://jjj.biochem.sun.ac.za/models/goldbeter3) (score: 95.0) | [84982814](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/84982814) (score: 95.0) |
 | BIOMD0000000363 | [lee4](https://jjj.biochem.sun.ac.za/models/lee4) (score: 95.0), [lee3](https://jjj.biochem.sun.ac.za/models/lee3) (score: 95.0), [lee2](https://jjj.biochem.sun.ac.za/models/lee2) (score: 95.0) | — |
 | BIOMD0000000454 | [smallbone20](https://jjj.biochem.sun.ac.za/models/smallbone20) (score: 95.0), [smallbone21](https://jjj.biochem.sun.ac.za/models/smallbone21) (score: 95.0), [smallbone22](https://jjj.biochem.sun.ac.za/models/smallbone22) (score: 95.0) | — |
 | BIOMD0000000260 | [tiago3](https://jjj.biochem.sun.ac.za/models/tiago3) (score: 95.0), [tiago2](https://jjj.biochem.sun.ac.za/models/tiago2) (score: 95.0), [tiago1](https://jjj.biochem.sun.ac.za/models/tiago1) (score: 95.0) | — |
 | BIOMD0000000460 | [liebal3](https://jjj.biochem.sun.ac.za/models/liebal3) (score: 95.0), [liebal2](https://jjj.biochem.sun.ac.za/models/liebal2) (score: 95.0), [liebal1](https://jjj.biochem.sun.ac.za/models/liebal1) (score: 95.0) | — |
 | BIOMD0000000359 | [panteleev1](https://jjj.biochem.sun.ac.za/models/panteleev1) (score: 95.0), [panteleev3](https://jjj.biochem.sun.ac.za/models/panteleev3) (score: 95.0), [panteleev2](https://jjj.biochem.sun.ac.za/models/panteleev2) (score: 95.0) | — |
-| BIOMD0000000165 | — | [17257105](https://vcell-dev.cam.uchc.edu/model/17257105) (score: 95.0), [59280306](https://vcell-dev.cam.uchc.edu/model/59280306) (score: 95.0), [17263179](https://vcell-dev.cam.uchc.edu/model/17263179) (score: 95.0) |
+| BIOMD0000000165 | — | [17257105](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/17257105) (score: 95.0), [59280306](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/59280306) (score: 95.0), [17263179](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/17263179) (score: 95.0) |
 | BIOMD0000000492 | [pathak2](https://jjj.biochem.sun.ac.za/models/pathak2) (score: 95.0), [pathak1](https://jjj.biochem.sun.ac.za/models/pathak1) (score: 95.0) | — |
 | BIOMD0000000155 | [zatorskyc](https://jjj.biochem.sun.ac.za/models/zatorskyc) (score: 95.0), [zatorskye](https://jjj.biochem.sun.ac.za/models/zatorskye) (score: 95.0) | — |
 | BIOMD0000000154 | [zatorskye](https://jjj.biochem.sun.ac.za/models/zatorskye) (score: 95.0), [zatorskyc](https://jjj.biochem.sun.ac.za/models/zatorskyc) (score: 95.0) | — |
@@ -109,7 +109,7 @@ with direct links to each model page and similarity scores.
 | BIOMD0000000011 | [levchenko2](https://jjj.biochem.sun.ac.za/models/levchenko2) (score: 95.0), [levchenko1](https://jjj.biochem.sun.ac.za/models/levchenko1) (score: 95.0) | — |
 | BIOMD0000000094 | [yamada1](https://jjj.biochem.sun.ac.za/models/yamada1) (score: 95.0), [yamada2](https://jjj.biochem.sun.ac.za/models/yamada2) (score: 95.0) | — |
 | BIOMD0000000333 | [bungay2](https://jjj.biochem.sun.ac.za/models/bungay2) (score: 95.0), [bungay1](https://jjj.biochem.sun.ac.za/models/bungay1) (score: 95.0) | — |
-| BIOMD0000000075 | — | [89712092](https://vcell-dev.cam.uchc.edu/model/89712092) (score: 95.0), [149491513](https://vcell-dev.cam.uchc.edu/model/149491513) (score: 95.0) |
+| BIOMD0000000075 | — | [89712092](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/89712092) (score: 95.0), [149491513](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/149491513) (score: 95.0) |
 | BIOMD0000000006 | [tyson2](https://jjj.biochem.sun.ac.za/models/tyson2) (score: 95.0), [tyson3](https://jjj.biochem.sun.ac.za/models/tyson3) (score: 95.0) | — |
 | BIOMD0000000541 | [yugi1](https://jjj.biochem.sun.ac.za/models/yugi1) (score: 95.0), [yugi2](https://jjj.biochem.sun.ac.za/models/yugi2) (score: 95.0) | — |
 | BIOMD0000000123 | [fisher2](https://jjj.biochem.sun.ac.za/models/fisher2) (score: 95.0), [fisher1](https://jjj.biochem.sun.ac.za/models/fisher1) (score: 95.0) | — |
@@ -164,13 +164,13 @@ with direct links to each model page and similarity scores.
 | BIOMD0000000122 | [fisher2](https://jjj.biochem.sun.ac.za/models/fisher2) (score: 95.0), [fisher1](https://jjj.biochem.sun.ac.za/models/fisher1) (score: 95.0) | — |
 | BIOMD0000000157 | [zatorskyc](https://jjj.biochem.sun.ac.za/models/zatorskyc) (score: 95.0), [zatorskye](https://jjj.biochem.sun.ac.za/models/zatorskye) (score: 95.0) | — |
 | BIOMD0000000156 | [zatorskyc](https://jjj.biochem.sun.ac.za/models/zatorskyc) (score: 95.0), [zatorskye](https://jjj.biochem.sun.ac.za/models/zatorskye) (score: 95.0) | — |
-| BIOMD0000000035 | [vilar1](https://jjj.biochem.sun.ac.za/models/vilar1) (score: 95.0) | [35789302](https://vcell-dev.cam.uchc.edu/model/35789302) (score: 95.0) |
+| BIOMD0000000035 | [vilar1](https://jjj.biochem.sun.ac.za/models/vilar1) (score: 95.0) | [35789302](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/35789302) (score: 95.0) |
 | BIOMD0000000529 | [fribourg1](https://jjj.biochem.sun.ac.za/models/fribourg1) (score: 95.0), [fribourg2](https://jjj.biochem.sun.ac.za/models/fribourg2) (score: 95.0) | — |
 | BIOMD0000000352 | [vernoux1](https://jjj.biochem.sun.ac.za/models/vernoux1) (score: 95.0), [vernoux2](https://jjj.biochem.sun.ac.za/models/vernoux2) (score: 95.0) | — |
 | BIOMD0000000528 | [fribourg1](https://jjj.biochem.sun.ac.za/models/fribourg1) (score: 95.0), [fribourg2](https://jjj.biochem.sun.ac.za/models/fribourg2) (score: 95.0) | — |
 | BIOMD0000000093 | [yamada2](https://jjj.biochem.sun.ac.za/models/yamada2) (score: 95.0), [yamada1](https://jjj.biochem.sun.ac.za/models/yamada1) (score: 95.0) | — |
 | BIOMD0000000159 | [zatorskyc](https://jjj.biochem.sun.ac.za/models/zatorskyc) (score: 95.0), [zatorskye](https://jjj.biochem.sun.ac.za/models/zatorskye) (score: 95.0) | — |
-| BIOMD0000000162 | — | [12522025](https://vcell-dev.cam.uchc.edu/model/12522025) (score: 95.0), [17326658](https://vcell-dev.cam.uchc.edu/model/17326658) (score: 95.0) |
+| BIOMD0000000162 | — | [12522025](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/12522025) (score: 95.0), [17326658](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/17326658) (score: 95.0) |
 | BIOMD0000000283 | [chance3](https://jjj.biochem.sun.ac.za/models/chance3) (score: 95.0) | — |
 | BIOMD0000000315 | [montagne1](https://jjj.biochem.sun.ac.za/models/montagne1) (score: 95.0) | — |
 | BIOMD0000000032 | [kofahl1](https://jjj.biochem.sun.ac.za/models/kofahl1) (score: 95.0) | — |
@@ -296,7 +296,7 @@ with direct links to each model page and similarity scores.
 | BIOMD0000000380 | [smallbone19](https://jjj.biochem.sun.ac.za/models/smallbone19) (score: 95.0) | — |
 | BIOMD0000000200 | [bray1](https://jjj.biochem.sun.ac.za/models/bray1) (score: 95.0) | — |
 | BIOMD0000000059 | [fridlyand1](https://jjj.biochem.sun.ac.za/models/fridlyand1) (score: 95.0) | — |
-| BIOMD0000000164 | — | [209284198](https://vcell-dev.cam.uchc.edu/model/209284198) (score: 95.0) |
+| BIOMD0000000164 | — | [209284198](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/209284198) (score: 95.0) |
 | BIOMD0000000160 | [xie1](https://jjj.biochem.sun.ac.za/models/xie1) (score: 95.0) | — |
 | BIOMD0000000039 | [marhl](https://jjj.biochem.sun.ac.za/models/marhl) (score: 95.0) | — |
 | BIOMD0000000416 | [muraro1](https://jjj.biochem.sun.ac.za/models/muraro1) (score: 95.0) | — |
@@ -341,7 +341,7 @@ with direct links to each model page and similarity scores.
 | BIOMD0000000223 | [borisov1](https://jjj.biochem.sun.ac.za/models/borisov1) (score: 95.0) | — |
 | BIOMD0000000328 | [bucher1](https://jjj.biochem.sun.ac.za/models/bucher1) (score: 95.0) | — |
 | BIOMD0000000583 | [leber1](https://jjj.biochem.sun.ac.za/models/leber1) (score: 95.0) | — |
-| BIOMD0000000161 | — | [18894555](https://vcell-dev.cam.uchc.edu/model/18894555) (score: 95.0) |
+| BIOMD0000000161 | — | [18894555](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/18894555) (score: 95.0) |
 | BIOMD0000000253 | [teusink2](https://jjj.biochem.sun.ac.za/models/teusink2) (score: 95.0) | — |
 | BIOMD0000000438 | [saeidi1](https://jjj.biochem.sun.ac.za/models/saeidi1) (score: 95.0) | — |
 | BIOMD0000000366 | [orfao1](https://jjj.biochem.sun.ac.za/models/orfao1) (score: 95.0) | — |
@@ -373,11 +373,11 @@ with direct links to each model page and similarity scores.
 
 | Primary Model | BioModels | VCell |
 | --- | --- | --- |
-| mayya1 | — | [10829774](https://vcell-dev.cam.uchc.edu/model/10829774) (score: 95.0) |
-| mayya | — | [10829774](https://vcell-dev.cam.uchc.edu/model/10829774) (score: 95.0) |
-| goldbeter2 | — | [84982814](https://vcell-dev.cam.uchc.edu/model/84982814) (score: 95.0) |
-| vilar1 | — | [35789302](https://vcell-dev.cam.uchc.edu/model/35789302) (score: 95.0) |
-| goldbeter3 | — | [84982814](https://vcell-dev.cam.uchc.edu/model/84982814) (score: 95.0) |
+| mayya1 | — | [10829774](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/10829774) (score: 95.0) |
+| mayya | — | [10829774](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/10829774) (score: 95.0) |
+| goldbeter2 | — | [84982814](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/84982814) (score: 95.0) |
+| vilar1 | — | [35789302](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/35789302) (score: 95.0) |
+| goldbeter3 | — | [84982814](https://vcell-dev.cam.uchc.edu/api/v0/biomodel/84982814) (score: 95.0) |
 
 ## VCell Models
 

@@ -28,7 +28,7 @@ URL_PATTERNS = {
     "BioModels (Curated)": "https://www.biomodels.org/model/{model_id}",
     "JWS Online": "https://jjj.biochem.sun.ac.za/models/{model_id}",
     "Physiome (CellML)": "https://models.physiomeproject.org/exposure/{model_id}",
-    "VCell": "https://vcell-dev.cam.uchc.edu/model/{model_id}",
+    "VCell": "https://vcell-dev.cam.uchc.edu/api/v0/biomodel/{model_id}",
 }
 
 DISPLAY_NAMES = {
