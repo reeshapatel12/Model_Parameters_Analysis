@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate hyperlinked cross-database model matching spreadsheet.
 
-Creates a human-readable markdown and HTML spreadsheet with direct links to
+Creates a human-readable markdown with direct links to
 original database pages for each matched model, organized by database pair.
 Includes similarity scores for each potential match.
 
@@ -214,103 +214,6 @@ def generate_csv_flat(grouped_matches: dict) -> str:
     return "\n".join(lines)
 
 
-def generate_html_table(grouped_matches: dict) -> str:
-    """Generate interactive HTML table."""
-    html_lines = [
-        "<!DOCTYPE html>",
-        "<html lang='en'>",
-        "<head>",
-        "  <meta charset='UTF-8'>",
-        "  <meta name='viewport' content='width=device-width, initial-scale=1.0'>",
-        "  <title>Cross-Database Model Matches</title>",
-        "  <style>",
-        "    body { font-family: Arial, sans-serif; margin: 20px; }",
-        "    h1 { color: #333; }",
-        "    table { border-collapse: collapse; width: 100%; margin: 20px 0; }",
-        "    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }",
-        "    th { background-color: #0072B2; color: white; }",
-        "    tr:nth-child(even) { background-color: #f9f9f9; }",
-        "    a { color: #0072B2; text-decoration: none; }",
-        "    a:hover { text-decoration: underline; }",
-        "    .score-high { color: #009E73; font-weight: bold; }",
-        "    .score-medium { color: #D55E00; }",
-        "    .score-low { color: #CC79A7; }",
-        "    .database-bmdb { background-color: #f0f8ff; }",
-        "    .database-jws { background-color: #f0ffe0; }",
-        "    .database-cellml { background-color: #fffacd; }",
-        "    .database-vcell { background-color: #ffe4b5; }",
-        "  </style>",
-        "</head>",
-        "<body>",
-        "  <h1>Cross-Database Model Matches with Hyperlinks</h1>",
-        "  <p><strong>Tip:</strong> Click model names to view on original database.</p>",
-        "  <p><strong>Score interpretation:</strong> 95-100 = likely same, 85-94 = strong, "
-        "70-84 = moderate, 50-69 = weak.</p>",
-    ]
-    
-    # Group by primary database
-    databases = sorted(set(db for (db, _) in grouped_matches.keys()))
-    
-    for primary_db in databases:
-        db_class = f"database-{DISPLAY_NAMES.get(primary_db, primary_db).lower()}"
-        html_lines.append(f"  <h2>{DISPLAY_NAMES.get(primary_db, primary_db)} Models</h2>")
-        html_lines.append("  <table>")
-        
-        # Header
-        target_dbs = [db for db in databases if db != primary_db]
-        header_cells = ["Model ID"] + [DISPLAY_NAMES.get(db, db) for db in target_dbs]
-        html_lines.append("    <tr>")
-        for cell in header_cells:
-            html_lines.append(f"      <th>{cell}</th>")
-        html_lines.append("    </tr>")
-        
-        # Rows
-        primary_matches = {
-            (db, model_id): matches
-            for (db, model_id), matches in grouped_matches.items()
-            if db == primary_db
-        }
-        
-        for (_, model_id), matches_dict in sorted(primary_matches.items()):
-            html_lines.append(f"    <tr class='{db_class}'>")
-            html_lines.append(f"      <td><strong>{model_id}</strong></td>")
-            
-            for target_db in target_dbs:
-                target_matches = matches_dict.get(target_db, [])
-                if target_matches:
-                    target_matches = sorted(target_matches, key=lambda x: x["score"], reverse=True)
-                    
-                    links_html = []
-                    for m in target_matches:
-                        score_class = (
-                            "score-high" if m["score"] >= 90
-                            else "score-medium" if m["score"] >= 70
-                            else "score-low"
-                        )
-                        link = (
-                            f"<a href='{m['url']}'>{m['model_id']}</a> "
-                            f"<span class='{score_class}'>({m['score']:.0f}%)</span>"
-                        )
-                        links_html.append(link)
-                    
-                    html_lines.append(f"      <td>{'<br>'.join(links_html)}</td>")
-                else:
-                    html_lines.append("      <td>—</td>")
-            
-            html_lines.append("    </tr>")
-        
-        html_lines.append("  </table>")
-    
-    html_lines.extend([
-        "",
-        "  <p><small>Generated from optimized cross-database matching.</small></p>",
-        "</body>",
-        "</html>",
-    ])
-    
-    return "\n".join(html_lines)
-
-
 def main():
     """Generate hyperlinked cross-database matches."""
     matches_file = ROOT / "data/analysis/optimized_cross_database_matches.csv"
@@ -342,20 +245,12 @@ def main():
         f.write(generate_csv_flat(grouped))
     print(f"✓ Saved CSV to {csv_output}", file=sys.stderr)
     
-    # Generate HTML
-    print("Generating HTML table...", file=sys.stderr)
-    html_output = ROOT / "data/analysis/CROSS_DATABASE_MATCHES_HYPERLINKED.html"
-    with open(html_output, "w", encoding="utf-8") as f:
-        f.write(generate_html_table(grouped))
-    print(f"✓ Saved HTML to {html_output}", file=sys.stderr)
-    
     # Print summary
     print(f"\nGenerated {len(grouped)} primary models with matches", file=sys.stderr)
     print(f"Total match records: {len(matches)}", file=sys.stderr)
     print("\nOutputs:", file=sys.stderr)
     print(f"  - {markdown_output}", file=sys.stderr)
     print(f"  - {csv_output}", file=sys.stderr)
-    print(f"  - {html_output}", file=sys.stderr)
 
 
 if __name__ == "__main__":
