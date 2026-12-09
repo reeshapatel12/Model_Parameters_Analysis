@@ -15,13 +15,13 @@ This comprehensive analysis suite identifies and matches biological models acros
 
 ## Key Features
 
-✅ **Identifier-Based Matching** - DOI, PMID, PMCID extraction and comparison
-✅ **Publication Title Matching** - Exact and similar title matching (100% precision)
-✅ **Year Matching** - Publication year validation with tolerance
-✅ **Description Analysis** - Citation extraction from model descriptions
-✅ **Repository Tracking** - Identifies GitHub, Zenodo, FigShare references
-✅ **Deep Publication Analysis** - Cross-database publication tracking
-✅ **Comprehensive Reporting** - Multiple output formats and summaries
+- **Identifier-Based Matching** - DOI, PMID, PMCID extraction and comparison
+- **Publication Title Matching** - Exact and similar title matching (100% precision)
+- **Year Matching** - Publication year validation with tolerance
+- **Description Analysis** - Citation extraction from model descriptions
+- **Repository Tracking** - Identifies GitHub, Zenodo, FigShare references
+- **Deep Publication Analysis** - Cross-database publication tracking
+- **Comprehensive Reporting** - Multiple output formats and summaries
 
 ## Files Included
 
