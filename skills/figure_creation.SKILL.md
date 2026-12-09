@@ -67,25 +67,49 @@ neutral = NEUTRAL_COLOR  # #7C7B7B (Gray)
 Required elements:
 
 1. **What is shown** (brief description)
-2. **Data source** (CSV file paths)
+2. **Data source** (human-readable description, NOT full file paths)
 3. **Collection method** (how years/dates determined)
 4. **Filtering/exclusions** (what was removed and why)
 5. **Coverage** (how many total/assessed/excluded models)
 
+**Data Source Description Guidelines**:
+- Use human-readable descriptions instead of full file paths
+- Example: "Model inventory for curated BioModels" instead of "/data/detailed_curated/model_inventory.csv"
+- Include context: "Annual model count statistics" instead of "/data/level1/year_distributions.csv"
+
+**Algorithm Names**:
+- Always fully describe algorithms instead of using abbreviations
+- Provide reference or brief explanation
+- Example: "Linear least-squares regression with 95% confidence interval"
+  instead of "Linear fit with 95% CI"
+- Example: "Locally-weighted scatterplot smoothing (LOWESS) curve"
+  instead of "LOWESS curve"
+
+**Year Formatting**:
+- Always use whole number years (integers), no decimals
+- Example: Years shown: 1998-2024 (not 1998.0-2024.5)
+- When plotting time-based data, round years to whole numbers on axes
+
 **Template**:
 ```
-"[WHAT SHOWN]. Data from [SOURCE CSV]. [METHOD]. [FILTERING]. 
+"[WHAT SHOWN]. Data from [SOURCE DESCRIPTION]. [METHOD]. [FILTERING]. 
 Coverage: [N MODELS]."
 ```
 
 **Complete Example**:
 ```
-"Total model records per database by year of creation. Data from 
-/data/detailed_curated/model_inventory.csv and /data/level2/model_metadata_by_model.csv. 
-Using dcterms:created for BioModels curated models only (n=1,096), publication year 
-for JWS (n=675), source-view file date for CellML (n=1,451), and saved_date UTC 
-for VCell (n=214). Records without a usable date were excluded from counts. 
-Years shown: 1998-2024."
+"Total model records per database by year of creation. Data from model inventory 
+and metadata records. Using creation metadata for curated BioModels only (n=1,096), 
+publication year for JWS Online (n=675), source-view file date for CellML (n=1,451), 
+and modification date for VCell (n=214). Records without a usable date were excluded 
+from counts. Years shown: 1998-2024."
+```
+
+**Example with Algorithm**:
+```
+"Average model structure growth over time with linear least-squares regression 
+and 95% confidence interval band. Data from model structure statistics. BioModels 
+curated only (n=1,096 total). Years shown: 2000-2024."
 ```
 
 ### 5. Standard Save Format
@@ -239,9 +263,10 @@ def create_figure(data: dict) -> None:
     
     # Caption
     caption = (
-        "What this shows. Data from /data/detailed_curated/model_inventory.csv. "
-        "Method: [how data was collected]. Filtering: [what excluded]. "
-        f"Coverage: {len(inventory)} total models assessed."
+        "What this shows. Data from model inventory and metadata records. "
+        "Method: [how data was collected/algorithm used if applicable]. "
+        "Filtering: [what excluded]. "
+        f"Coverage: {len(inventory)} total models assessed. Years shown: 2000-2024."
     )
     fig.text(0.5, -0.10, caption, ha='center', fontsize=10, wrap=True)
     
@@ -333,10 +358,8 @@ When showing same data for different databases:
 
 ## Related Documentation
 
-- **[FIGURE_CREATION_SKILL.md](FIGURE_CREATION_SKILL.md)** - Full detailed guide
-- **[FIGURE_CREATION_QUICK_REFERENCE.md](FIGURE_CREATION_QUICK_REFERENCE.md)** - One-page summary
-- **[FIGURE_AUDIT.md](FIGURE_AUDIT.md)** - Assessment of existing figures
 - **[global_properties.py](../global_properties.py)** - Database colors and aliases
+- **[naming_conventions.SKILL.md](naming_conventions.SKILL.md)** - File naming standards
 
 ## Examples from Existing Figures
 
@@ -369,15 +392,16 @@ When showing same data for different databases:
 
 ## Quick Start
 
-1. **New figure?** → Read FIGURE_CREATION_QUICK_REFERENCE.md (5 min)
+1. **New figure?** → Review this skill (10 min)
 2. **Need code?** → Copy script template above, adapt to your data
 3. **Need colors?** → Use `database_color()` function from global_properties
-4. **Need help?** → See Common Patterns or FIGURE_CREATION_SKILL.md
-5. **Before saving?** → Run through Quality Checklist above
+4. **Captions** → Use human-readable data descriptions, full algorithm names, whole-number years
+5. **Need help?** → See Common Patterns or complete examples in this skill
+6. **Before saving?** → Run through Quality Checklist above
 
 ---
 
 **Skill Type**: Figure creation and documentation  
 **Status**: Active - Use for all new and updated figures  
-**Last Updated**: 2026-12-07  
+**Last Updated**: 2026-12-08  
 **Integration**: Works with global_properties.py for colors and data files in /data/
