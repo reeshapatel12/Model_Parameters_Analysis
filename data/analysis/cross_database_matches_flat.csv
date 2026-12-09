@@ -1,0 +1,357 @@
+Primary_Database,Primary_Model_ID,JWS_Matches,CellML_Matches,VCell_Matches,Total_Matches,Best_Match_Score
+BioModels,BIOMD0000000001,edelstein1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000002,edelstein1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000003,goldbeter2 (95%); goldbeter3 (95%),—,84982814 (95%),3,95.0
+BioModels,BIOMD0000000004,goldbeter2 (95%); goldbeter3 (95%),—,84982814 (95%),3,95.0
+BioModels,BIOMD0000000005,tyson3 (95%); tyson2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000006,tyson2 (95%); tyson3 (95%),—,—,2,95.0
+BioModels,BIOMD0000000008,gardner1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000010,kholodenko2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000011,levchenko2 (95%); levchenko1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000012,elowitz1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000014,levchenko2 (95%); levchenko1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000015,curto1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000016,goldbeter5 (95%),—,—,1,95.0
+BioModels,BIOMD0000000017,hoefnagel1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000019,schoeberl1 (95%); schoeberl (95%),—,—,2,95.0
+BioModels,BIOMD0000000020,hodgkin (95%),—,—,1,95.0
+BioModels,BIOMD0000000021,leloup1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000022,ueda1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000023,rohwer1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000024,scheper1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000032,kofahl1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000035,vilar1 (95%),—,35789302 (95%),2,95.0
+BioModels,BIOMD0000000036,tyson6 (95%),—,—,1,95.0
+BioModels,BIOMD0000000037,marwan1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000038,rohwer2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000039,marhl (95%),—,—,1,95.0
+BioModels,BIOMD0000000041,kongas1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000042,nielsen (95%),—,—,1,95.0
+BioModels,BIOMD0000000043,borghans2 (95%); borghans1 (95%); borghans3 (95%),—,—,3,95.0
+BioModels,BIOMD0000000044,borghans2 (95%); borghans3 (95%); borghans1 (95%),—,—,3,95.0
+BioModels,BIOMD0000000045,borghans2 (95%); borghans3 (95%); borghans1 (95%),—,—,3,95.0
+BioModels,BIOMD0000000046,olsen (95%),—,—,1,95.0
+BioModels,BIOMD0000000047,oxhamre (95%),—,—,1,95.0
+BioModels,BIOMD0000000050,martins1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000051,chassagnole4 (95%); chassagnole2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000052,brands1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000053,ferreira1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000054,ataullahkhanov1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000055,locke1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000058,bindschadler1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000059,fridlyand1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000060,keizer1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000062,bhartiya1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000064,teusink (95%),—,—,1,95.0
+BioModels,BIOMD0000000065,yildirim1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000066,chassagnole1 (95%); chassagnole3 (95%),—,—,2,95.0
+BioModels,BIOMD0000000067,fung1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000068,curien1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000069,fuss1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000070,holzhutter (95%),—,—,1,95.0
+BioModels,BIOMD0000000071,bakker1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000073,leloup3 (95%); leloup5 (95%); leloup4 (95%); leloup2 (95%),—,—,4,95.0
+BioModels,BIOMD0000000074,leloup3 (95%); leloup5 (95%); leloup4 (95%); leloup2 (95%),—,—,4,95.0
+BioModels,BIOMD0000000075,—,—,89712092 (95%); 149491513 (95%),2,95.0
+BioModels,BIOMD0000000076,cronwright1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000077,blum1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000078,leloup3 (95%); leloup4 (95%); leloup2 (95%); leloup5 (95%),—,—,4,95.0
+BioModels,BIOMD0000000079,goldbeter6 (95%),—,—,1,95.0
+BioModels,BIOMD0000000080,thomsen2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000083,leloup3 (95%); leloup4 (95%); leloup2 (95%); leloup5 (95%),—,—,4,95.0
+BioModels,BIOMD0000000084,hornberg1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000086,bornheimer1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000088,maeda1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000090,wolf1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000092,fuentes1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000093,yamada2 (95%); yamada1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000094,yamada1 (95%); yamada2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000095,zeilinger1 (95%); zeilinger3 (95%); zeilinger2 (95%),—,—,3,95.0
+BioModels,BIOMD0000000096,zeilinger2 (95%); zeilinger1 (95%); zeilinger3 (95%),—,—,3,95.0
+BioModels,BIOMD0000000097,zeilinger2 (95%); zeilinger1 (95%); zeilinger3 (95%),—,—,3,95.0
+BioModels,BIOMD0000000098,goldbeter4 (95%),—,—,1,95.0
+BioModels,BIOMD0000000099,laub (95%); laub1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000101,vilar2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000102,legewie1 (95%); legewie2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000103,legewie2 (95%); legewie1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000104,klipp1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000106,yang (95%),—,—,1,95.0
+BioModels,BIOMD0000000107,novak1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000108,kowald1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000112,clarke1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000113,dupont2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000114,somogyi1 (95%); somogyi2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000115,somogyi2 (95%); somogyi1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000117,dupont1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000120,chan1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000121,clancy1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000122,fisher2 (95%); fisher1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000123,fisher2 (95%); fisher1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000124,wu1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000125,komarova2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000126,clancy2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000128,bertram1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000139,hoffmann1 (95%); hoffmann2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000140,hoffmann1 (95%); hoffmann2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000144,calzone1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000145,wang (95%),—,—,1,95.0
+BioModels,BIOMD0000000146,hatakeyama1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000147,odea1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000148,komarova1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000149,kim2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000150,morris1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000152,fernandez1 (95%); fernandez2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000153,fernandez1 (95%); fernandez2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000154,zatorskye (95%); zatorskyc (95%),—,—,2,95.0
+BioModels,BIOMD0000000155,zatorskyc (95%); zatorskye (95%),—,—,2,95.0
+BioModels,BIOMD0000000156,zatorskyc (95%); zatorskye (95%),—,—,2,95.0
+BioModels,BIOMD0000000157,zatorskyc (95%); zatorskye (95%),—,—,2,95.0
+BioModels,BIOMD0000000158,zatorskyc (95%); zatorskye (95%),—,—,2,95.0
+BioModels,BIOMD0000000159,zatorskyc (95%); zatorskye (95%),—,—,2,95.0
+BioModels,BIOMD0000000160,xie1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000161,—,—,18894555 (95%),1,95.0
+BioModels,BIOMD0000000162,—,—,12522025 (95%); 17326658 (95%),2,95.0
+BioModels,BIOMD0000000163,zi1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000164,—,—,209284198 (95%),1,95.0
+BioModels,BIOMD0000000165,—,—,17257105 (95%); 59280306 (95%); 17263179 (95%),3,95.0
+BioModels,BIOMD0000000166,zhu1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000167,mayya1 (95%); mayya (95%),—,10829774 (95%),3,95.0
+BioModels,BIOMD0000000168,obeyesekere1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000169,aguda1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000170,weimann1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000171,leloup6 (95%),—,—,1,95.0
+BioModels,BIOMD0000000172,pritchard1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000174,delcontezerail1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000176,conant1 (95%); conant2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000177,conant2 (95%); conant1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000178,lebeda2 (95%); lebeda1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000179,kim4 (95%); kim3 (95%),—,—,2,95.0
+BioModels,BIOMD0000000180,kim3 (95%); kim4 (95%),—,—,2,95.0
+BioModels,BIOMD0000000182,neves1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000184,lavrentovich1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000186,ibrahim2 (95%); ibrahim1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000187,ibrahim1 (95%); ibrahim2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000191,montanez1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000192,gorlich1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000193,ibrahim3 (95%),—,—,1,95.0
+BioModels,BIOMD0000000194,ibrahim4 (95%),—,—,1,95.0
+BioModels,BIOMD0000000195,tyson7 (95%); tyson4 (95%); tyson5 (95%),—,—,3,95.0
+BioModels,BIOMD0000000197,bartholome1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000199,santolini1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000200,bray1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000201,goldbeter7 (95%),—,—,1,95.0
+BioModels,BIOMD0000000202,chen3 (95%),—,—,1,95.0
+BioModels,BIOMD0000000205,ung1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000206,wolf (95%),—,—,1,95.0
+BioModels,BIOMD0000000207,romond1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000208,deineko1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000211,albert1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000212,curien2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000214,akman2 (95%); akman1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000216,hong1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000217,bruggeman1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000223,borisov1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000229,ma (95%),—,—,1,95.0
+BioModels,BIOMD0000000230,ihekwaba1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000232,nazaret1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000233,wilhelm1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000235,kuhn1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000237,schaber (95%); schaber1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000239,jiang1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000240,veening1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000242,bai1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000243,neumann1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000247,ralser1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000250,nakakuki2 (95%); nakakuki1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000251,nakakuki1 (95%); nakakuki2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000253,teusink2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000254,bier1 (95%); bier2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000256,rehm1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000257,piedrafita1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000259,tiago3 (95%); tiago1 (95%); tiago2 (95%),—,—,3,95.0
+BioModels,BIOMD0000000260,tiago3 (95%); tiago2 (95%); tiago1 (95%),—,—,3,95.0
+BioModels,BIOMD0000000261,tiago2 (95%); tiago1 (95%); tiago3 (95%),—,—,3,95.0
+BioModels,BIOMD0000000262,fujita (95%),—,—,1,95.0
+BioModels,BIOMD0000000263,fujita (95%),—,—,1,95.0
+BioModels,BIOMD0000000264,fujita (95%),—,—,1,95.0
+BioModels,BIOMD0000000265,conradie (95%); conradie2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000266,voit1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000267,lebeda1 (95%); lebeda2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000268,reed (95%),—,—,1,95.0
+BioModels,BIOMD0000000269,liu1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000270,schilling1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000271,becker2 (95%); becker1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000272,becker1 (95%); becker2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000275,goldbeter8 (95%),—,—,1,95.0
+BioModels,BIOMD0000000281,chance1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000282,chance2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000283,chance3 (95%),—,—,1,95.0
+BioModels,BIOMD0000000284,hofmeyr1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000285,tang1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000287,passos1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000288,wang3 (95%),—,—,1,95.0
+BioModels,BIOMD0000000289,alexander2 (95%); alexander1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000290,alexander2 (95%); alexander1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000292,rovers1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000295,akman2 (95%); akman1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000296,balagadde1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000297,ciliberto (95%),—,—,1,95.0
+BioModels,BIOMD0000000301,friedland1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000303,liu2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000305,kolmeisky1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000306,tyson13 (95%); tyson9 (95%); tyson8 (95%); tyson11 (95%); tyson10 (95%); tyson12 (95%); tyson14 (95%),—,—,7,95.0
+BioModels,BIOMD0000000307,tyson13 (95%); tyson9 (95%); tyson8 (95%); tyson12 (95%); tyson11 (95%); tyson10 (95%); tyson14 (95%),—,—,7,95.0
+BioModels,BIOMD0000000308,tyson13 (95%); tyson9 (95%); tyson8 (95%); tyson12 (95%); tyson11 (95%); tyson10 (95%); tyson14 (95%),—,—,7,95.0
+BioModels,BIOMD0000000309,tyson11 (95%); tyson10 (95%); tyson12 (95%); tyson14 (95%); tyson13 (95%); tyson9 (95%); tyson8 (95%),—,—,7,95.0
+BioModels,BIOMD0000000310,tyson13 (95%); tyson9 (95%); tyson8 (95%); tyson11 (95%); tyson10 (95%); tyson12 (95%); tyson14 (95%),—,—,7,95.0
+BioModels,BIOMD0000000311,tyson13 (95%); tyson9 (95%); tyson8 (95%); tyson12 (95%); tyson11 (95%); tyson10 (95%); tyson14 (95%),—,—,7,95.0
+BioModels,BIOMD0000000312,tyson10 (95%); tyson12 (95%); tyson14 (95%); tyson11 (95%); tyson13 (95%); tyson9 (95%); tyson8 (95%),—,—,7,95.0
+BioModels,BIOMD0000000313,raia1 (95%); raia2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000314,raia1 (95%); raia2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000315,montagne1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000316,shenorr1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000317,shenorr1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000318,yao1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000319,decroly1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000322,kim5 (95%),—,—,1,95.0
+BioModels,BIOMD0000000323,kim5 (95%),—,—,1,95.0
+BioModels,BIOMD0000000325,palini1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000328,bucher1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000329,kummer1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000332,bungay1 (95%); bungay2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000333,bungay2 (95%); bungay1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000334,bungay3 (95%),—,—,1,95.0
+BioModels,BIOMD0000000335,hockin1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000337,pfeiffer1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000347,bachmann2 (95%); bachmann (95%),—,—,2,95.0
+BioModels,BIOMD0000000351,vernoux1 (95%); vernoux2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000352,vernoux1 (95%); vernoux2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000357,lee2 (95%); lee4 (95%); lee3 (95%),—,—,3,95.0
+BioModels,BIOMD0000000359,panteleev1 (95%); panteleev3 (95%); panteleev2 (95%),—,—,3,95.0
+BioModels,BIOMD0000000360,panteleev3 (95%); panteleev2 (95%); panteleev1 (95%),—,—,3,95.0
+BioModels,BIOMD0000000361,panteleev1 (95%); panteleev3 (95%); panteleev2 (95%),—,—,3,95.0
+BioModels,BIOMD0000000362,butenas1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000363,lee4 (95%); lee3 (95%); lee2 (95%),—,—,3,95.0
+BioModels,BIOMD0000000364,lee3 (95%); lee2 (95%); lee4 (95%),—,—,3,95.0
+BioModels,BIOMD0000000365,hockin2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000366,orfao1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000379,dallaman1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000380,smallbone19 (95%),—,—,1,95.0
+BioModels,BIOMD0000000383,arnold7 (95%); arnold4 (95%); arnold11 (95%); arnold10 (95%); arnold6 (95%); arnold1 (95%); arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%),—,—,12,95.0
+BioModels,BIOMD0000000384,arnold11 (95%); arnold10 (95%); arnold6 (95%); arnold1 (95%); arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold7 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold4 (95%),—,—,12,95.0
+BioModels,BIOMD0000000385,arnold8 (95%); arnold7 (95%); arnold4 (95%); arnold11 (95%); arnold10 (95%); arnold6 (95%); arnold1 (95%); arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold9 (95%); arnold5 (95%),—,—,12,95.0
+BioModels,BIOMD0000000386,arnold6 (95%); arnold1 (95%); arnold11 (95%); arnold3 (95%); arnold2 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold10-2 (95%); arnold7 (95%); arnold4 (95%); arnold10 (95%),—,—,12,95.0
+BioModels,BIOMD0000000387,arnold11 (95%); arnold10 (95%); arnold6 (95%); arnold1 (95%); arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold7 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold4 (95%),—,—,12,95.0
+BioModels,BIOMD0000000388,arnold11 (95%); arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold7 (95%); arnold4 (95%); arnold10 (95%); arnold6 (95%); arnold1 (95%),—,—,12,95.0
+BioModels,BIOMD0000000389,arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold7 (95%); arnold4 (95%); arnold11 (95%); arnold10 (95%); arnold6 (95%); arnold1 (95%),—,—,12,95.0
+BioModels,BIOMD0000000390,arnold10 (95%); arnold1 (95%); arnold11 (95%); arnold3 (95%); arnold2 (95%); arnold6 (95%); arnold9 (95%); arnold8 (95%); arnold10-2 (95%); arnold7 (95%); arnold4 (95%); arnold5 (95%),—,—,12,95.0
+BioModels,BIOMD0000000391,arnold11 (95%); arnold10 (95%); arnold6 (95%); arnold1 (95%); arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold7 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold4 (95%),—,—,12,95.0
+BioModels,BIOMD0000000392,arnold10 (95%); arnold6 (95%); arnold1 (95%); arnold11 (95%); arnold3 (95%); arnold2 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold10-2 (95%); arnold7 (95%); arnold4 (95%),—,—,12,95.0
+BioModels,BIOMD0000000393,arnold6 (95%); arnold1 (95%); arnold10-2 (95%); arnold3 (95%); arnold2 (95%); arnold9 (95%); arnold5 (95%); arnold8 (95%); arnold7 (95%); arnold4 (95%); arnold11 (95%); arnold10 (95%),—,—,12,95.0
+BioModels,BIOMD0000000399,jenkinson1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000404,bray2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000406,moriya1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000407,schliemann1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000409,queralt1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000410,wegner1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000413,band2 (95%); band1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000414,band2 (95%); band1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000415,mellor1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000416,muraro1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000417,ratushny3 (95%); ratushny1 (95%); ratushny4 (95%); ratushny2 (95%); ratushny5 (95%),—,—,5,95.0
+BioModels,BIOMD0000000418,ratushny2 (95%); ratushny3 (95%); ratushny5 (95%); ratushny4 (95%); ratushny1 (95%),—,—,5,95.0
+BioModels,BIOMD0000000419,ratushny3 (95%); ratushny1 (95%); ratushny4 (95%); ratushny2 (95%); ratushny5 (95%),—,—,5,95.0
+BioModels,BIOMD0000000420,ratushny3 (95%); ratushny5 (95%); ratushny4 (95%); ratushny1 (95%); ratushny2 (95%),—,—,5,95.0
+BioModels,BIOMD0000000421,ratushny4 (95%); ratushny1 (95%); ratushny2 (95%); ratushny5 (95%); ratushny3 (95%),—,—,5,95.0
+BioModels,BIOMD0000000422,middleton1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000423,nyman3 (95%),—,—,1,95.0
+BioModels,BIOMD0000000424,faratian1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000425,tan1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000426,mosca1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000430,sarma2 (95%); sarma4 (95%); sarma3 (95%); sarma1 (95%),—,—,4,95.0
+BioModels,BIOMD0000000431,sarma4 (95%); sarma3 (95%); sarma1 (95%); sarma2 (95%),—,—,4,95.0
+BioModels,BIOMD0000000432,sarma4 (95%); sarma3 (95%); sarma1 (95%); sarma2 (95%),—,—,4,95.0
+BioModels,BIOMD0000000433,sarma2 (95%); sarma1 (95%); sarma4 (95%); sarma3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000434,mcauley1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000435,deback1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000438,saeidi1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000440,sarma8 (95%); sarma5 (95%); sarma9 (95%); sarma6 (95%); sarma7 (95%),—,—,5,95.0
+BioModels,BIOMD0000000441,sarma6 (95%); sarma7 (95%); sarma8 (95%); sarma5 (95%); sarma9 (95%),—,—,5,95.0
+BioModels,BIOMD0000000442,sarma6 (95%); sarma7 (95%); sarma8 (95%); sarma5 (95%); sarma9 (95%),—,—,5,95.0
+BioModels,BIOMD0000000443,sarma5 (95%); sarma9 (95%); sarma6 (95%); sarma7 (95%); sarma8 (95%),—,—,5,95.0
+BioModels,BIOMD0000000444,sarma7 (95%); sarma8 (95%); sarma6 (95%); sarma5 (95%); sarma9 (95%),—,—,5,95.0
+BioModels,BIOMD0000000454,smallbone20 (95%); smallbone21 (95%); smallbone22 (95%),—,—,3,95.0
+BioModels,BIOMD0000000455,smallbone22 (95%); smallbone21 (95%); smallbone20 (95%),—,—,3,95.0
+BioModels,BIOMD0000000456,smallbone22 (95%); smallbone20 (95%); smallbone21 (95%),—,—,3,95.0
+BioModels,BIOMD0000000458,smallbone23 (95%),—,—,1,95.0
+BioModels,BIOMD0000000459,liebal3 (95%); liebal2 (95%); liebal1 (95%),—,—,3,95.0
+BioModels,BIOMD0000000460,liebal3 (95%); liebal2 (95%); liebal1 (95%),—,—,3,95.0
+BioModels,BIOMD0000000461,liebal3 (95%); liebal2 (95%); liebal1 (95%),—,—,3,95.0
+BioModels,BIOMD0000000463,heldt1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000464,koo4 (95%); koo2 (95%); koo1 (95%); koo3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000465,koo2 (95%); koo4 (95%); koo1 (95%); koo3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000466,koo4 (95%); koo2 (95%); koo1 (95%); koo3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000467,koo2 (95%); koo1 (95%); koo3 (95%); koo4 (95%),—,—,4,95.0
+BioModels,BIOMD0000000468,koo4 (95%); koo2 (95%); koo1 (95%); koo3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000475,amara1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000477,mol1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000484,cao1 (95%); cao3 (95%); cao4 (95%); cao2 (95%),—,—,4,95.0
+BioModels,BIOMD0000000485,cao3 (95%); cao4 (95%); cao2 (95%); cao1 (95%),—,—,4,95.0
+BioModels,BIOMD0000000486,cao4 (95%); cao2 (95%); cao1 (95%); cao3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000487,cao2 (95%); cao1 (95%); cao3 (95%); cao4 (95%),—,—,4,95.0
+BioModels,BIOMD0000000488,proctor1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000489,sharp1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000490,demin1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000491,pathak1 (95%); pathak2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000492,pathak2 (95%); pathak1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000494,roblitz1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000495,sen1-2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000510,kerkhovena (95%); kerkhovencc (95%); kerkhovenaa (95%); kerkhovenc (95%),—,—,4,95.0
+BioModels,BIOMD0000000511,kerkhovencc (95%); kerkhovenc (95%); kerkhovena (95%); kerkhovenaa (95%),—,—,4,95.0
+BioModels,BIOMD0000000512,benson1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000513,kerkhovenc (95%); kerkhovena (95%); kerkhovenaa (95%); kerkhovencc (95%),—,—,4,95.0
+BioModels,BIOMD0000000514,kerkhovencc (95%); kerkhovenaa (95%); kerkhovenc (95%); kerkhovena (95%),—,—,4,95.0
+BioModels,BIOMD0000000515,kerkhovencc (95%); kerkhovena (95%); kerkhovenc (95%); kerkhovenaa (95%),—,—,4,95.0
+BioModels,BIOMD0000000516,kerkhovenc (95%); kerkhovena (95%); kerkhovencc (95%); kerkhovenaa (95%),—,—,4,95.0
+BioModels,BIOMD0000000523,kallenberger3 (95%); kallenberger4 (95%); kallenberger1 (95%); kallenberger2 (95%),—,—,4,95.0
+BioModels,BIOMD0000000524,kallenberger2 (95%); kallenberger1 (95%); kallenberger3 (95%); kallenberger4 (95%),—,—,4,95.0
+BioModels,BIOMD0000000525,kallenberger4 (95%); kallenberger1 (95%); kallenberger2 (95%); kallenberger3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000526,kallenberger4 (95%); kallenberger1 (95%); kallenberger2 (95%); kallenberger3 (95%),—,—,4,95.0
+BioModels,BIOMD0000000528,fribourg1 (95%); fribourg2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000529,fribourg1 (95%); fribourg2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000539,francois1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000540,yugi2 (95%); yugi1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000541,yugi1 (95%); yugi2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000543,qi2 (95%); qi1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000544,qi1 (95%); qi2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000546,miao2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000553,ehrenstein2 (95%); ehrenstein1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000558,cloutier1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000559,ouzounoglou1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000563,pritchart1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000564,gould1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000565,machado1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000568,mueller1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000571,nishio1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000579,sengupta1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000581,dallepezze1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000582,dallepezze2 (95%),—,—,1,95.0
+BioModels,BIOMD0000000583,leber1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000584,mandlik1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000634,proctor1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000663,wodarz3 (95%),—,—,1,95.0
+BioModels,BIOMD0000000707,revilla2 (95%); revilla1 (95%),—,—,2,95.0
+BioModels,BIOMD0000000861,bachmann2 (95%); bachmann (95%),—,—,2,95.0
+BioModels,BIOMD0000000874,perelson2 (95%); perelson3 (95%),—,—,2,95.0
+BioModels,BIOMD0000000889,fribourg1 (95%); fribourg2 (95%),—,—,2,95.0
+BioModels,BIOMD0000000935,—,—,171423593 (95%); 171423478 (95%); 171423486 (95%),3,95.0
+BioModels,BIOMD0000000936,—,—,171423478 (95%); 171423486 (95%); 171423593 (95%),3,95.0
+BioModels,BIOMD0000000937,—,—,171423593 (95%); 171423478 (95%); 171423486 (95%),3,95.0
+BioModels,BIOMD0000000953,queralt1 (95%),—,—,1,95.0
+BioModels,BIOMD0000000988,westerhoff1 (95%),—,—,1,95.0
+BioModels,BIOMD0000001044,attila (95%),—,—,1,95.0
+JWS,goldbeter2,—,—,84982814 (95%),1,95.0
+JWS,goldbeter3,—,—,84982814 (95%),1,95.0
+JWS,mayya,—,—,10829774 (95%),1,95.0
+JWS,mayya1,—,—,10829774 (95%),1,95.0
+JWS,vilar1,—,—,35789302 (95%),1,95.0
