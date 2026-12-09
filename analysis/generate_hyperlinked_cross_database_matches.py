@@ -23,12 +23,12 @@ if str(ROOT) not in sys.path:
 
 from references import DATABASE_URLS
 
-# Database URL patterns for model pages
+# Database URL patterns for model pages (not download links)
 URL_PATTERNS = {
-    "BioModels (Curated)": "https://www.biomodels.org/model/download/{model_id}",
-    "JWS Online": "https://jjj.biochem.sun.ac.za/models/{model_id}/sbml/?download=1",
+    "BioModels (Curated)": "https://www.biomodels.org/model/{model_id}",
+    "JWS Online": "https://jjj.biochem.sun.ac.za/models/{model_id}",
     "Physiome (CellML)": "https://models.physiomeproject.org/exposure/{model_id}",
-    "VCell": "https://vcell-dev.cam.uchc.edu/api/v0/model/{model_id}",
+    "VCell": "https://vcell-dev.cam.uchc.edu/model/{model_id}",
 }
 
 DISPLAY_NAMES = {
@@ -77,13 +77,10 @@ def group_matches_by_primary_model(matches: list[dict]) -> dict:
 def format_match_link(match: dict, database: str) -> str:
     """Format a single match as markdown link with score."""
     model_id = match["model_id"]
-    model_name = match["model_name"]
     score = match["score"]
     url = match["url"]
     
-    # Truncate long names
-    display_name = model_name[:40] + "..." if len(model_name) > 40 else model_name
-    return f"[{model_id}: {display_name}]({url}) (score: {score:.1f})"
+    return f"- [{model_id}]({url}) (score: {score:.1f})"
 
 
 def generate_markdown_table(grouped_matches: dict) -> str:
@@ -162,7 +159,8 @@ def generate_markdown_table(grouped_matches: dict) -> str:
                 if target_matches:
                     # Sort by score descending
                     target_matches = sorted(target_matches, key=lambda x: x["score"], reverse=True)
-                    links = "; ".join(format_match_link(m, target_db) for m in target_matches)
+                    # Format as bullet list (separated by newlines for markdown table cells)
+                    links = "\n".join(format_match_link(m, target_db) for m in target_matches)
                     cells.append(links)
                 else:
                     cells.append("—")
