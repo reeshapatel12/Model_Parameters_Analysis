@@ -80,7 +80,7 @@ def format_match_link(match: dict, database: str) -> str:
     score = match["score"]
     url = match["url"]
     
-    return f"- [{model_id}]({url}) (score: {score:.1f})"
+    return f"[{model_id}]({url}) (score: {score:.1f})"
 
 
 def generate_markdown_table(grouped_matches: dict) -> str:
@@ -159,8 +159,8 @@ def generate_markdown_table(grouped_matches: dict) -> str:
                 if target_matches:
                     # Sort by score descending
                     target_matches = sorted(target_matches, key=lambda x: x["score"], reverse=True)
-                    # Format as bullet list (separated by newlines for markdown table cells)
-                    links = "\n".join(format_match_link(m, target_db) for m in target_matches)
+                    # Format as comma-separated list (works in markdown tables)
+                    links = ", ".join(format_match_link(m, target_db) for m in target_matches)
                     cells.append(links)
                 else:
                     cells.append("—")
