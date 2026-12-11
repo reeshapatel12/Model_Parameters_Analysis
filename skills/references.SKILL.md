@@ -2,7 +2,7 @@
 
 ## Overview
 
-This skill documents all methods, algorithms, data sources, and external references used in the Model Parameters Analysis project. Citations follow the Chicago Manual of Style author-date format, which is well-suited for projects with numerous weblinks and diverse source types.
+This skill maintains a manuscript-ready bibliography for the Model Parameters Analysis project in `references.md` at the repository root. The bibliography credits the research, data, methods, and software that support the project and can serve as the References section at the end of a manuscript.
 
 ## Purpose
 
@@ -13,6 +13,7 @@ This skill documents all methods, algorithms, data sources, and external referen
 
 ## When to Use
 
+- Building or refreshing the project bibliography or preparing a manuscript
 - Creating or updating documentation that references external sources
 - Citing data sources in figure captions or analysis notebooks
 - Describing methods used in analysis
@@ -21,10 +22,19 @@ This skill documents all methods, algorithms, data sources, and external referen
 
 ---
 
+## Repository-wide Bibliography Workflow
+
+1. **Inventory and inspect the entire repository.** Start at the repository root and enumerate project files across all directories, including hidden project configuration and current untracked project files. Review documentation, source code and comments, notebooks and outputs, dependency manifests, data tables and metadata, model files, and generated reports. Use format-aware extraction for structured or binary files where available. Exclude version-control internals, installed dependencies, caches, and credentials. Report any project files or formats you could not inspect.
+2. **Collect sources and record their context.** Search for formal citations, DOIs, PubMed IDs, URLs, and named databases, datasets, standards, methods, and software with missing citations. Include relevant original model papers, research and methods papers, database and dataset publications, specifications, software citations, and official documentation or access pages that support the manuscript. Review identifiers in records for relevance to the study and retain the input paths where each source was found or used. Skip incidental links such as badges and generic navigation.
+3. **Verify and deduplicate.** Check bibliographic metadata and links against publishers, DOI records, or official resource pages. Prefer the primary paper and its DOI when available. Cite a paper and a related website separately when they serve distinct purposes, such as crediting the resource and documenting data access. Merge repeated citations by DOI, PMID, canonical URL, or bibliographic identity. Flag unresolved sources in the run summary without inventing missing details.
+4. **Write the manuscript reference list.** Create or update `references.md` at the repository root on every application of this skill. Use a `# References` heading and one complete entry per source, alphabetized by first author or organization. Include authors or organization, year when available, title, publication or resource, applicable volume, issue, pages or version, and a DOI link or stable URL. Give access dates for undated or changing web resources. Preserve manually curated entries and useful corrections when merging updates.
+5. **Check the result.** Confirm that the bibliography covers the relevant sources found in the review, that its entries are unique and consistently formatted, and that verified links point to the cited works. Summarize additions, corrections, and any gaps or unresolved sources outside the manuscript reference list.
+
+---
+
 ## Citation Format
 
-This project uses the **Chicago Manual of Style (Notes and Bibliography)** format with modifications for URLs and direct database access. This format supports:
-- Author-date citations for quick reference
+Use **Chicago Manual of Style (Notes and Bibliography)** for the reference list unless a target journal specifies a different style. This format supports:
 - Full bibliographic details for verification
 - URLs with consistent formatting
 - API endpoints and database access information
@@ -383,7 +393,7 @@ Detailed data source documentation:
 
 **Skill Type**: Documentation and referencing  
 **Status**: Active - Use for all references and citations  
-**Last Updated**: 2026-12-08  
+**Last Updated**: 2026-12-11\
 **Integration**: Works with figure_creation.SKILL.md and naming_conventions.SKILL.md
 
 ---
@@ -392,4 +402,4 @@ Detailed data source documentation:
 
 - **[figure_creation.SKILL.md](figure_creation.SKILL.md)** — Figure creation with cited data sources
 - **[naming_conventions.SKILL.md](naming_conventions.SKILL.md)** — File naming standards
-- **[Similar_models.md](Similar_models.md)** — Cross-database model matching procedures
+- **[similar_models.SKILL.md](similar_models.SKILL.md)** — Cross-database model matching procedures

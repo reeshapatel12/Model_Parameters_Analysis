@@ -154,7 +154,7 @@ START_HERE.md
 # Skill files (in skills/ directory)
 figure_creation.SKILL.md
 naming_conventions.SKILL.md
-Similar_models.md
+similar_models.SKILL.md
 ```
 
 ---
